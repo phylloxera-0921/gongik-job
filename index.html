@@ -106,9 +106,12 @@
       item.append(
         makeElement("p", job.organization),
         makeElement("h2", job.title),
-        makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인")),
-        link
+        makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인"))
       );
+      if (job.hireTypes) {
+        item.append(makeElement("p", "고용형태: " + job.hireTypes.join(", ")));
+      }
+      item.append(link);
       list.append(item);
     }
 
