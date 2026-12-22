@@ -3,28 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>안녕</title>
+  <title>공기업 기계직 채용 공고</title>
   <style>
-    /* 글자를 화면 한가운데에 놓기 */
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: #fff8e7;
-      font-family: sans-serif;
+    * {
+      box-sizing: border-box;
     }
 
-    /* 글자 크기와 색 (화면 너비에 맞춰 커져요) */
+    body {
+      margin: 0 auto;
+      max-width: 640px;
+      padding: 20px 16px 40px;
+      background: #f3f5f7;
+      color: #1c2733;
+      font-family: sans-serif;
+      line-height: 1.5;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
     h1 {
+      margin: 0 0 12px;
+      font-size: 24px;
+    }
+
+    /* 가짜 데이터 안내 */
+    .notice {
+      margin: 0 0 20px;
+      padding: 12px 14px;
+      border: 1px solid #e0b040;
+      border-radius: 8px;
+      background: #fff6d9;
+      color: #5c4300;
+    }
+
+    /* 공고 목록 */
+    #job-list {
       margin: 0;
-      font-size: 30vw;
-      color: #222222;
+      padding: 0;
+      list-style: none;
+    }
+
+    .job {
+      margin-bottom: 12px;
+      padding: 16px;
+      border: 1px solid #d9dfe5;
+      border-radius: 10px;
+      background: #ffffff;
+    }
+
+    .job p {
+      margin: 0;
+      color: #4a5967;
+    }
+
+    .job h2 {
+      margin: 4px 0 8px;
+      font-size: 18px;
+    }
+
+    /* 손가락으로 누르기 쉬운 크기의 링크 */
+    .job a {
+      display: block;
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #1557a6;
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
     }
   </style>
 </head>
 <body>
-  <h1>안녕</h1>
+  <h1>공기업 기계직 채용 공고</h1>
+  <p class="notice"><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
+  <p id="message" role="status">공고를 불러오는 중이에요.</p>
+  <ul id="job-list"></ul>
+
+  <script>
+    const list = document.getElementById("job-list");
+    const message = document.getElementById("message");
+
+    // 태그 하나를 만들고 글자를 넣는 함수
+    function makeElement(tag, text) {
+      const element = document.createElement(tag);
+      element.textContent = text;
+      return element;
+    }
+
+    // 공고 하나를 화면에 넣는 함수
+    function showJob(job) {
+      const item = document.createElement("li");
+      item.className = "job";
+
+      const link = makeElement("a", "공고 보기");
+      link.href = job.url;
+
+      item.append(
+        makeElement("p", job.organization),
+        makeElement("h2", job.title),
+        makeElement("p", "접수 마감일: " + job.deadline),
+        link
+      );
+      list.append(item);
+    }
+
+    // data/jobs.json 파일을 읽어서 화면에 보여주기
+    async function loadJobs() {
+      try {
+        const response = await fetch("data/jobs.json");
+        if (!response.ok) {
+          throw new Error("파일을 읽지 못함: " + response.status);
+        }
+        const jobs = await response.json();
+        jobs.forEach(showJob);
+        message.hidden = true;
+      } catch (error) {
+        console.error(error);
+        message.textContent = "공고를 불러오지 못했어요. 새로고침해 주세요.";
+      }
+    }
+
+    loadJobs();
+  </script>
 </body>
 </html>

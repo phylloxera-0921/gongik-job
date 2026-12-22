@@ -1,0 +1,32 @@
+[
+  {
+    "organization": "가나에너지공사",
+    "title": "2027년 상반기 신입사원 채용 (기계직)",
+    "deadline": "2027-01-15",
+    "url": "https://example.com/jobs/1"
+  },
+  {
+    "organization": "다라철도공사",
+    "title": "차량 기계 분야 신입사원 공개채용",
+    "deadline": "2027-01-22",
+    "url": "https://example.com/jobs/2"
+  },
+  {
+    "organization": "마바수자원공단",
+    "title": "펌프·배관 설비 기계직 채용",
+    "deadline": "2027-01-29",
+    "url": "https://example.com/jobs/3"
+  },
+  {
+    "organization": "사아가스기술원",
+    "title": "기계직 체험형 인턴 모집",
+    "deadline": "2027-02-05",
+    "url": "https://example.com/jobs/4"
+  },
+  {
+    "organization": "자차시설관리공단",
+    "title": "기계설비 유지관리 담당자 채용",
+    "deadline": "2027-02-12",
+    "url": "https://example.com/jobs/5"
+  }
+]
