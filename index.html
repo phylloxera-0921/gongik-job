@@ -36,16 +36,16 @@
       color: #5c4300;
     }
 
-    /* 정렬 버튼 */
-    .sort {
+    /* 보기 버튼과 정렬 버튼 */
+    .buttons {
       display: flex;
       gap: 8px;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
 
-    .sort button {
-      flex: 1;
-      padding: 12px;
+    .buttons button {
+      flex: 1 1 auto;
+      padding: 12px 6px;
       border: 1px solid #1557a6;
       border-radius: 8px;
       background: #ffffff;
@@ -54,8 +54,8 @@
       cursor: pointer;
     }
 
-    /* 지금 선택된 정렬 */
-    .sort button[aria-pressed="true"] {
+    /* 지금 선택된 버튼 */
+    .buttons button[aria-pressed="true"] {
       background: #1557a6;
       color: #ffffff;
       font-weight: bold;
@@ -81,6 +81,36 @@
       color: #4a5967;
     }
 
+    /* 고용형태 표시 */
+    .job .types {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .type {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .type-regular {
+      background: #d8f0df;
+      color: #14532d;
+    }
+
+    .type-intern {
+      background: #e8defa;
+      color: #4c1d95;
+    }
+
+    .type-trial {
+      background: #ffe3c7;
+      color: #7c2d12;
+    }
+
     .job h2 {
       margin: 4px 0 8px;
       font-size: 18px;
@@ -102,7 +132,12 @@
 <body>
   <h1>공기업 기계직 채용 공고</h1>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
-  <div class="sort" role="group" aria-label="정렬">
+  <div class="buttons" role="group" aria-label="고용형태 보기">
+    <button type="button" id="view-all" aria-pressed="true">전체</button>
+    <button type="button" id="view-regular" aria-pressed="false">정규직·채용형</button>
+    <button type="button" id="view-trial" aria-pressed="false">체험형</button>
+  </div>
+  <div class="buttons" role="group" aria-label="정렬">
     <button type="button" id="sort-newest" aria-pressed="true">최신순</button>
     <button type="button" id="sort-deadline" aria-pressed="false">마감 임박순</button>
   </div>
@@ -112,9 +147,30 @@
   <script>
     const list = document.getElementById("job-list");
     const message = document.getElementById("message");
-    const newestButton = document.getElementById("sort-newest");
-    const deadlineButton = document.getElementById("sort-deadline");
+
+    // 고용형태마다 다른 색을 입히는 이름 (색은 위의 style에 있어요)
+    const typeClasses = {
+      "정규직": "type-regular",
+      "채용형 인턴": "type-intern",
+      "체험형 인턴": "type-trial",
+    };
+
+    // 보기 버튼마다 보여줄 고용형태
+    const views = {
+      "view-all": ["정규직", "채용형 인턴", "체험형 인턴"],
+      "view-regular": ["정규직", "채용형 인턴"],
+      "view-trial": ["체험형 인턴"],
+    };
+
+    // 정렬 버튼마다 쓸 순서 규칙
+    const sorts = {
+      "sort-newest": compareNewest,
+      "sort-deadline": compareDeadline,
+    };
+
     let jobs = [];
+    let currentView = "view-all";
+    let currentSort = "sort-newest";
 
     // 태그 하나를 만들고 글자를 넣는 함수
     function makeElement(tag, text) {
@@ -143,9 +199,15 @@
         item.append(makeElement("p", "공고 시작일: " + job.startDate));
       }
       item.append(makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인")));
-      if (job.hireTypes) {
-        item.append(makeElement("p", "고용형태: " + job.hireTypes.join(", ")));
+
+      const types = makeElement("p", "");
+      types.className = "types";
+      for (const name of job.hireTypes) {
+        const type = makeElement("span", name);
+        type.className = "type " + typeClasses[name];
+        types.append(type);
       }
+      item.append(types);
       item.append(link);
       list.append(item);
     }
@@ -160,16 +222,40 @@
       return (a.deadline || "9999").localeCompare(b.deadline || "9999") || compareNewest(a, b);
     }
 
-    // 정렬해서 목록을 다시 그리기
-    function sortJobs(compare) {
-      newestButton.setAttribute("aria-pressed", compare === compareNewest);
-      deadlineButton.setAttribute("aria-pressed", compare === compareDeadline);
+    // 지금 선택된 보기와 정렬로 목록을 다시 그리기
+    function showJobs() {
+      for (const id of [...Object.keys(views), ...Object.keys(sorts)]) {
+        const selected = id === currentView || id === currentSort;
+        document.getElementById(id).setAttribute("aria-pressed", selected);
+      }
+
+      // 공고를 아직 못 불러왔으면 안내 글자를 그대로 두기
+      if (jobs.length === 0) {
+        return;
+      }
+
+      const visible = jobs.filter((job) =>
+        job.hireTypes.some((name) => views[currentView].includes(name))
+      );
       list.replaceChildren();
-      [...jobs].sort(compare).forEach(showJob);
+      visible.sort(sorts[currentSort]).forEach(showJob);
+      message.textContent = "해당하는 공고가 없어요.";
+      message.hidden = visible.length > 0;
     }
 
-    newestButton.addEventListener("click", () => sortJobs(compareNewest));
-    deadlineButton.addEventListener("click", () => sortJobs(compareDeadline));
+    for (const id of Object.keys(views)) {
+      document.getElementById(id).addEventListener("click", () => {
+        currentView = id;
+        showJobs();
+      });
+    }
+
+    for (const id of Object.keys(sorts)) {
+      document.getElementById(id).addEventListener("click", () => {
+        currentSort = id;
+        showJobs();
+      });
+    }
 
     // data/jobs.json 파일을 읽어서 화면에 보여주기
     async function loadJobs() {
@@ -179,10 +265,9 @@
           throw new Error("파일을 읽지 못함: " + response.status);
         }
         jobs = await response.json();
-        sortJobs(compareNewest);
+        showJobs();
         // 가짜 공고가 있을 때만 노란 상자 보여주기
         document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
-        message.hidden = true;
       } catch (error) {
         console.error(error);
         message.textContent = "공고를 불러오지 못했어요. 새로고침해 주세요.";
