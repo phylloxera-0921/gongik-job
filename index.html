@@ -118,6 +118,27 @@
       color: #7c2d12;
     }
 
+    /* NEW 표시 */
+    .new {
+      margin-left: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #1557a6;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    /* D-day 표시 */
+    .dday {
+      font-weight: bold;
+    }
+
+    /* 3일 이하로 남았을 때 */
+    .dday.urgent {
+      color: #c81e1e;
+    }
+
     .job h2 {
       margin: 4px 0 8px;
       font-size: 18px;
@@ -179,6 +200,8 @@
 
     let jobs = [];
     let loaded = false;
+    let firstSeen = {};
+    const DAY = 24 * 60 * 60 * 1000;
     let currentView = "view-all";
     let currentSort = "sort-newest";
 
@@ -187,6 +210,56 @@
       const element = document.createElement(tag);
       element.textContent = text;
       return element;
+    }
+
+    // 마감일까지 남은 날짜 수 (한국 날짜 기준, 오늘 마감이면 0, 지났으면 음수)
+    function daysLeft(deadline) {
+      // 한국 시간은 UTC보다 9시간 빨라요
+      const today = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+      return (Date.parse(deadline) - Date.parse(today)) / DAY;
+    }
+
+    // 마감일과 D-day를 보여주는 줄 만들기
+    function makeDeadline(deadline) {
+      if (!deadline) {
+        return makeElement("p", "마감일 확인 필요");
+      }
+      const left = daysLeft(deadline);
+      const line = makeElement("p", "접수 마감일: " + deadline + " ");
+      const dday = makeElement("span", left === 0 ? "D-DAY" : "D-" + left);
+      dday.className = left <= 3 ? "dday urgent" : "dday";
+      line.append(dday);
+      return line;
+    }
+
+    // 공고마다 처음 본 시각을 브라우저에 저장하기
+    function rememberJobs() {
+      let saved = null;
+      try {
+        saved = JSON.parse(localStorage.getItem("firstSeen"));
+      } catch (error) {
+        console.error(error);
+      }
+
+      // 처음 방문이면 0을 저장해서 NEW를 붙이지 않기
+      const now = saved ? Date.now() : 0;
+      firstSeen = saved || {};
+      for (const job of jobs) {
+        if (!(job.id in firstSeen)) {
+          firstSeen[job.id] = now;
+        }
+      }
+
+      try {
+        localStorage.setItem("firstSeen", JSON.stringify(firstSeen));
+      } catch (error) {
+        console.error(error);
+      }
+    }
+
+    // 처음 본 지 24시간이 안 됐으면 NEW
+    function isNew(job) {
+      return Date.now() - firstSeen[job.id] < DAY;
     }
 
     // 공고 하나를 화면에 넣는 함수
@@ -201,14 +274,17 @@
         link.href = job.url;
       }
 
-      item.append(
-        makeElement("p", job.organization),
-        makeElement("h2", job.title)
-      );
+      const organization = makeElement("p", job.organization);
+      if (isNew(job)) {
+        const badge = makeElement("span", "NEW");
+        badge.className = "new";
+        organization.append(badge);
+      }
+      item.append(organization, makeElement("h2", job.title));
       if (job.startDate) {
         item.append(makeElement("p", "공고 시작일: " + job.startDate));
       }
-      item.append(makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인")));
+      item.append(makeDeadline(job.deadline));
 
       const types = makeElement("p", "");
       types.className = "types";
@@ -244,8 +320,10 @@
         return;
       }
 
+      // 마감일이 지난 공고는 숨기기
       const visible = jobs.filter((job) =>
-        job.hireTypes.some((name) => views[currentView].includes(name))
+        job.hireTypes.some((name) => views[currentView].includes(name)) &&
+        (!job.deadline || daysLeft(job.deadline) >= 0)
       );
       list.replaceChildren();
       visible.sort(sorts[currentSort]).forEach(showJob);
@@ -276,6 +354,7 @@
         }
         jobs = await response.json();
         loaded = true;
+        rememberJobs();
         showJobs();
         // 가짜 공고가 있을 때만 노란 상자 보여주기
         document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
@@ -313,8 +392,7 @@
           `마지막 확인: ${parts.month}월 ${parts.day}일 ${parts.hour}:${parts.minute}`;
 
         // 24시간이 넘었으면 안내 보여주기
-        const day = 24 * 60 * 60 * 1000;
-        document.getElementById("stale-notice").hidden = Date.now() - time.getTime() <= day;
+        document.getElementById("stale-notice").hidden = Date.now() - time.getTime() <= DAY;
       } catch (error) {
         console.error(error);
         checked.textContent = "마지막 확인: 알 수 없음";
