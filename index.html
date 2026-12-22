@@ -76,7 +76,7 @@
 </head>
 <body>
   <h1>공기업 기계직 채용 공고</h1>
-  <p class="notice"><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
+  <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
 
@@ -96,13 +96,17 @@
       const item = document.createElement("li");
       item.className = "job";
 
-      const link = makeElement("a", "공고 보기");
-      link.href = job.url;
+      // 링크가 없는 공고는 버튼 대신 안내 글자를 보여주기
+      let link = makeElement("p", "공고 링크 없음");
+      if (job.url) {
+        link = makeElement("a", "공고 보기");
+        link.href = job.url;
+      }
 
       item.append(
         makeElement("p", job.organization),
         makeElement("h2", job.title),
-        makeElement("p", "접수 마감일: " + job.deadline),
+        makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인")),
         link
       );
       list.append(item);
@@ -111,12 +115,14 @@
     // data/jobs.json 파일을 읽어서 화면에 보여주기
     async function loadJobs() {
       try {
-        const response = await fetch("data/jobs.json");
+        const response = await fetch("data/jobs.json", { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
         const jobs = await response.json();
         jobs.forEach(showJob);
+        // 가짜 공고가 있을 때만 노란 상자 보여주기
+        document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
         message.hidden = true;
       } catch (error) {
         console.error(error);
