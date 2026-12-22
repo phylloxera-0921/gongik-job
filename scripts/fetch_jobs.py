@@ -1,4 +1,5 @@
-"""공공기관 채용정보 API에서 진행 중인 공고를 받아 data/jobs.json에 저장한다.
+"""공공기관 채용정보 API에서 진행 중인 공고를 받아
+기계 분야, 신입 가능, 정규직 포함 공고만 data/jobs.json에 저장한다.
 
 문제가 하나라도 있으면 저장하지 않고 이유를 알려준 뒤 끝난다.
 인증키가 들어 있는 요청 주소는 절대 출력하지 않는다.
@@ -21,7 +22,7 @@ ROWS = 100
 MAX_PAGES = 100
 RETRY_WAIT = 3
 
-# API 응답에 꼭 있어야 하는 항목 이름 (srcUrl은 추정이라 실행할 때 확인)
+# API 응답에 꼭 있어야 하는 항목 이름
 FIELDS = [
     "recrutPblntSn",
     "instNm",
@@ -29,7 +30,20 @@ FIELDS = [
     "pbancBgngYmd",
     "pbancEndYmd",
     "srcUrl",
+    "ncsCdNmLst",  # 직무 분야 이름
+    "recrutSe",  # 채용구분 코드
+    "recrutSeNm",  # 채용구분 이름
+    "hireTypeLst",  # 고용형태 코드
+    "hireTypeNmLst",  # 고용형태 이름
 ]
+
+# 필터 조건
+FIELD_WORD = "기계"
+ENTRY_CODES = {"R2010": "신입", "R2030": "신입+경력"}
+REGULAR_CODE = "R1010"  # 정규직
+
+# "단기계약", "무기계약직"의 "기계"는 기계직이 아니라서 뺀다
+TITLE_PATTERN = re.compile(r"기계(?!약)")
 
 
 class FetchError(Exception):
@@ -166,6 +180,91 @@ def make_job(item):
     }
 
 
+def split_list(item, name):
+    """"가,나"처럼 쉼표로 이어진 값을 목록으로 나눈다."""
+    return [part.strip() for part in str(item.get(name) or "").split(",") if part.strip()]
+
+
+def check_codes(items):
+    """코드의 뜻이 실제 응답의 이름과 맞는지 확인한다. 다르면 저장하지 않는다."""
+    entry_seen = set()
+    regular_seen = False
+    pairs = set()
+
+    for item in items:
+        codes = split_list(item, "recrutSe")
+        name = shorten(item.get("recrutSeNm") or "")
+        if codes and name:
+            pairs.add(f"{','.join(codes)}={name}")
+            if len(codes) == 1:
+                code = codes[0]
+                has_entry = "신입" in name
+                has_career = "경력" in name
+                expected = {"R2010": (True, False), "R2030": (True, True)}.get(code)
+                # 모르는 코드인데 이름에 "신입"이 있으면 빠뜨릴 수 있으니 멈춘다
+                if (expected and expected != (has_entry, has_career)) or (not expected and has_entry):
+                    raise FetchError(f"채용구분 코드의 뜻이 예상과 달라요: {code}={name}")
+                if expected:
+                    entry_seen.add(code)
+
+        codes = split_list(item, "hireTypeLst")
+        names = split_list(item, "hireTypeNmLst")
+        if codes and names:
+            if len(codes) == 1:
+                pairs.add(f"{codes[0]}={','.join(names)}")
+            if (REGULAR_CODE in codes) != ("정규직" in names):
+                raise FetchError(
+                    f"고용형태 코드의 뜻이 예상과 달라요: {','.join(codes)}={','.join(names)}"
+                )
+            regular_seen = regular_seen or REGULAR_CODE in codes
+
+    print("실제 코드와 이름: " + " / ".join(sorted(pairs)))
+    if not entry_seen:
+        raise FetchError("채용구분에서 신입 코드(R2010, R2030)를 확인하지 못했어요.")
+    if not regular_seen:
+        raise FetchError("고용형태에서 정규직 코드(R1010)를 확인하지 못했어요.")
+
+
+def reasons_to_skip(item):
+    """조건에 안 맞는 이유 목록. 비어 있으면 저장할 공고다."""
+    reasons = []
+    if not any(FIELD_WORD in name for name in split_list(item, "ncsCdNmLst")):
+        reasons.append(f"직무 분야에 기계 없음 ({shorten(item.get('ncsCdNmLst') or '비어 있음')})")
+    if not any(code in ENTRY_CODES for code in split_list(item, "recrutSe")):
+        reasons.append(f"신입 지원 불가 ({shorten(item.get('recrutSeNm') or '비어 있음')})")
+    if REGULAR_CODE not in split_list(item, "hireTypeLst"):
+        reasons.append(f"정규직 없음 ({shorten(item.get('hireTypeNmLst') or '비어 있음')})")
+    return reasons
+
+
+def filter_jobs(items):
+    """(저장할 공고, 제목에 기계가 있는데 빠진 공고 설명)을 돌려준다."""
+    kept = []
+    skipped = []
+    for item in items:
+        job = make_job(item)
+        reasons = reasons_to_skip(item)
+        if not reasons:
+            kept.append(job)
+        elif TITLE_PATTERN.search(job["title"]):
+            skipped.append(f"{job['organization']} - {shorten(job['title'])} → {', '.join(reasons)}")
+    return kept, skipped
+
+
+def report(total, kept, skipped, key):
+    """몇 개가 남았는지와, 제목에 기계가 있는데 빠진 공고를 보여준다."""
+    count = f"전체 {total}개 중 {kept}개가 남았어요."
+    title = f"제목에 '기계'가 있는데 빠진 공고: {len(skipped)}개"
+    lines = [hide_key(line, key) for line in skipped]
+    print(count)
+    print(title)
+    for line in lines:
+        print("- " + line)
+    # 제목 속 기호가 화면 모양을 바꾸지 않게 처리한다
+    safe = [re.sub(r"([\\`*_\[\]<>~|#])", r"\\\1", line) for line in lines]
+    add_summary(f"## {count}\n\n### {title}\n\n" + "\n".join("- " + line for line in safe) + "\n")
+
+
 def save(jobs):
     temporary = OUTPUT + ".tmp"
     with open(temporary, "w", encoding="utf-8") as file:
@@ -186,10 +285,14 @@ def main():
     key = ""
     try:
         key = read_key()
-        jobs = [make_job(item) for item in fetch_all(key)]
-        no_link = sum(not job["url"] for job in jobs)
-        if no_link == len(jobs):
+        items = fetch_all(key)
+        if not any(make_job(item)["url"] for item in items):
             raise FetchError("srcUrl에 웹 주소가 하나도 없어요. 공고 링크 항목이 아닌 것 같아요.")
+        check_codes(items)
+        jobs, skipped = filter_jobs(items)
+        report(len(items), len(jobs), skipped, key)
+        if not jobs:
+            raise FetchError("조건에 맞는 공고가 0개예요.")
         save(jobs)
     except FetchError as error:
         reason = hide_key(str(error), key)
@@ -197,7 +300,8 @@ def main():
         add_summary(f"## ❌ 실패\n\n{reason}\n\n기존 공고 파일은 그대로예요.")
         return 1
 
-    result = f"공고 {len(jobs)}개를 받았어요. (링크가 없는 공고 {no_link}개)"
+    no_link = sum(not job["url"] for job in jobs)
+    result = f"공고 {len(jobs)}개를 저장할게요. (링크가 없는 공고 {no_link}개)"
     print(result)
     add_summary(f"## ✅ 성공\n\n{result}")
     return 0
