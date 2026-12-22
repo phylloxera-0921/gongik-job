@@ -1,5 +1,5 @@
 """공공기관 채용정보 API에서 진행 중인 공고를 받아
-기계 분야, 신입 가능, 정규직 또는 채용형 인턴 공고만 data/jobs.json에 저장한다.
+기계 분야, 신입 가능, 정규직 또는 인턴 공고만 data/jobs.json에 저장한다.
 
 문제가 하나라도 있으면 저장하지 않고 이유를 알려준 뒤 끝난다.
 인증키가 들어 있는 요청 주소는 절대 출력하지 않는다.
@@ -42,7 +42,9 @@ FIELD_WORD = "기계"
 ENTRY_CODES = {"R2010": "신입", "R2030": "신입+경력"}
 REGULAR_CODE = "R1010"
 INTERN_CODE = "R1070"  # 청년인턴(채용형)
-HIRE_LABELS = {REGULAR_CODE: "정규직", INTERN_CODE: "채용형 인턴"}  # 카드에 보여줄 이름
+TRIAL_CODE = "R1060"  # 청년인턴(체험형)
+# 카드에 보여줄 이름
+HIRE_LABELS = {REGULAR_CODE: "정규직", INTERN_CODE: "채용형 인턴", TRIAL_CODE: "체험형 인턴"}
 
 # "단기계약", "무기계약직"의 "기계"는 기계직이 아니라서 뺀다
 TITLE_PATTERN = re.compile(r"기계(?!약)")
@@ -227,7 +229,8 @@ def check_codes(items):
                 pairs.add(f"{codes[0]}={','.join(names)}")
             regular_ok = (REGULAR_CODE in codes) == ("정규직" in names)
             intern_ok = (INTERN_CODE in codes) == any("채용형" in name for name in names)
-            if not regular_ok or not intern_ok:
+            trial_ok = (TRIAL_CODE in codes) == any("체험형" in name for name in names)
+            if not (regular_ok and intern_ok and trial_ok):
                 raise FetchError(
                     f"고용형태 코드의 뜻이 예상과 달라요: {','.join(codes)}={','.join(names)}"
                 )
@@ -260,7 +263,7 @@ def reasons_to_skip(item):
     if not is_entry(item):
         reasons.append("신입 지원 불가")
     if not has_hire_type(item, HIRE_LABELS):
-        reasons.append("정규직·채용형 인턴 없음")
+        reasons.append("정규직·인턴 없음")
     return reasons
 
 
@@ -284,7 +287,9 @@ def report(items, total, pages, key):
     mechanical = [item for item in items if is_mechanical(item)]
     entry = [item for item in mechanical if is_entry(item)]
     regular = [item for item in entry if has_hire_type(item, [REGULAR_CODE])]
+    with_intern = [item for item in entry if has_hire_type(item, [REGULAR_CODE, INTERN_CODE])]
     kept = [item for item in entry if has_hire_type(item, HIRE_LABELS)]
+    trial = [item for item in kept if has_hire_type(item, [TRIAL_CODE])]
 
     skipped = [item for item in mechanical if reasons_to_skip(item)]
     title_only = [
@@ -309,7 +314,9 @@ def report(items, total, pages, key):
         f"| 기계 분야 | {len(mechanical)}개 |",
         f"| → 신입 가능 | {len(entry)}개 |",
         f"| → 정규직만 포함할 때 | {len(regular)}개 |",
-        f"| → 채용형 인턴도 포함할 때 (저장 기준) | {len(kept)}개 |",
+        f"| → 채용형 인턴도 포함할 때 | {len(with_intern)}개 |",
+        f"| → 체험형 인턴도 포함할 때 (저장 기준) | {len(kept)}개 |",
+        f"| 저장한 공고 중 체험형 인턴을 뽑는 공고 | {len(trial)}개 |",
         "",
     ]
 
