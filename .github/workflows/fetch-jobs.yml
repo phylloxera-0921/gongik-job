@@ -1,11 +1,15 @@
 name: 공고 불러오기
 
-# 버튼을 눌렀을 때만 실행돼요 (자동 실행 없음)
 on:
+  # Run workflow 버튼
   workflow_dispatch:
+  # 자동 실행. 시간은 UTC 기준이고 한국 시간은 9시간 빨라요
+  schedule:
+    - cron: "17 23 * * *" # 한국 시간 오전 8시 17분
+    - cron: "17 9 * * *" # 한국 시간 오후 6시 17분
 
 permissions:
-  contents: write # data/jobs.json 저장
+  contents: write # data 폴더의 파일 저장
   pages: write # 웹사이트에 반영 요청
 
 concurrency:
@@ -30,14 +34,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add data/jobs.json
-          if git diff --cached --quiet; then
-            echo "지난번과 내용이 같아서 저장할 것이 없어요."
-            exit 0
-          fi
+          git add data/jobs.json data/status.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update job postings"
+          # 실행하는 동안 main이 바뀌었어도 저장할 수 있게 최신 내용을 먼저 받아요
+          git pull --rebase origin main
           git push origin HEAD:main
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
             || echo "::warning::공고는 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."

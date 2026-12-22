@@ -1,5 +1,6 @@
 """공공기관 채용정보 API에서 진행 중인 공고를 받아
 기계 분야, 신입 가능, 정규직 또는 인턴 공고만 data/jobs.json에 저장한다.
+확인한 시각은 data/status.json에 저장한다.
 
 문제가 하나라도 있으면 저장하지 않고 이유를 알려준 뒤 끝난다.
 인증키가 들어 있는 요청 주소는 절대 출력하지 않는다.
@@ -15,9 +16,11 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 
 API_URL = "https://apis.data.go.kr/1051000/recruitment/list"
 OUTPUT = "data/jobs.json"
+STATUS = "data/status.json"
 ROWS = 100
 MAX_PAGES = 100
 RETRY_WAIT = 3
@@ -336,12 +339,12 @@ def report(items, total, pages, key):
     return kept
 
 
-def save(jobs):
-    temporary = OUTPUT + ".tmp"
+def save(path, data):
+    temporary = path + ".tmp"
     with open(temporary, "w", encoding="utf-8") as file:
-        json.dump(jobs, file, ensure_ascii=False, indent=2)
+        json.dump(data, file, ensure_ascii=False, indent=2)
         file.write("\n")
-    os.replace(temporary, OUTPUT)
+    os.replace(temporary, path)
 
 
 def add_summary(text):
@@ -363,9 +366,13 @@ def main():
             raise FetchError("srcUrl에 웹 주소가 하나도 없어요. 공고 링크 항목이 아닌 것 같아요.")
         check_codes(items)
         jobs = [make_job(item) for item in report(items, total, pages, key)]
-        if not jobs:
-            raise FetchError("조건에 맞는 공고가 0개예요.")
-        save(jobs)
+        # 0개는 전체 공고를 빠짐없이 받았을 때만 믿는다
+        if not jobs and len(items) != total:
+            raise FetchError(
+                f"조건에 맞는 공고가 0개인데, 전체 {total}개 중 {len(items)}개만 받아서 믿을 수 없어요."
+            )
+        save(OUTPUT, jobs)
+        save(STATUS, {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds")})
     except FetchError as error:
         reason = hide_key(str(error), key)
         print("::error::" + reason.replace("%", "%25") + " (기존 공고 파일은 그대로예요)")
