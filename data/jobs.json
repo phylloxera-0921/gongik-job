@@ -1,14 +1,29 @@
 [
   {
+    "organization": "(주)강원랜드",
+    "title": "㈜강원랜드 2026년 2차 신입직 채용 공고",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kangwon.cairos.co.kr/kangwon"
+  },
+  {
     "organization": "선박해양플랜트연구소",
     "title": "2026년 하반기 정규직(연구직, 기술직, 행정직) 및 무기계약직(관리원) 공개채용",
     "deadline": "2026-12-28",
+    "hireTypes": [
+      "정규직"
+    ],
     "url": "https://kriso.recruiter.co.kr/"
   },
   {
     "organization": "한국수목원정원관리원",
     "title": "한국수목원정원관리원 2026년 제4차 신규직원 채용 공고",
     "deadline": "2026-12-28",
+    "hireTypes": [
+      "정규직"
+    ],
     "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009"
   }
 ]
