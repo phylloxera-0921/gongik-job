@@ -36,6 +36,31 @@
       color: #5c4300;
     }
 
+    /* 정렬 버튼 */
+    .sort {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .sort button {
+      flex: 1;
+      padding: 12px;
+      border: 1px solid #1557a6;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #1557a6;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    /* 지금 선택된 정렬 */
+    .sort button[aria-pressed="true"] {
+      background: #1557a6;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
     /* 공고 목록 */
     #job-list {
       margin: 0;
@@ -77,12 +102,19 @@
 <body>
   <h1>공기업 기계직 채용 공고</h1>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
+  <div class="sort" role="group" aria-label="정렬">
+    <button type="button" id="sort-newest" aria-pressed="true">최신순</button>
+    <button type="button" id="sort-deadline" aria-pressed="false">마감 임박순</button>
+  </div>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
 
   <script>
     const list = document.getElementById("job-list");
     const message = document.getElementById("message");
+    const newestButton = document.getElementById("sort-newest");
+    const deadlineButton = document.getElementById("sort-deadline");
+    let jobs = [];
 
     // 태그 하나를 만들고 글자를 넣는 함수
     function makeElement(tag, text) {
@@ -105,15 +137,39 @@
 
       item.append(
         makeElement("p", job.organization),
-        makeElement("h2", job.title),
-        makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인"))
+        makeElement("h2", job.title)
       );
+      if (job.startDate) {
+        item.append(makeElement("p", "공고 시작일: " + job.startDate));
+      }
+      item.append(makeElement("p", "접수 마감일: " + (job.deadline || "공고에서 확인")));
       if (job.hireTypes) {
         item.append(makeElement("p", "고용형태: " + job.hireTypes.join(", ")));
       }
       item.append(link);
       list.append(item);
     }
+
+    // 최신순: 시작일이 늦은 것부터, 같으면 공고 번호가 큰 것부터
+    function compareNewest(a, b) {
+      return (b.startDate || "").localeCompare(a.startDate || "") || (b.id || 0) - (a.id || 0);
+    }
+
+    // 마감 임박순: 마감일이 빠른 것부터, 같으면 최신순 (마감일이 없으면 맨 뒤)
+    function compareDeadline(a, b) {
+      return (a.deadline || "9999").localeCompare(b.deadline || "9999") || compareNewest(a, b);
+    }
+
+    // 정렬해서 목록을 다시 그리기
+    function sortJobs(compare) {
+      newestButton.setAttribute("aria-pressed", compare === compareNewest);
+      deadlineButton.setAttribute("aria-pressed", compare === compareDeadline);
+      list.replaceChildren();
+      [...jobs].sort(compare).forEach(showJob);
+    }
+
+    newestButton.addEventListener("click", () => sortJobs(compareNewest));
+    deadlineButton.addEventListener("click", () => sortJobs(compareDeadline));
 
     // data/jobs.json 파일을 읽어서 화면에 보여주기
     async function loadJobs() {
@@ -122,8 +178,8 @@
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
-        const jobs = await response.json();
-        jobs.forEach(showJob);
+        jobs = await response.json();
+        sortJobs(compareNewest);
         // 가짜 공고가 있을 때만 노란 상자 보여주기
         document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
         message.hidden = true;

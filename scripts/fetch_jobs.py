@@ -156,6 +156,16 @@ def fetch_all(key):
     return unique, total, pages
 
 
+def make_date(value, label):
+    """20270115 같은 날짜를 2027-01-15로 바꾼다. 비어 있으면 그대로 둔다."""
+    if not value:
+        return ""
+    match = re.fullmatch(r"(\d{4})[-.]?(\d{2})[-.]?(\d{2})", value)
+    if not match:
+        raise FetchError(f"{label} 모양이 예상과 달라요: {shorten(value)}")
+    return "-".join(match.groups())
+
+
 def make_job(item):
     def text(name):
         value = item.get(name)
@@ -163,22 +173,19 @@ def make_job(item):
 
     if not text("recrutPblntSn") or not text("instNm") or not text("recrutPbancTtl"):
         raise FetchError("공고 번호, 기관명, 제목 중 비어 있는 것이 있어요.")
-
-    deadline = text("pbancEndYmd")
-    if deadline:
-        match = re.fullmatch(r"(\d{4})[-.]?(\d{2})[-.]?(\d{2})", deadline)
-        if not match:
-            raise FetchError(f"마감일 모양이 예상과 달라요: {shorten(deadline)}")
-        deadline = "-".join(match.groups())
+    if not re.fullmatch(r"[0-9]+", text("recrutPblntSn")):
+        raise FetchError(f"공고 번호가 숫자가 아니에요: {shorten(text('recrutPblntSn'))}")
 
     url = text("srcUrl")
     if not re.match(r"https?://", url, re.IGNORECASE):
         url = ""  # 웹 주소가 아니면 링크로 쓰지 않는다
 
     return {
+        "id": int(text("recrutPblntSn")),
         "organization": text("instNm"),
         "title": text("recrutPbancTtl"),
-        "deadline": deadline,
+        "startDate": make_date(text("pbancBgngYmd"), "시작일"),
+        "deadline": make_date(text("pbancEndYmd"), "마감일"),
         "hireTypes": [
             label for code, label in HIRE_LABELS.items() if code in split_list(item, "hireTypeLst")
         ],
