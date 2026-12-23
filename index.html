@@ -171,6 +171,29 @@
       font-weight: 700;
     }
 
+    /* 분야 탭은 5개라서, 좁은 화면에서는 글자를 줄이고 그래도 넘치면 옆으로 밀 수 있게 */
+    #fields {
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    #fields::-webkit-scrollbar {
+      display: none;
+    }
+
+    #fields button {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 430px) {
+      #fields button {
+        padding: 0 5px;
+        font-size: 14px;
+        letter-spacing: -0.4px;
+      }
+    }
+
     /* 지방: 지역 버튼 */
     .regions button {
       padding: 0 8px;
@@ -843,6 +866,7 @@
     <button type="button" id="field-electrical" aria-pressed="false">전기·전자</button>
     <button type="button" id="field-chemical" aria-pressed="false">화학</button>
     <button type="button" id="field-construction" aria-pressed="false">건설(건축·토목)</button>
+    <button type="button" id="field-it" aria-pressed="false">전산·IT</button>
   </div>
   <div class="tools">
     <div class="views" role="group" aria-label="고용형태 보기">
@@ -855,10 +879,8 @@
       <option value="sort-deadline">마감 임박순</option>
     </select>
   </div>
-  <div class="filters" id="local-filters" hidden>
-    <button type="button" id="toggle-contract" aria-pressed="false"><span>계약직 포함</span></button>
-  </div>
   <div class="filters">
+    <button type="button" id="toggle-contract" aria-pressed="false"><span>계약직 포함</span></button>
     <button type="button" id="toggle-graduate" aria-pressed="false" hidden><span></span></button>
     <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
   </div>
@@ -899,6 +921,7 @@
       "체험형 인턴": "type-trial",
       "인턴(유형 확인 필요)": "type-trial",
       "무기계약직": "type-permanent",
+      "비정규직": "type-contract",
       "기간제": "type-contract",
       "일반계약직": "type-contract",
       "전문계약직": "type-contract",
@@ -910,7 +933,12 @@
       "field-electrical": { name: "전기·전자", topic: "전기·전자는", pattern: /전기|전자/, file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
       "field-chemical": { name: "화학", topic: "화학은", pattern: /화학|화공/, file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
       "field-construction": { name: "건설", topic: "건설은", pattern: /건설|건축|토목/, file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
+      // 전산과 통신을 구분할 수 있게, 맞는 이름이 없으면 채용분야를 모두 보여줘요 (showAll)
+      "field-it": { name: "전산·IT", topic: "전산·IT는", pattern: /전산|통신|정보|데이터|디지털|컴퓨터|소프트웨어|네트워크|사이버|(?<![A-Za-z])(?:ICT|IT|SW|AI|IoT)(?![A-Za-z])/, file: "data/jobs-it.json", seenKey: "firstSeen-it", showAll: true },
     };
+
+    // 중앙의 무기계약직·비정규직 공고 파일. 모든 분야가 함께 들어 있어요
+    const contractFile = "data/jobs-contract.json";
 
     // 지방공기업 공고 파일. 우선 기계직만 보여줘요
     const local = { file: "data/local-jobs.json", history: "data/local-history.json", status: "data/local-status.json", seenKey: "firstSeen-local" };
@@ -937,6 +965,7 @@
     };
 
     const search = document.getElementById("search");
+    const contractButton = document.getElementById("toggle-contract");
     const graduateButton = document.getElementById("toggle-graduate");
     const season = document.getElementById("season");
     const calendar = document.getElementById("calendar");
@@ -946,7 +975,8 @@
     // 중앙 공기업("central")과 지방공기업("local"). 열 때는 항상 중앙
     let scope = "central";
     let currentRegion = "region-all";
-    let includeContract = false;
+    // "계약직 포함"은 중앙과 지방을 따로 기억해요
+    const includeContract = { central: false, local: false };
     let includeGraduate = false;
     let includeFrequent = false;
     let loadCount = 0;
@@ -1020,14 +1050,18 @@
       if (scope === "local") {
         return null;
       }
-      const { topic, pattern } = fields[currentField];
+      const { topic, pattern, showAll } = fields[currentField];
       const positions = job.positions || [];
-      const matched = positions.filter((name) => pattern.test(name));
+      let matched = positions.filter((name) => pattern.test(name));
+      const line = makeElement("p", "", "positions");
+      if (matched.length === 0 && showAll && positions.length > 0) {
+        line.append("전체 채용분야: ");
+        matched = positions;
+      }
       if (matched.length === 0) {
         return null;
       }
-      const line = makeElement("p", "", "positions");
-      if (isFieldHighSchoolOnly(positions, matched)) {
+      if (matched !== positions && isFieldHighSchoolOnly(positions, matched)) {
         line.append(makeElement("strong", `${topic} 고졸만`), " ");
       }
       const more = matched.length - MAX_POSITIONS;
@@ -1061,8 +1095,17 @@
     }
 
     // 공고마다 처음 본 시각을 분야별로 브라우저에 저장하기
-    function rememberJobs() {
+    // 나중에 추가된 중앙 계약직 파일은 따로 저장해야, 처음 열 때 전부 NEW가 되지 않아요
+    function rememberJobs(contracts) {
       const { seenKey } = scope === "local" ? local : fields[currentField];
+      firstSeen = rememberList(seenKey, jobs);
+      if (contracts) {
+        firstSeen = { ...rememberList(seenKey + "-contract", contracts), ...firstSeen };
+      }
+    }
+
+    // 공고 목록의 처음 본 시각을 저장하고 돌려주기
+    function rememberList(seenKey, found) {
       let saved = null;
       try {
         saved = JSON.parse(localStorage.getItem(seenKey));
@@ -1072,18 +1115,19 @@
 
       // 이 분야를 처음 열었으면 0을 저장해서 NEW를 붙이지 않기
       const now = saved ? Date.now() : 0;
-      firstSeen = saved || {};
-      for (const job of jobs) {
-        if (!(job.id in firstSeen)) {
-          firstSeen[job.id] = now;
+      const seen = saved || {};
+      for (const job of found) {
+        if (!(job.id in seen)) {
+          seen[job.id] = now;
         }
       }
 
       try {
-        localStorage.setItem(seenKey, JSON.stringify(firstSeen));
+        localStorage.setItem(seenKey, JSON.stringify(seen));
       } catch (error) {
         console.error(error);
       }
+      return seen;
     }
 
     // 처음 본 지 24시간이 안 됐으면 NEW
@@ -1179,15 +1223,15 @@
       return (a.deadline || "9999").localeCompare(b.deadline || "9999") || compareNewest(a, b);
     }
 
-    // 지방의 기간제·계약직 공고인지
+    // 기간제·계약직만 뽑는 공고인지. 중앙은 API가 "비정규직"이라고 알려줘요
     function isContract(job) {
-      return job.hireTypes.every((name) => ["기간제", "일반계약직", "전문계약직"].includes(name));
+      return job.hireTypes.every((name) => ["비정규직", "기간제", "일반계약직", "전문계약직"].includes(name));
     }
 
     // 지금 고른 고용형태 보기에 맞는 공고인지. 유형을 모르는 인턴은 놓치지 않게 항상 보여주기
     function matchesView(job) {
-      // 지방의 무기계약직과 계약직은 "전체"에서만 보여주기
-      if (scope === "local" && currentView === "view-all" && (job.hireTypes.includes("무기계약직") || isContract(job))) {
+      // 무기계약직과 계약직은 "전체"에서만 보여주기
+      if (currentView === "view-all" && (job.hireTypes.includes("무기계약직") || isContract(job))) {
         return true;
       }
       return job.hireTypes.some((name) => views[currentView].includes(name) || name === "인턴(유형 확인 필요)");
@@ -1207,7 +1251,7 @@
       const seen = new Set();
       return found.filter((job) => {
         const key = JSON.stringify([job.organization, job.title, job.startDate, job.deadline, job.hireTypes, job.mechanical]);
-        if (isContract(job) && (!includeContract || job.mechanical !== "yes")) {
+        if (isContract(job) && (!includeContract.local || job.mechanical !== "yes")) {
           return false;
         }
         if (job.mechanical === "no" || !matchesRegion(job) || seen.has(key)) {
@@ -1239,8 +1283,9 @@
         document.getElementById(id).setAttribute("aria-pressed", selected);
       }
 
-      // 계약직은 지방의 "전체"에서만 보여주니 다른 보기에서는 버튼을 숨기기
-      document.getElementById("local-filters").hidden = scope !== "local" || currentView !== "view-all";
+      // 계약직은 "전체"에서만 보여주니 다른 보기에서는 버튼을 숨기기. 중앙은 접수 중인 공고에만 있어요
+      contractButton.hidden = currentView !== "view-all" || (scope === "central" && screen !== "now");
+      contractButton.setAttribute("aria-pressed", includeContract[scope]);
 
       // 공고를 아직 못 불러왔으면 안내 글자를 그대로 두기
       if (!loaded) {
@@ -1258,7 +1303,8 @@
 
       // 마감일이 지난 공고는 숨기기
       const visible = applyGraduate(jobs.filter((job) =>
-        matchesView(job) && (!job.deadline || daysLeft(job.deadline) >= 0)
+        matchesView(job) && (!job.deadline || daysLeft(job.deadline) >= 0) &&
+        (scope === "local" || includeContract.central || !isContract(job))
       ));
       list.replaceChildren();
       if (scope === "local") {
@@ -1649,25 +1695,21 @@
       });
     }
 
-    function showContractButton() {
-      document.getElementById("toggle-contract").setAttribute("aria-pressed", includeContract);
-    }
-
-    document.getElementById("toggle-contract").addEventListener("click", () => {
-      includeContract = !includeContract;
+    contractButton.addEventListener("click", () => {
+      includeContract[scope] = !includeContract[scope];
       try {
-        localStorage.setItem("local-contract", includeContract);
+        localStorage.setItem(`${scope}-contract`, includeContract[scope]);
       } catch (error) {
         console.error(error);
       }
-      showContractButton();
       showJobs();
     });
 
     // 마지막에 고른 지역과 "계약직 포함"을 기억하기
     try {
-      includeContract = localStorage.getItem("local-contract") === "true";
-      showContractButton();
+      for (const name of Object.keys(includeContract)) {
+        includeContract[name] = localStorage.getItem(`${name}-contract`) === "true";
+      }
       const saved = localStorage.getItem("local-region");
       if (saved in regions) {
         currentRegion = saved;
@@ -1701,6 +1743,8 @@
     for (const id of Object.keys(fields)) {
       document.getElementById(id).addEventListener("click", () => {
         currentField = id;
+        // 화면이 좁아서 탭이 일부 가려졌으면 고른 탭이 보이게 옆으로 밀기
+        document.getElementById(id).scrollIntoView({ block: "nearest", inline: "nearest" });
         loadJobs();
       });
     }
@@ -1717,6 +1761,21 @@
       showJobs();
     });
 
+    // 고른 분야의 무기계약직·비정규직 공고. 읽지 못해도 다른 공고는 보여줄 수 있게 빈 목록으로 하기
+    async function loadContracts() {
+      try {
+        const response = await fetch(contractFile, { cache: "no-cache" });
+        if (!response.ok) {
+          throw new Error("파일을 읽지 못함: " + response.status);
+        }
+        const { name } = fields[currentField];
+        return (await response.json()).filter((job) => job.fields.includes(name));
+      } catch (error) {
+        console.error(error);
+        return null;
+      }
+    }
+
     // 지금 선택된 분야의 파일이나 지난 공고 기록을 읽어서 화면에 보여주기
     async function loadJobs() {
       loadCount += 1;
@@ -1732,11 +1791,13 @@
 
       try {
         const files = scope === "local" ? local : { file: fields[currentField].file, history: "data/history.json" };
+        const contractLoad = scope === "central" && screen === "now" ? loadContracts() : null;
         const response = await fetch(screen === "now" ? files.file : files.history, { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
         const data = await response.json();
+        const contracts = await contractLoad;
         // 불러오는 동안 다른 버튼을 눌러 새로 불러왔으면 이 결과는 버리기
         if (count !== loadCount) {
           return;
@@ -1744,7 +1805,8 @@
         jobs = data;
         loaded = true;
         if (screen === "now") {
-          rememberJobs();
+          rememberJobs(contracts);
+          jobs = [...jobs, ...(contracts || [])];
         }
         showJobs();
         // 가짜 공고가 있을 때만 노란 상자 보여주기
