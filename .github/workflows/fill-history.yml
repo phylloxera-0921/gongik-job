@@ -21,13 +21,13 @@ jobs:
         with:
           ref: main
 
-      - name: 한 달씩 받아서 더하기
+      - name: 나눠 받아서 빠진 공고 더하고 검증하기
         timeout-minutes: 100
         env:
           DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
         run: python3 scripts/fill_history.py
 
-      # 중간에 실패해도 끝낸 달까지는 저장해요
+      # 중간에 실패해도 끝낸 쪽까지는 저장해요
       - name: 저장하고 웹사이트에 반영하기
         if: ${{ !cancelled() }}
         env:
