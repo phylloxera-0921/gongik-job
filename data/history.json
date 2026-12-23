@@ -40353,5 +40353,665 @@
       "전기·전자",
       "건설"
     ]
+  },
+  {
+    "id": 266239,
+    "organization": "(주)한국가스기술공사",
+    "title": "평택기지지사 2024년 현장 실무형 청년인턴 채용 공고",
+    "startDate": "2024-01-22",
+    "deadline": "2024-02-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kogastech.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 266234,
+    "organization": "한국전력거래소",
+    "title": "2024년도 상반기 전력거래소 공개채용(일반직_신입직)",
+    "startDate": "2024-01-22",
+    "deadline": "2024-02-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kpx.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 266183,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 자동차인증처 청년인턴 채용 공고(2024-2)",
+    "startDate": "2024-01-19",
+    "deadline": "2024-02-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kotsa.or.kr/portal/bbs/recruit_view.do?bbscCode=recruit&cateCode=&bbscSeqn=18677&pageNumb=1&sechCdtn=&sechKywd=&menuCode=06030500&viewYsno=Y",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 266170,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 광주전남본부 기간제근로자(청년인턴) 통합채용 공고",
+    "startDate": "2024-01-19",
+    "deadline": "2024-02-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kotsa",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 266169,
+    "organization": "한국교통안전공단",
+    "title": "24년도 한국교통안전공단 대전세종충남본부 기간제근로자(실무원, 청년인턴) 채용공고",
+    "startDate": "2024-01-19",
+    "deadline": "2024-02-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kotsa",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 266149,
+    "organization": "한국교통안전공단",
+    "title": "`24년 2차 한국교통안전공단 대구경북본부 산하 검사소 기간제근로자 공개채용 공고",
+    "startDate": "2024-01-19",
+    "deadline": "2024-02-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kotsa",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 266126,
+    "organization": "한국청소년상담복지개발원",
+    "title": "한국청소년상담복지개발원 직원 모집(채용공고 제2024-1호)",
+    "startDate": "2024-01-17",
+    "deadline": "2024-02-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/kyci",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 266095,
+    "organization": "(재)우체국시설관리단",
+    "title": "(재)우체국시설관리단 (본사)청년인턴(채용형-건축), 안전관리자, 전문계약직(노무사), 건문계약직(건축사) 채용 공고",
+    "startDate": "2024-01-18",
+    "deadline": "2024-02-02",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.poma.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 266052,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
+    "startDate": "2024-01-18",
+    "deadline": "2024-01-25",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 266051,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
+    "startDate": "2024-01-18",
+    "deadline": "2024-01-25",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265983,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 강원본부 기간제근로자(청년인턴) 채용 공고",
+    "startDate": "2024-01-16",
+    "deadline": "2024-01-31",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kotsa/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 265959,
+    "organization": "한국교육학술정보원",
+    "title": "2024년 제1차 직원(계약직 및 청년인턴) 채용",
+    "startDate": "2024-01-16",
+    "deadline": "2024-01-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 265895,
+    "organization": "오송첨단의료산업진흥재단",
+    "title": "오송첨단의료산업진흥재단 2024년 제1차 체험형 청년인턴 채용 공고",
+    "startDate": "2024-01-15",
+    "deadline": "2024-01-29",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kbiohealth.kr/recruit/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 265876,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 안전연구처 청년인턴 채용 공고",
+    "startDate": "2024-01-12",
+    "deadline": "2024-01-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kotsa.or.kr/portal/bbs/recruit_view.do?bbscCode=recruit&bbscSeqn=18666&menuCode=06030500",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 265796,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 전북본부(청년인턴) 채용 공고",
+    "startDate": "2024-01-11",
+    "deadline": "2024-01-26",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kotsa",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 265759,
+    "organization": "(주)한국가스기술공사",
+    "title": "대전충청지사 2024년 현장실무형 청년인턴 채용 공고",
+    "startDate": "2024-01-11",
+    "deadline": "2024-01-25",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kogastech.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265755,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
+    "startDate": "2024-01-11",
+    "deadline": "2024-01-18",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265753,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 서울지사)",
+    "startDate": "2024-01-11",
+    "deadline": "2024-01-18",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265752,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
+    "startDate": "2024-01-11",
+    "deadline": "2024-01-18",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265691,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
+    "startDate": "2024-01-10",
+    "deadline": "2024-01-17",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265641,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 경기지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265635,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 인천지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265625,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265624,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265623,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265622,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265621,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2024-01-09",
+    "deadline": "2024-01-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265537,
+    "organization": "국방과학연구소",
+    "title": "국방과학연구소 24년 상반기 임용 수시 공개채용",
+    "startDate": "2024-01-08",
+    "deadline": "2024-01-22",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://add.saramin.co.kr/_service/add/apply_site/info/sub3_1.asp",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 265501,
+    "organization": "(재)우체국물류지원단",
+    "title": "2024년 우체국물류지원단 상반기 정규직 및 공무직 채용 공고",
+    "startDate": "2024-01-05",
+    "deadline": "2024-01-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://pola.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 265440,
+    "organization": "한국전력공사",
+    "title": "2024년도 상반기 고졸 채용형 인턴 모집",
+    "startDate": "2024-01-04",
+    "deadline": "2024-01-18",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://recruit.kepco.co.kr:444/frt/main.do",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 265435,
+    "organization": "한국전력공사",
+    "title": "2024년도 상반기 대졸수준 채용공고",
+    "startDate": "2024-01-04",
+    "deadline": "2024-01-18",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://recruit.kepco.co.kr:444/frt/main.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 265434,
+    "organization": "(주)한국가스기술공사",
+    "title": "전북지사 2024년 현장 실무형 청년인턴 채용 공고",
+    "startDate": "2024-01-05",
+    "deadline": "2024-01-19",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://kogastech.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265431,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 자동차인증처 청년인턴 채용 공고",
+    "startDate": "2024-01-04",
+    "deadline": "2024-01-19",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kotsa.or.kr/portal/bbs/recruit_view.do?bbscCode=recruit&cateCode=&bbscSeqn=18657&pageNumb=1&sechCdtn=&sechKywd=&menuCode=06030500&viewYsno=Y",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 265419,
+    "organization": "(주)한국가스기술공사",
+    "title": "부산경남지사 2024년 현장 실무형 청년인턴 채용 공고",
+    "startDate": "2024-01-04",
+    "deadline": "2024-01-18",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kogastech.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265343,
+    "organization": "(주)한국가스기술공사",
+    "title": "삼척기지지사 2024년 현장실무형 청년인턴 채용공고",
+    "startDate": "2024-01-03",
+    "deadline": "2024-01-17",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kogastech.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 265310,
+    "organization": "한국장애인고용공단",
+    "title": "[한국장애인고용공단 보조공학센터] 2024년 체험형 청년인턴(기간제 근로자) 채용 공고",
+    "startDate": "2024-01-02",
+    "deadline": "2024-01-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&bbsCode=deptgongji&bbsCnId=202567&bbsNm=%EB%B6%80%EC%84%9C+%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD&menuId=MENU0895&adt1Code=&adt2Code=&adt1CodeArr=&registDeptCode=&searchCondition=sjcn&searchKeywor",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
+    ]
   }
 ]
