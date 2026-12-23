@@ -1,9 +1,9 @@
-"""2024년 12월 1일부터 시작해 2026년 12월 23일까지 마감한 공고 중, 빠진 것만 data/history.json에 더한다.
+"""2024년 1월 1일부터 시작해 2026년 12월 23일까지 마감한 공고 중, 빠진 것만 data/history.json에 더한다.
 
 - API의 날짜 조건은 시작일과 마감일을 함께 본다. 한 달씩 조회하면 다음 달에 마감하는 공고가 빠진다.
   그래서 전체를 한 기간으로 잡고 쪽을 끝까지 넘긴다.
 - 조건은 자동 갱신(fetch_jobs.py)과 똑같다. 이미 있는 공고는 새 분야 이름만 더한다.
-- 분야가 새로 생기면(전산·IT) 처음부터 다시 받는다.
+- 분야가 새로 생기거나 시작하는 날(START)을 바꾸면 처음부터 다시 받는다.
 - 한 쪽을 끝낼 때마다 저장하고, 끝낸 위치를 data/history-progress.json에 적어서 다음에 이어서 한다.
 - 다 받으면 검증까지 통과해야 끝났다고 한다.
 """
@@ -17,7 +17,8 @@ import fetch_jobs as base
 from check_institution import SearchClient, search, text
 from try_past_jobs import LimitError, escape, in_month, reasons_to_skip
 
-START = "2024-12-01"
+START = "2024-01-01"
+OLD_START = "2024-12-01"  # 진행 기록에 시작하는 날이 없으면 이날부터 받은 것이다
 # 이날 뒤에 마감하는 공고는 자동 갱신이 기록하고 있다. 날짜를 고정해야 며칠에 나눠 받아도 쪽이 밀리지 않는다
 END = "2026-12-23"
 PAGE_SIZES = [500, base.ROWS]  # 큰 쪽부터 해 보고, 안 되면 원래 크기로
@@ -41,7 +42,8 @@ EWP_DAYS = [
 
 def load_progress():
     """pageSize: 한 쪽 크기, nextPage: 다음에 받을 쪽, total: 전체 개수, seenIds: 받은 공고 번호,
-    codes: 검증할 기관의 코드, finished: 다 받았는지, requests: 날짜별 요청 수, fields: 받은 분야"""
+    codes: 검증할 기관의 코드, finished: 다 받았는지, requests: 날짜별 요청 수,
+    fields: 받은 분야, start: 받기 시작한 날"""
     try:
         with open(PROGRESS, encoding="utf-8") as file:
             data = json.load(file)
@@ -54,9 +56,12 @@ def load_progress():
             "codes": {name: list(codes) for name, codes in data["codes"].items()},
             "seenIds": list(data["seenIds"]),
             "fields": list(data.get("fields", ["기계", "전기·전자", "화학", "건설"])),
+            "start": str(data.get("start", OLD_START)),
         }
-        if set(base.FIELD_FILES) - set(progress["fields"]):
-            progress.update(nextPage=1, total=0, finished=False, seenIds=[], fields=list(base.FIELD_FILES))
+        if set(base.FIELD_FILES) - set(progress["fields"]) or progress["start"] != START:
+            progress.update(
+                nextPage=1, total=0, finished=False, seenIds=[], fields=list(base.FIELD_FILES), start=START
+            )
         return progress
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         raise base.FetchError(f"진행 기록({PROGRESS})을 읽지 못해서 멈췄어요.") from None
@@ -187,6 +192,20 @@ def crossing(history):
     ]
 
 
+def count_months(history):
+    """START가 있는 해의 달마다 접수를 시작한 기록이 몇 개인지. API에 옛날 공고가 없으면 여기서 보인다."""
+    year = START[:4]
+    counts = [sum(record["startDate"].startswith(f"{year}-{month:02d}") for record in history.values()) for month in range(1, 13)]
+    return [
+        f"### {year}년에 시작한 기록: {sum(counts)}개",
+        "",
+        "| " + " | ".join(f"{month}월" for month in range(1, 13)) + " |",
+        "|" + "---|" * 12,
+        "| " + " | ".join(str(count) for count in counts) + " |",
+        "",
+    ]
+
+
 def verify(client, progress, history, today):
     """(보고서 줄, 모두 통과했는지)를 돌려준다."""
     checks = []
@@ -291,6 +310,7 @@ def main():
         f"| 받은 위치 | {place} |",
         f"| 시작한 달과 마감한 달이 다른 공고 | {len(crossing(history))}개 |",
         "",
+        *count_months(history),
         *checks,
         f"API 요청 수: 이번에 {client.requests}번, 오늘 앞서 쓴 {used}번, "
         f"자동 갱신 몫 {RESERVED}번 = {client.requests + used + RESERVED}번 (하루 최대 {DAILY_LIMIT}번)",
