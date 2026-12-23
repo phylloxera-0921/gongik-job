@@ -426,11 +426,8 @@
       return (Date.parse(deadline) - Date.parse(today)) / DAY;
     }
 
-    // 카드에 보여줄 학력. 학력을 저장하기 전에 쌓은 지난 공고는 비워 두기
+    // 카드에 보여줄 학력
     function educationText(job) {
-      if (showingPast && !job.education) {
-        return "";
-      }
       return (job.education || []).join(", ") || "학력 확인 필요";
     }
 
@@ -512,10 +509,7 @@
       for (const name of job.hireTypes) {
         details.append(makeElement("span", name, "type " + typeClasses[name]));
       }
-      const education = educationText(job);
-      if (education) {
-        details.append(makeElement("span", education, "education"));
-      }
+      details.append(makeElement("span", educationText(job), "education"));
       if (job.startDate) {
         details.append(makeElement("span", shortDate(job.startDate) + " 시작", "start"));
       }
