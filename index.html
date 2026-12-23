@@ -585,6 +585,20 @@
       border-radius: 10px;
       /* 날짜 줄만 보라색으로 칠해서 위아래 주를 구별하기 */
       background: linear-gradient(#d3c9f0 25px, #ffffff 25px);
+      position: relative;
+      isolation: isolate;
+    }
+
+    /* 날짜 사이의 세로 점선. 공고 선 위에도 옅게 보이게 */
+    .week::before {
+      position: absolute;
+      inset: 25px 0 0;
+      background: linear-gradient(to right, transparent calc(100% - 1px), rgba(50, 40, 80, 0.4) 0) 0 0 / calc(100% / 7) 100%;
+      clip-path: inset(0 2px 0 0);
+      -webkit-mask: repeating-linear-gradient(#000000 0 3px, transparent 3px 6px);
+      mask: repeating-linear-gradient(#000000 0 3px, transparent 3px 6px);
+      content: "";
+      pointer-events: none;
     }
 
     /* PC에서 화면이 넓거나 휴대폰을 가로로 돌리면 한 줄에 2주씩. 짝이 없는 마지막 주는 반쪽 너비로 */
@@ -601,11 +615,11 @@
       display: none;
     }
 
-    /* 두 주 사이의 경계선. 공고 선 위에 그어서 어디서나 보이게 */
-    .two-weeks .week:not(.single) {
-      position: relative;
+    .two-weeks .week:not(.single)::before {
+      background-size: calc(100% / 14) 100%;
     }
 
+    /* 두 주 사이의 경계선. 공고 선 위에 그어서 어디서나 보이게 */
     .two-weeks .week:not(.single)::after {
       position: absolute;
       top: 0;
@@ -652,6 +666,16 @@
       line-height: 24px;
       text-align: left;
       white-space: nowrap;
+    }
+
+    /* 세로선이 기관 이름을 가리지 않게 이름을 선보다 위에 */
+    .bar span {
+      display: inline-block;
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      background: inherit;
+      vertical-align: top;
     }
 
     /* 시작하는 날에 진한 세로줄 */
@@ -1288,7 +1312,8 @@
     function makeBar({ job, start, end, lastYear }, starts, detail, week) {
       const kind = findKind(job);
       const name = job.organization.replace(/\(주\)|\(재\)|주식회사|재단법인/g, "").trim();
-      const bar = makeElement("button", name, "bar " + kind.className);
+      const bar = makeElement("button", "", "bar " + kind.className);
+      bar.append(makeElement("span", name));
       bar.classList.toggle("starts", starts);
       bar.classList.toggle("last-year", lastYear);
       bar.type = "button";
