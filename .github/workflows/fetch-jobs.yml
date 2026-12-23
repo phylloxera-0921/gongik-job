@@ -6,6 +6,7 @@ on:
   # 자동 실행. 시간은 UTC 기준이고 한국 시간은 9시간 빨라요
   schedule:
     - cron: "17 23 * * *" # 한국 시간 오전 8시 17분
+    - cron: "17 4 * * *" # 한국 시간 오후 1시 17분
     - cron: "17 9 * * *" # 한국 시간 오후 6시 17분
 
 permissions:
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30 # 재시도하며 기다리는 시간 포함
     steps:
       - uses: actions/checkout@v5
         with:

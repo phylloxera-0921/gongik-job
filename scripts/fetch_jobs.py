@@ -23,7 +23,7 @@ API_URL = "https://apis.data.go.kr/1051000/recruitment/list"
 STATUS = "data/status.json"
 ROWS = 100
 MAX_PAGES = 100
-RETRY_WAIT = 3
+RETRY_WAITS = [60, 180, 300]  # 다시 시도하기 전에 기다리는 시간(초): 1분, 3분, 5분
 
 # API 응답에 꼭 있어야 하는 항목 이름
 FIELDS = [
@@ -63,6 +63,10 @@ class FetchError(Exception):
     """사용자에게 보여줄 실패 이유"""
 
 
+class TemporaryError(FetchError):
+    """잠시 뒤 다시 시도하면 나아질 수 있는 실패 (연결 실패, 시간 초과, 서버 오류)"""
+
+
 def read_key():
     key = os.environ.get("DATA_API_KEY", "").strip()
     if not key:
@@ -82,7 +86,17 @@ def hide_key(text, key):
 
 
 def shorten(text):
-    return " ".join(str(text).split())[:300]
+    """긴 글을 줄인다. 인증키가 잘려서 일부만 남지 않게 먼저 가린다."""
+    key = urllib.parse.unquote(os.environ.get("DATA_API_KEY", "").strip())
+    return " ".join(hide_key(str(text), key).split())[:300]
+
+
+def read_error(error):
+    """오류 응답의 내용을 읽는다. 읽는 중에 끊기면 빈 글자를 돌려준다."""
+    try:
+        return shorten(error.read().decode("utf-8", errors="replace"))
+    except (OSError, http.client.HTTPException):
+        return ""
 
 
 def request_page(key, page):
@@ -93,25 +107,21 @@ def request_page(key, page):
         "pageNo": page,
         "ongoingYn": "Y",
     })
-    reason = ""
-    for attempt in range(3):
-        if attempt:
-            time.sleep(RETRY_WAIT)
-        try:
-            with urllib.request.urlopen(f"{API_URL}?{query}", timeout=30) as response:
-                body = response.read().decode("utf-8", errors="replace")
-            break
-        except urllib.error.HTTPError as error:
-            detail = shorten(error.read().decode("utf-8", errors="replace"))
-            reason = f"API가 오류를 보냈어요 (HTTP {error.code}): {detail}"
-            if error.code in (401, 403):
-                reason += " / 인증키가 맞는지, API 활용신청이 승인됐는지 확인해 주세요."
-            if error.code < 500:
-                raise FetchError(reason) from None
-        except (OSError, http.client.HTTPException) as error:
-            reason = f"API 서버에 연결하지 못했어요: {shorten(error)}"
-    else:
-        raise FetchError(reason)
+    try:
+        with urllib.request.urlopen(f"{API_URL}?{query}", timeout=30) as response:
+            body = response.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as error:
+        detail = read_error(error)
+        reason = f"API가 오류를 보냈어요 (HTTP {error.code}): {detail}"
+        # 서버 오류(5xx)로 와도 내용이 인증키 문제면 다시 시도하지 않는다
+        key_problem = error.code in (401, 403) or re.search(r"SERVICE[_ ]?KEY", detail, re.IGNORECASE)
+        if key_problem:
+            reason += " / 인증키가 맞는지, API 활용신청이 승인됐는지 확인해 주세요."
+        elif error.code >= 500:
+            raise TemporaryError(reason) from None
+        raise FetchError(reason) from None
+    except (OSError, http.client.HTTPException) as error:
+        raise TemporaryError(f"API 서버에 연결하지 못했어요: {shorten(error)}") from None
 
     try:
         data = json.loads(body)
@@ -202,6 +212,22 @@ def make_job(item):
         ],
         "url": url,
     }
+
+
+def fetch_with_retry(key):
+    """일시적인 실패면 기다렸다가 처음부터 다시 받는다. (받은 결과, 시도한 횟수)를 돌려준다."""
+    attempts = len(RETRY_WAITS) + 1
+    for attempt in range(1, attempts + 1):
+        try:
+            return fetch_all(key), attempt
+        except TemporaryError as error:
+            if attempt == attempts:
+                raise FetchError(f"{attempts}번 시도했지만 모두 실패했어요. 마지막 이유: {error}") from None
+            wait = RETRY_WAITS[attempt - 1]
+            message = f"{attempt}번째 시도 실패: {error} / {wait // 60}분 뒤 다시 시도할게요."
+            # 기다리는 동안에도 로그에 바로 보이게 한다
+            print(hide_key(message, key), flush=True)
+            time.sleep(wait)
 
 
 def split_list(item, name):
@@ -402,7 +428,7 @@ def main():
     key = ""
     try:
         key = read_key()
-        items, total, pages = fetch_all(key)
+        (items, total, pages), attempt = fetch_with_retry(key)
         # 저장하지 않을 공고까지 모두 검사해서 응답 모양이 바뀌면 바로 알아챈다
         checked = [make_job(item) for item in items]
         if not any(job["url"] for job in checked):
@@ -431,7 +457,7 @@ def main():
         return 1
 
     counts = ", ".join(f"{field} {len(group)}개" for field, group in kept.items())
-    result = f"공고를 저장할게요. ({counts})"
+    result = f"{attempt}번 만에 성공했어요. 공고를 저장할게요. ({counts})"
     print(result)
     add_summary(f"## ✅ 성공\n\n{result}")
     return 0
