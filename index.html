@@ -274,11 +274,7 @@
       text-decoration: none;
     }
 
-    a.card:active {
-      background: #ebe6f8;
-    }
-
-    /* 목록의 한 줄: 카드와 버튼을 흰 상자 하나로 묶기 */
+    /* 공고 하나: 카드와 버튼을 흰 상자 하나로 묶기 */
     .job {
       overflow: hidden;
       margin-bottom: 8px;
@@ -469,11 +465,6 @@
       color: var(--text-soft);
     }
 
-    .no-link {
-      margin-top: 4px;
-      color: var(--text-soft);
-    }
-
     /* 고용형태 표시 */
     .type {
       padding: 0 10px;
@@ -583,6 +574,36 @@
       padding-bottom: 4px;
       border-radius: 10px;
       background: #ffffff;
+    }
+
+    /* PC에서 화면이 넓으면 한 줄에 2주씩. 짝이 없는 마지막 주는 반쪽 너비로 */
+    .two-weeks .week-names,
+    .two-weeks .week:not(.single) {
+      grid-template-columns: repeat(14, minmax(0, 1fr));
+    }
+
+    .two-weeks .week.single {
+      width: calc(50% - 12px);
+    }
+
+    #season:not(.two-weeks) .second-week {
+      display: none;
+    }
+
+    /* 두 주 사이의 경계선. 공고 선 위에 그어서 어디서나 보이게 */
+    .two-weeks .week:not(.single) {
+      position: relative;
+    }
+
+    .two-weeks .week:not(.single)::after {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: calc(50% - 2px);
+      width: 3px;
+      background: #8a82a3;
+      content: "";
+      pointer-events: none;
     }
 
     .date {
@@ -713,6 +734,7 @@
     </div>
     <div class="week-names" aria-hidden="true">
       <span class="sunday">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+      <span class="sunday second-week">일</span><span class="second-week">월</span><span class="second-week">화</span><span class="second-week">수</span><span class="second-week">목</span><span class="second-week">금</span><span class="second-week">토</span>
     </div>
     <div id="calendar"></div>
   </section>
@@ -767,6 +789,7 @@
       "device-mobile": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=",
       "device-pc": "https://job.alio.go.kr/recruitview.do?idx=",
     };
+    const wideScreen = window.matchMedia("(min-width: 720px)");
     // 처음에는 기기에 맞춰 고르고, 직접 고르면 브라우저에 저장하기
     let currentDevice = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "device-mobile" : "device-pc";
     const DAY = 24 * 60 * 60 * 1000;
@@ -926,28 +949,15 @@
       return card;
     }
 
-    // 카드 전체가 채용 사이트 링크인 카드 (채용 시기 화면). 링크가 없는 공고는 눌리지 않아요
-    function makeLinkCard(job) {
-      const card = makeCard(job);
-      if (!job.url) {
-        card.append(makeElement("p", "공고 링크 없음", "no-link"));
-        return card;
-      }
-      const link = makeLink("", job.url);
-      link.className = "card";
-      link.append(...card.childNodes);
-      return link;
-    }
-
     function makeLink(text, url) {
       const link = makeElement("a", text);
       link.href = url;
       return link;
     }
 
-    // 공고 하나를 목록의 한 줄로 만드는 함수
-    function makeItem(job) {
-      const item = makeElement("li", "", "job");
+    // 카드와 버튼을 묶어서 공고 하나를 만드는 함수. 목록에서는 li, 달력에서는 div
+    function makeItem(job, tag) {
+      const item = makeElement(tag, "", "job");
       const links = makeElement("div", "", "links");
       // 채용 사이트 주소가 없는 공고는 공고문 버튼만 보여주기
       if (job.url) {
@@ -995,7 +1005,7 @@
         (!job.deadline || daysLeft(job.deadline) >= 0)
       ));
       list.replaceChildren();
-      list.append(...visible.sort(sorts[currentSort]).map(makeItem));
+      list.append(...visible.sort(sorts[currentSort]).map((job) => makeItem(job, "li")));
       message.textContent = "해당하는 공고가 없어요.";
       message.hidden = visible.length > 0;
     }
@@ -1052,7 +1062,7 @@
       const setOpen = (value) => {
         button.setAttribute("aria-expanded", value);
         items.forEach((item) => item.remove());
-        items = value ? found.map(makeItem) : [];
+        items = value ? found.map((job) => makeItem(job, "li")) : [];
         title.after(...items);
       };
       setOpen(open);
@@ -1173,8 +1183,12 @@
       showSeasonMonths(word, makePeriods(searched), firstMonth, lastMonth);
 
       calendar.replaceChildren();
-      for (let sunday = from; sunday <= to; sunday += 7) {
-        showWeek(sunday, periods.filter((period) => period.start <= sunday + 6 && period.end >= sunday));
+      const twoWeeks = currentDevice === "device-pc" && wideScreen.matches;
+      season.classList.toggle("two-weeks", twoWeeks);
+      const step = twoWeeks ? 14 : 7;
+      for (let sunday = from; sunday <= to; sunday += step) {
+        const saturday = Math.min(sunday + step - 1, to);
+        showWeek(sunday, saturday, periods.filter((period) => period.start <= saturday && period.end >= sunday));
       }
       season.hidden = false;
       message.hidden = true;
@@ -1210,16 +1224,17 @@
       }
     }
 
-    // 한 주를 그리기
-    function showWeek(sunday, periods) {
-      const week = makeElement("div", "", "week");
+    // 달력 한 줄(1주나 2주)을 그리기
+    function showWeek(sunday, saturday, periods) {
+      const days = saturday - sunday + 1;
+      const week = makeElement("div", "", days === 7 ? "week single" : "week");
       const detail = makeElement("div", "", "season-job");
       const today = toDay(getToday());
 
-      for (let index = 0; index < 7; index += 1) {
+      for (let index = 0; index < days; index += 1) {
         const date = toDate(sunday + index);
         const classes = ["date"];
-        if (index === 0) {
+        if (index % 7 === 0) {
           classes.push("sunday");
         }
         if (date.slice(0, 7) !== currentMonth) {
@@ -1231,7 +1246,7 @@
         week.append(makeElement("span", Number(date.slice(8)), classes.join(" ")));
       }
 
-      // 이번 주에 시작한 공고를 위에, 그 안에서는 실제 공고를 작년 기록보다 위에
+      // 이 줄의 날짜에 시작한 공고를 위에, 그 안에서는 실제 공고를 작년 기록보다 위에
       const startsNow = (period) => period.start >= sunday;
       periods.sort((a, b) =>
         startsNow(b) - startsNow(a) || a.lastYear - b.lastYear || a.start - b.start || a.job.id - b.job.id
@@ -1241,7 +1256,7 @@
       const lines = [];
       for (const period of periods) {
         const left = Math.max(period.start - sunday, 0);
-        const right = Math.min(period.end - sunday, 6);
+        const right = Math.min(period.end, saturday) - sunday;
         let line = lines.findIndex((used) => used.every((other) => right < other.left || left > other.right));
         if (line === -1) {
           line = lines.push([]) - 1;
@@ -1276,7 +1291,7 @@
         detail.replaceChildren();
         if (!open) {
           const title = `${job.startDate.slice(0, 4)}년 ${shortDate(job.startDate)} 시작`;
-          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), makeLinkCard(job));
+          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), makeItem(job, "div"));
         }
       });
       return bar;
@@ -1446,6 +1461,9 @@
         showJobs();
       });
     }
+
+    // 창 크기가 바뀌면 달력을 1주씩이나 2주씩으로 다시 그리기
+    wideScreen.addEventListener("change", showJobs);
 
     showDevice();
     loadJobs();
