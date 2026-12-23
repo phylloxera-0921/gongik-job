@@ -234,6 +234,68 @@
       color: var(--text-soft);
     }
 
+    /* 달력 카드의 "지난 모집 보기" */
+    .show-records {
+      display: block;
+      width: calc(100% - 24px);
+      min-height: 44px;
+      margin: 0 12px 12px;
+      border-radius: 12px;
+      background: var(--tab-background);
+      color: var(--purple);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .records {
+      padding: 0 16px 14px;
+    }
+
+    .records h4 {
+      margin: 8px 0 4px;
+      font-size: 16px;
+    }
+
+    .records h4 span {
+      margin-left: 6px;
+      color: var(--text-soft);
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .records ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    .records li {
+      padding: 7px 0;
+      border-top: 1px solid var(--tab-background);
+    }
+
+    .record-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 8px;
+    }
+
+    .records p,
+    .no-records {
+      color: var(--text-soft);
+      font-size: 14px;
+    }
+
+    .no-records {
+      padding: 0 16px 14px;
+    }
+
+    .current-label {
+      color: var(--purple);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
     /* 고용형태 버튼과 정렬 */
     .tools {
       display: flex;
@@ -1586,6 +1648,74 @@
       calendar.append(week, detail);
     }
 
+    // 기록이 시작되는 해와 달. 이보다 앞선 공고는 받지 않았어요
+    const FIRST_YEAR = 2024;
+    const FIRST_YEAR_NOTE = "12월 기록만 있어요";
+    // 한 해에 보여줄 최대 개수. 공고가 아주 많은 기관 때문에 화면이 너무 길어지지 않게
+    const MAX_RECORDS = 10;
+
+    // 같은 기관이 고른 분야에서 언제 모집했는지 해마다 보여주는 버튼과 목록
+    function makeRecords(job) {
+      const found = jobs.filter((other) =>
+        other.organization === job.organization && other.startDate && other.deadline &&
+        other.fields.includes(fields[currentField].name) &&
+        matchesView(other) && !isContract(other) && !isPermanent(other) &&
+        (includeGraduate || !isGraduateOnly(other))
+      );
+      const count = found.filter((other) => other.id !== job.id).length;
+      if (count === 0) {
+        return [makeElement("p", "이 기관의 다른 모집 기록이 없어요.", "no-records")];
+      }
+
+      const button = makeElement("button", `지난 모집 보기 (${count}개)`, "show-records");
+      button.type = "button";
+      button.setAttribute("aria-expanded", "false");
+      const box = makeElement("div", "", "records");
+      box.hidden = true;
+      // 최근 해부터, 한 해 안에서는 시작일 순서로
+      const lastYear = Math.max(Number(getToday().slice(0, 4)), ...found.map((other) => Number(other.startDate.slice(0, 4))));
+      for (let year = lastYear; year >= FIRST_YEAR; year -= 1) {
+        const records = found
+          .filter((other) => other.startDate.startsWith(`${year}-`))
+          .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.id - b.id);
+        const heading = makeElement("h4", `${year}년`);
+        if (year === FIRST_YEAR) {
+          heading.append(makeElement("span", FIRST_YEAR_NOTE));
+        }
+        box.append(heading);
+        if (records.length === 0) {
+          box.append(makeElement("p", "모집 기록 없음"));
+          continue;
+        }
+        const rows = makeElement("ul", "");
+        rows.append(...records.slice(0, MAX_RECORDS).map((other) => makeRecord(other, other.id === job.id)));
+        box.append(rows);
+        if (records.length > MAX_RECORDS) {
+          box.append(makeElement("p", `외 ${records.length - MAX_RECORDS}개는 "지난 공고"에서 기관명을 검색하면 볼 수 있어요.`));
+        }
+      }
+
+      button.addEventListener("click", () => {
+        box.hidden = !box.hidden;
+        button.setAttribute("aria-expanded", !box.hidden);
+        button.textContent = box.hidden ? `지난 모집 보기 (${count}개)` : "지난 모집 닫기";
+      });
+      return [button, box];
+    }
+
+    // 지난 모집 한 줄: 접수 기간, 고용형태, 제목
+    function makeRecord(job, current) {
+      const row = makeElement("li", "", current ? "current" : "");
+      const line = makeElement("div", "", "record-line");
+      line.append(makeElement("strong", `${shortDate(job.startDate)} ~ ${shortDate(job.deadline)}`));
+      line.append(...job.hireTypes.map((name) => makeElement("span", name, "type " + typeClasses[name])));
+      if (current) {
+        line.append(makeElement("span", "지금 보는 공고", "current-label"));
+      }
+      row.append(line, makeElement("p", job.title));
+      return row;
+    }
+
     // 공고 하나의 선. 누르면 그 주 아래에 공고가 펼쳐져요
     function makeBar({ job, start, end, lastYear }, starts, detail, week) {
       const kind = findKind(job);
@@ -1608,7 +1738,12 @@
         detail.replaceChildren();
         if (!open) {
           const title = `${job.startDate.slice(0, 4)}년 ${shortDate(job.startDate)} 시작`;
-          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), makeItem(job, "div"));
+          const item = makeItem(job, "div");
+          // 무기계약직은 지난 기록을 남기지 않아서 버튼도 없어요
+          if (!isPermanent(job)) {
+            item.append(...makeRecords(job));
+          }
+          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), item);
         }
       });
       return bar;
