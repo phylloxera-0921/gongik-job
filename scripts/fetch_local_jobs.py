@@ -1,7 +1,8 @@
-"""지방공기업 공고를 받아 신입이 지원할 수 있는 정규직·인턴 공고를 저장한다. (제주 제외)
+"""지방공기업 공고를 받아 신입이 지원할 수 있는 정규직·무기계약직·인턴·계약직 공고를 저장한다. (제주 제외)
 
 - fetch_jobs.py가 중앙 공고를 저장한 다음에 실행한다. 실패해도 중앙 공고 파일은 건드리지 않는다.
-- data/local-jobs.json: 지금 올라와 있는 공고 중 기계직이거나, 기계직인지 확인이 필요한 공고
+- data/local-jobs.json: 지금 올라와 있는 공고 중 기계직이거나, 기계직인지 확인이 필요한 공고.
+  기간제·계약직은 기계직이 확실한 것만 넣는다
 - data/local-history.json: 조건에 맞는 공고를 분야와 상관없이 계속 쌓은 기록. 마감돼도 지우지 않는다
 - data/local-status.json: 모든 지역을 빠짐없이 확인한 마지막 시각
 """
@@ -49,7 +50,9 @@ FIELDS = ["NO", "ENT_TITLE", "ENT_NAME", "SIDO_CD", "PUB_DATE", "PUB_END_DATE", 
 ENTRY = {"신입", "신입+경력"}
 KNOWN_ENTRY = ENTRY | {"경력"}
 REGULAR = "일반정규직"
-KNOWN_TYPES = {REGULAR, "인턴", "기간제", "일반계약직", "전문계약직", "무기계약직", "비상임"}
+PERMANENT = "무기계약직"
+CONTRACTS = {"기간제", "일반계약직", "전문계약직"}
+KNOWN_TYPES = {REGULAR, PERMANENT, *CONTRACTS, "인턴", "비상임"}
 UNKNOWN_INTERN = "인턴(유형 확인 필요)"
 
 # 채용 공고가 아니라 결과나 일정을 알리는 글
@@ -72,12 +75,33 @@ OTHER_JOB = re.compile(
     r"간호|의사|전문의|의무직|진료|약사|치료사|치위생|임상|방사선|병리|응급|요양|영양|조리|미화|청소|경비|주차|"
     r"운전|버스|복지|돌봄|보육|교사|교육|강사|지도|상담|수영|헬스|체육|사서|도서|문화|공연|전시|학예|예술|연구|"
     r"행정|사무|회계|재무|경영|기획|홍보|마케팅|감사|전산|정보|투자|금융|보증|이사|임원|대표|원장|실장|처장|팀장|"
-    r"본부장|센터장|전문위원|변호사|노무|원무|역무|매표|건축|토목|전기|조경|소방|통신|환경|관광|수의|청소년|디자인|사장|사감|무용|회원관리"
+    r"본부장|센터장|전문위원|변호사|노무|원무|역무|매표|건축|토목|전기|조경|소방|통신|환경|관광|수의|청소년|디자인|사장|계획\s*수립|사감|무용|회원관리"
 )
 ORGANIZATION = re.compile(
     r"[가-힣A-Za-z·]*(?:공단|공사|재단|진흥원|연구원|의료원|기술원|병원|테크노파크|사회서비스원|수련원|지원센터)(?=[^가-힣]|$)"
 )
-NO_DETAIL = re.compile(r"(공고|기술서|첨부|붙임|홈페이지|파일).{0,15}(참조|참고|확인)")
+
+# 계약 기간: "계약기간: 1년", "근무기간 2027.1.1.~12.31."처럼 이름표가 붙었거나 "기간제(6개월)"처럼 바로 옆에 적힌 것만
+PERIOD_VALUE = (
+    r"(?:(?:채용|임용|계약|근로|근무)\s*(?:일|시작일|개시일)?\s*(?:로?부터|~)\s*)?"
+    r"(?:(?:\d{2,4}\s*[.년]\s*)?\d{1,2}\s*[.월]\s*\d{1,2}\s*[.일]?\s*(?:\([가-힣]\))?\s*(?:~|-|부터)\s*"
+    r"(?:\d{2,4}\s*[.년]\s*)?\d{1,2}\s*[.월]\s*\d{1,2}\s*[.일]?|\d+\s*개월|\d{1,2}\s*년(?!\s*\d))"
+)
+PERIODS = [
+    re.compile(rf"(?:계약|근로|근무|고용|임용)\s*기간\s*[:：\-)]?\s*({PERIOD_VALUE})"),
+    re.compile(r"(?:기간제|계약직)[가-힣]*\s*\(\s*(\d+\s*개월|\d\s*년)\s*\)"),
+]
+
+# 자격 칸의 "경력 3년 이상", "3년 이상 경력자"
+CAREERS = [
+    re.compile(r"경력[^0-9]{0,8}(\d+)\s*(년|개월)\s*이상"),
+    re.compile(r"(\d+)\s*(년|개월)\s*이상[^0-9]{0,12}경력"),
+]
+# 경력 대신 자격증이나 학력으로도 되거나, 우대 사항이거나, 일부 직급만 해당하면 분명하지 않다
+OPTIONAL_CAREER = re.compile(
+    r"우대|가점|한정|(?:자격증?|면허증?|기사|기능사|학위|졸업자?|소지자?|취득자?)\s*(?:또는|이거나|혹은)|"
+    r"(?:또는|이거나|혹은).*(?:자격증|면허|기사|기능사|학위|졸업)"
+)
 
 
 class ShortClient(LocalClient):
@@ -158,18 +182,53 @@ def check_rows(rows, warnings):
 
 
 def hire_types(row):
-    """화면에 보여줄 고용형태. 정규직도 인턴도 아니면 빈 목록"""
+    """화면에 보여줄 고용형태. 비상임처럼 보여주지 않는 것이면 빈 목록"""
     text = f"{value(row, 'ENT_TITLE')} {value(row, 'POSITION')}"
-    names = ["정규직"] if value(row, "JOB_TYPE") == REGULAR else []
+    job_type = value(row, "JOB_TYPE")
+    names = {REGULAR: ["정규직"], PERMANENT: [PERMANENT]}.get(job_type, [])
     is_doctor = re.search("수련의|전공의|레지던트", text)
-    if (value(row, "JOB_TYPE") == "인턴" or re.search(r"(청년|체험형|채용형|채용연계형)\s*인턴|인턴\s*\(", text)) and not is_doctor:
+    if (job_type == "인턴" or re.search(r"(청년|체험형|채용형|채용연계형)\s*인턴|인턴\s*\(", text)) and not is_doctor:
         kinds = []
         if re.search("채용형|채용연계형|정규직\\s*전환", text):
             kinds.append("채용형 인턴")
         if "체험형" in text:
             kinds.append("체험형 인턴")
         names += kinds or [UNKNOWN_INTERN]
+    if not names and job_type in CONTRACTS and not is_doctor:
+        names = [job_type]
     return names
+
+
+def is_contract(job):
+    return all(name in CONTRACTS for name in job["hireTypes"])
+
+
+def is_shown(job):
+    """화면에 보여줄 공고인지. 기간제·계약직은 기계직이 확실한 것만"""
+    return job["mechanical"] == "yes" or job["mechanical"] == "check" and not is_contract(job)
+
+
+def contract_period(row):
+    """계약 기간이 분명히 적혀 있으면 그대로, 아니면 빈 글자"""
+    for name in ("ENT_TITLE", "POSITION", "DUTY_DETAIL", "JOB_SEEK_ETC"):
+        for pattern in PERIODS:
+            found = pattern.search(value(row, name))
+            if found:
+                return found.group(1).strip()
+    return ""
+
+
+def career(row):
+    """자격 칸에 필요한 경력이 분명히 적혀 있으면 "경력 3년 이상"처럼, 아니면 빈 글자"""
+    found = []
+    for number in range(1, 5):
+        text = value(row, f"ENT_LICENSE{number}")
+        if OPTIONAL_CAREER.search(text):
+            continue
+        match = next(filter(None, (pattern.search(text) for pattern in CAREERS)), None)
+        if match:
+            found.append(f"{int(match[1])}{match[2]} 이상")
+    return "경력 " + ", ".join(dict.fromkeys(found)) if found else ""
 
 
 def around(pattern, text):
@@ -208,9 +267,7 @@ def judge(row):
     for label, text in texts.items():
         if OTHER_JOB.search(text):
             return "no", f"{label}: {around(OTHER_JOB, text)}"
-    duty = texts["업무 내용"].strip()
-    if duty and not NO_DETAIL.search(duty):
-        return "no", f"업무 내용: {clean(duty, 50)}"
+    # "업무보조 등"처럼 업무 내용이 있어도 어느 분야인지 알 수 없으면 다른 분야로 단정하지 않는다
     return "check", f"제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: {clean(recruit) or '비어 있음'})"
 
 
@@ -240,6 +297,8 @@ def make_job(row, today):
         "region": REGIONS.get(region, region),
         # 거주지 제한이 있다고 나온 공고만 지역을 적는다. 비어 있어도 제한이 없다는 뜻은 아니다
         "residence": (value(row, "LOCAL_NAME") or "지역은 공고문 확인") if limited else "",
+        "contractPeriod": contract_period(row),
+        "career": career(row),
         "mechanical": judged,
         "reason": reason,
         # 나중에 다른 분야도 가를 수 있게 원문을 남긴다
@@ -261,26 +320,48 @@ def load(path):
 
 
 def select(rows, today, warnings):
-    """조건을 차례로 적용한다. (조건별 개수, 남은 공고, 채용이 아니라서 뺀 줄)을 돌려준다."""
+    """조건을 차례로 적용한다. (조건별 개수, 남은 공고, 빠진 공고)를 돌려준다."""
     steps = []
     rows = [row for row in rows if not value(row, "SIDO_CD").startswith(EXCLUDED)]
     steps.append(("받은 공고 (제주 제외)", len(rows)))
-    notices = [row for row in rows if NOTICE.search(value(row, "ENT_TITLE"))]
-    rows = [row for row in rows if not NOTICE.search(value(row, "ENT_TITLE"))]
+    dropped = {"채용이 아니라고 보고 뺀 글": [], "신입 조건에서 빠진 공고": [], "고용형태에서 빠진 공고": []}
+
+    def keep(rows, test, label, reason):
+        dropped[label] = [(row, reason(row)) for row in rows if not test(row)]
+        return [row for row in rows if test(row)]
+
+    rows = keep(rows, lambda row: not NOTICE.search(value(row, "ENT_TITLE")), "채용이 아니라고 보고 뺀 글",
+                lambda row: "제목: " + around(NOTICE, value(row, "ENT_TITLE")))
     steps.append(("→ 합격자 발표 등 채용이 아닌 글 제외", len(rows)))
-    rows = [row for row in rows if value(row, "EMPLOY_GB") in ENTRY]
+    rows = keep(rows, lambda row: value(row, "EMPLOY_GB") in ENTRY, "신입 조건에서 빠진 공고",
+                lambda row: "신입/경력: " + (clean(value(row, "EMPLOY_GB")) or "비어 있음"))
     steps.append(("→ 신입 가능", len(rows)))
-    rows = [row for row in rows if hire_types(row)]
-    steps.append(("→ 정규직·인턴 (기록에 쌓는 기준)", len(rows)))
+    rows = keep(rows, hire_types, "고용형태에서 빠진 공고",
+                lambda row: "고용형태: " + (clean(value(row, "JOB_TYPE")) or "비어 있음"))
+    steps.append(("→ 정규직·무기계약직·인턴·계약직 (기록에 쌓는 기준)", len(rows)))
     jobs = []
     for row in rows:
         try:
             jobs.append(make_job(row, today))
         except base.FetchError as error:
             warnings.append(f"공고 하나를 건너뛰었어요 ({clean(value(row, 'NO'))}): {error}")
-    for judged, label in (("yes", "기계직"), ("check", "기계직 확인 필요"), ("no", "다른 분야 (기록에만 저장)")):
-        steps.append((f"　· {label}", sum(job["mechanical"] == judged for job in jobs)))
-    return steps, jobs, notices
+    steps += [(f"　· {label}", len(group)) for label, group in split(jobs)]
+    return steps, jobs, dropped
+
+
+def split(jobs):
+    """실행 결과에 나눠서 보여줄 묶음"""
+    def group(judged, contract):
+        return [job for job in jobs if job["mechanical"] == judged and is_contract(job) == contract]
+
+    return [
+        ("기계직", group("yes", False)),
+        ("기계직 확인 필요", group("check", False)),
+        ("다른 분야 (기록에만 저장)", group("no", False)),
+        ("계약직: 기계직 (\"계약직 포함\"을 켜면 보임)", group("yes", True)),
+        ("계약직: 기계직인지 확실하지 않음 (기록에만 저장)", group("check", True)),
+        ("계약직: 다른 분야 (기록에만 저장)", group("no", True)),
+    ]
 
 
 def table(header, rows):
@@ -288,24 +369,32 @@ def table(header, rows):
     return lines + ["| " + " | ".join(escape(str(cell)) for cell in row) + " |" for row in rows] + [""]
 
 
-def make_report(steps, jobs, notices, counts, warnings, requests):
+def folded(title, lines):
+    """길어서 접어 두는 표"""
+    return ["<details>", f"<summary>{title}</summary>", "", *lines, "</details>", ""]
+
+
+def make_report(steps, jobs, dropped, counts, warnings, requests):
     lines = ["## 지방공기업 공고", ""]
     lines += [f"⚠️ {escape(warning)}\n" for warning in warnings]
     lines += table(["조건", "공고 수"], steps)
     types = Counter(name for job in jobs for name in job["hireTypes"])
     lines += ["고용형태: " + (", ".join(f"{name} {count}개" for name, count in types.items()) or "없음"), ""]
-    for judged, title in (("yes", "기계직으로 판단한 공고"), ("check", "기계직 확인 필요"), ("no", "다른 분야로 판단한 공고")):
-        group = [job for job in jobs if job["mechanical"] == judged]
-        lines += [f"### {title}: {len(group)}개", ""]
-        if group:
-            lines += table(["지역", "기관", "제목", "고용형태", "이유"], [
-                (job["region"], clean(job["organization"]), clean(job["title"]), ", ".join(job["hireTypes"]), job["reason"])
-                for job in group
-            ])
-    lines += [f"### 채용이 아니라고 보고 뺀 글: {len(notices)}개", ""]
-    lines += [f"- {escape(clean(value(row, 'ENT_NAME')))}: {escape(clean(value(row, 'ENT_TITLE')))}" for row in notices]
+    for title, group in split(jobs):
+        rows = table(["지역", "기관", "제목", "고용형태", "이유", "경력·계약 기간"], [
+            (job["region"], clean(job["organization"]), clean(job["title"]), ", ".join(job["hireTypes"]), job["reason"],
+             " / ".join(filter(None, (job["career"], job["contractPeriod"]))) or "적혀 있지 않음")
+            for job in group
+        ])
+        title = f"{title}: {len(group)}개"
+        # 화면에 안 나오는 공고는 많아서 접어 둔다
+        lines += [f"### {title}", "", *rows] if group and is_shown(group[0]) else folded(title, rows)
+    for title, group in dropped.items():
+        lines += folded(f"{title}: {len(group)}개", table(["지역", "기관", "제목", "이유"], [
+            (REGIONS.get(value(row, "SIDO_CD"), clean(value(row, "SIDO_CD"))), clean(value(row, "ENT_NAME")), clean(value(row, "ENT_TITLE")), reason)
+            for row, reason in group
+        ]))
     lines += [
-        "",
         "지역별 받은 공고: " + ", ".join(f"{CODES.get(code, code)} {count}" for code, count in counts.items()),
         "",
         f"요청 수: {requests}번 (최대 {MAX_REQUESTS}번)",
@@ -324,7 +413,7 @@ def main():
         if not rows:
             raise base.FetchError("받은 공고가 없어요. " + " / ".join(warnings))
         check_rows(rows, warnings)
-        steps, jobs, notices = select(rows, today, warnings)
+        steps, jobs, dropped = select(rows, today, warnings)
 
         # 조회하지 못한 지역은 전에 받아 둔 공고를 그대로 둔다
         lost = [CODES[code] for code in failed if code in CODES]
@@ -332,7 +421,7 @@ def main():
         if lost:
             warnings.append(f"조회하지 못한 지역({', '.join(lost)})은 전에 받은 공고 {len(kept)}개를 그대로 뒀어요.")
         history = {**load(HISTORY), **{job["id"]: job for job in jobs}}
-        shown = {job["id"]: job for job in [*kept, *jobs] if job["mechanical"] != "no"}
+        shown = {job["id"]: job for job in [*kept, *jobs] if is_shown(job)}
 
         def newest(records):
             return sorted(records.values(), key=lambda job: job["id"], reverse=True)
@@ -341,7 +430,7 @@ def main():
         base.save(JOBS, newest(shown))
         if not lost:
             base.save(STATUS, {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds")})
-        report = base.hide_key(make_report(steps, jobs, notices, counts, warnings, client.requests), key)
+        report = base.hide_key(make_report(steps, jobs, dropped, counts, warnings, client.requests), key)
         for warning in warnings:
             print("::warning::지방: " + base.hide_key(warning, key).replace("%", "%25"))
         print(report)

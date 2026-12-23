@@ -200,10 +200,15 @@
       line-height: 22px;
     }
 
-    .residence {
+    .condition {
       margin-top: 5px;
       color: var(--red);
       font-weight: 700;
+    }
+
+    .period {
+      margin-top: 5px;
+      color: var(--text-soft);
     }
 
     /* 고용형태 버튼과 정렬 */
@@ -257,6 +262,7 @@
       }
     }
 
+    #toggle-contract,
     #toggle-graduate,
     #toggle-frequent {
       flex-shrink: 0;
@@ -266,6 +272,7 @@
       white-space: nowrap;
     }
 
+    #toggle-contract span,
     #toggle-graduate span,
     #toggle-frequent span {
       display: block;
@@ -288,6 +295,7 @@
       text-overflow: ellipsis;
     }
 
+    #toggle-contract[aria-pressed="true"] span,
     #toggle-graduate[aria-pressed="true"] span,
     #toggle-frequent[aria-pressed="true"] span {
       background: var(--purple);
@@ -541,6 +549,16 @@
       border-radius: 99px;
       font-weight: 600;
       line-height: 24px;
+    }
+
+    .type-permanent {
+      background: #dcebfd;
+      color: #174a86;
+    }
+
+    .type-contract {
+      background: #e7e7ec;
+      color: #45424f;
     }
 
     .type-soon {
@@ -837,6 +855,9 @@
       <option value="sort-deadline">마감 임박순</option>
     </select>
   </div>
+  <div class="filters" id="local-filters" hidden>
+    <button type="button" id="toggle-contract" aria-pressed="false"><span>계약직 포함</span></button>
+  </div>
   <div class="filters">
     <button type="button" id="toggle-graduate" aria-pressed="false" hidden><span></span></button>
     <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
@@ -877,6 +898,10 @@
       "채용형 인턴": "type-intern",
       "체험형 인턴": "type-trial",
       "인턴(유형 확인 필요)": "type-trial",
+      "무기계약직": "type-permanent",
+      "기간제": "type-contract",
+      "일반계약직": "type-contract",
+      "전문계약직": "type-contract",
     };
 
     // 분야 버튼마다 기록에 적힌 이름, 읽을 파일, 본 공고를 브라우저에 저장하는 이름
@@ -921,6 +946,7 @@
     // 중앙 공기업("central")과 지방공기업("local"). 열 때는 항상 중앙
     let scope = "central";
     let currentRegion = "region-all";
+    let includeContract = false;
     let includeGraduate = false;
     let includeFrequent = false;
     let loadCount = 0;
@@ -1101,7 +1127,13 @@
 
       card.append(top, makeElement("h2", job.title), details);
       if (job.residence) {
-        card.append(makeElement("p", `거주지 제한: ${job.residence}`, "residence"));
+        card.append(makeElement("p", `거주지 제한: ${job.residence}`, "condition"));
+      }
+      if (job.career) {
+        card.append(makeElement("p", job.career, "condition"));
+      }
+      if (job.contractPeriod) {
+        card.append(makeElement("p", `계약 기간: ${job.contractPeriod}`, "period"));
       }
       const positions = makePositions(job);
       if (positions) {
@@ -1147,8 +1179,17 @@
       return (a.deadline || "9999").localeCompare(b.deadline || "9999") || compareNewest(a, b);
     }
 
+    // 지방의 기간제·계약직 공고인지
+    function isContract(job) {
+      return job.hireTypes.every((name) => ["기간제", "일반계약직", "전문계약직"].includes(name));
+    }
+
     // 지금 고른 고용형태 보기에 맞는 공고인지. 유형을 모르는 인턴은 놓치지 않게 항상 보여주기
     function matchesView(job) {
+      // 지방의 무기계약직과 계약직은 "전체"에서만 보여주기
+      if (scope === "local" && currentView === "view-all" && (job.hireTypes.includes("무기계약직") || isContract(job))) {
+        return true;
+      }
       return job.hireTypes.some((name) => views[currentView].includes(name) || name === "인턴(유형 확인 필요)");
     }
 
@@ -1161,10 +1202,14 @@
     }
 
     // 지방에서 보여줄 공고: 기계직이거나 확인이 필요한 것. 내용이 똑같은 공고는 하나만
+    // 기간제·계약직은 "계약직 포함"을 켰을 때 기계직이 확실한 것만
     function pickLocal(found) {
       const seen = new Set();
       return found.filter((job) => {
         const key = JSON.stringify([job.organization, job.title, job.startDate, job.deadline, job.hireTypes, job.mechanical]);
+        if (isContract(job) && (!includeContract || job.mechanical !== "yes")) {
+          return false;
+        }
         if (job.mechanical === "no" || !matchesRegion(job) || seen.has(key)) {
           return false;
         }
@@ -1193,6 +1238,9 @@
         const selected = [currentField, currentView, currentRegion].includes(id);
         document.getElementById(id).setAttribute("aria-pressed", selected);
       }
+
+      // 계약직은 지방의 "전체"에서만 보여주니 다른 보기에서는 버튼을 숨기기
+      document.getElementById("local-filters").hidden = scope !== "local" || currentView !== "view-all";
 
       // 공고를 아직 못 불러왔으면 안내 글자를 그대로 두기
       if (!loaded) {
@@ -1601,8 +1649,25 @@
       });
     }
 
-    // 마지막에 고른 지역을 기억하기
+    function showContractButton() {
+      document.getElementById("toggle-contract").setAttribute("aria-pressed", includeContract);
+    }
+
+    document.getElementById("toggle-contract").addEventListener("click", () => {
+      includeContract = !includeContract;
+      try {
+        localStorage.setItem("local-contract", includeContract);
+      } catch (error) {
+        console.error(error);
+      }
+      showContractButton();
+      showJobs();
+    });
+
+    // 마지막에 고른 지역과 "계약직 포함"을 기억하기
     try {
+      includeContract = localStorage.getItem("local-contract") === "true";
+      showContractButton();
       const saved = localStorage.getItem("local-region");
       if (saved in regions) {
         currentRegion = saved;

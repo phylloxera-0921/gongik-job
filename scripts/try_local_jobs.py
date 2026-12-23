@@ -48,9 +48,10 @@ class LocalClient(Client):
     """요청 수 세기와 재시도는 Client를 그대로 쓴다. start 자리에 지역 코드를 넣는다."""
 
     def send(self, page, start, end):
-        query = urllib.parse.urlencode({
-            "serviceKey": self.key, "type": "xml", "sidoCd": start, "pageNo": page, "numOfRows": ROWS,
-        })
+        return self.ask({"sidoCd": start, "pageNo": page, "numOfRows": ROWS})
+
+    def ask(self, conditions):
+        query = urllib.parse.urlencode({"serviceKey": self.key, "type": "xml", **conditions})
         try:
             with urllib.request.urlopen(f"{API_URL}?{query}", timeout=30) as response:
                 body = response.read()
