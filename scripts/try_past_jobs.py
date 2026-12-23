@@ -21,38 +21,43 @@ SEARCH_NAME = "남동발전"
 MAX_REQUESTS = 60  # 날짜 조건이 안 먹혀서 너무 많이 조회하는 것을 막는다
 
 
+class LimitError(base.FetchError):
+    """정해 둔 요청 수를 넘게 돼서 멈춤"""
+
+
 class Client:
-    """요청 수를 세면서 조회한다. 일시적인 실패는 전체를 통틀어 3번까지 다시 시도한다."""
+    """요청 수를 세면서 조회한다. 일시적인 실패는 쪽마다 3번까지 다시 시도한다."""
 
-    def __init__(self, key):
+    def __init__(self, key, max_requests):
         self.key = key
+        self.max_requests = max_requests
         self.requests = 0
-        self.waits = list(base.RETRY_WAITS)
 
-    def get_page(self, page):
+    def get_page(self, page, start, end):
+        waits = list(base.RETRY_WAITS)
         while True:
-            if self.requests >= MAX_REQUESTS:
-                raise base.FetchError(f"요청이 {MAX_REQUESTS}번을 넘어서 멈췄어요.")
+            if self.requests >= self.max_requests:
+                raise LimitError(f"요청이 {self.max_requests}번이 돼서 멈췄어요.")
             self.requests += 1
             try:
-                return self.send(page)
+                return self.send(page, start, end)
             except base.TemporaryError as error:
-                if not self.waits:
+                if not waits:
                     raise
-                wait = self.waits.pop(0)
+                wait = waits.pop(0)
                 message = f"{page}쪽 실패: {error} / {wait // 60}분 뒤 다시 시도할게요."
                 print(base.hide_key(message, self.key), flush=True)
                 time.sleep(wait)
 
-    def send(self, page):
+    def send(self, page, start, end):
         query = urllib.parse.urlencode({
             "serviceKey": self.key,
             "resultType": "json",
             "numOfRows": base.ROWS,
             "pageNo": page,
             "ongoingYn": "N",
-            "pbancBgngYmd": START,
-            "pbancEndYmd": END,
+            "pbancBgngYmd": start,
+            "pbancEndYmd": end,
         })
         try:
             with urllib.request.urlopen(f"{base.API_URL}?{query}", timeout=30) as response:
@@ -76,9 +81,9 @@ class Client:
         return data
 
 
-def fetch_month(client):
-    """(공고 목록, API가 알려준 전체 개수)를 돌려준다."""
-    first = client.get_page(1)
+def fetch_month(client, start, end):
+    """start부터 end까지 시작한 지난 공고를 받아 (공고 목록, API가 알려준 전체 개수)를 돌려준다."""
+    first = client.get_page(1, start, end)
     items = base.read_items(first, 1)
 
     names = {name for item in items for name in item}
@@ -91,24 +96,27 @@ def fetch_month(client):
     except (KeyError, TypeError, ValueError):
         raise base.FetchError("응답에서 전체 공고 수(totalCount)를 읽지 못했어요.") from None
 
-    if not any(in_month(item) for item in items):
+    if not any(in_month(item, start, end) for item in items):
         raise base.FetchError(
-            f"첫 쪽에 {START}~{END}에 시작한 공고가 하나도 없어요. "
+            f"첫 쪽에 {start}~{end}에 시작한 공고가 하나도 없어요. "
             f"날짜 조건이 예상과 다르게 작동해요. (전체 {total}개)"
         )
     pages = math.ceil(total / len(items))
-    if pages > MAX_REQUESTS:
-        raise base.FetchError(f"전체 {total}개라서 {pages}번 요청해야 해요. 너무 많아서 멈췄어요.")
+    if pages - 1 > client.max_requests - client.requests:
+        raise LimitError(
+            f"{start}~{end} 공고가 {total}개라서 {pages}번 요청해야 하는데, "
+            f"{client.max_requests}번을 넘게 돼서 멈췄어요."
+        )
 
     for page in range(2, pages + 1):
-        items = items + base.read_items(client.get_page(page), page)
+        items = items + base.read_items(client.get_page(page, start, end), page)
     unique = list({str(item.get("recrutPblntSn")): item for item in items}.values())
     return unique, total
 
 
-def in_month(item):
+def in_month(item, start, end):
     digits = re.sub(r"\D", "", str(item.get("pbancBgngYmd") or ""))
-    return START.replace("-", "") <= digits <= END.replace("-", "")
+    return start.replace("-", "") <= digits <= end.replace("-", "")
 
 
 def matched_fields(item):
@@ -131,7 +139,7 @@ def find_problems(items, total):
     problems = []
     if len(items) != total:
         problems.append(f"API가 알려준 전체 개수({total}개)와 받은 개수({len(items)}개)가 달라요.")
-    outside = sum(not in_month(item) for item in items)
+    outside = sum(not in_month(item, START, END) for item in items)
     if outside:
         problems.append(f"시작일이 {START}~{END}가 아닌 공고가 {outside}개 있어요.")
     try:
@@ -209,8 +217,8 @@ def main():
     client = None
     try:
         key = base.read_key()
-        client = Client(key)
-        items, total = fetch_month(client)
+        client = Client(key, MAX_REQUESTS)
+        items, total = fetch_month(client, START, END)
     except base.FetchError as error:
         count = client.requests if client else 0
         reason = base.hide_key(f"{error} (API 요청 {count}번, 저장한 것 없음)", key)
