@@ -161,7 +161,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -276,7 +277,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -431,6 +433,40 @@
     ]
   },
   {
+    "id": 307853,
+    "organization": "국악방송",
+    "title": "국악방송 직원 채용 공고",
+    "startDate": "2026-12-04",
+    "deadline": "2026-12-21",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.igbf.kr/gugak_web/?sub_num=762&state=view&idx=332959",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 307842,
+    "organization": "재단법인 한국자활복지개발원",
+    "title": "2026년 제4차 한국자활복지개발원 직원채용 공고",
+    "startDate": "2026-12-04",
+    "deadline": "2026-12-18",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kdissw.or.kr/board.es?mid=a10501020000&bid=0004#content",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 307840,
     "organization": "한전원자력연료주식회사",
     "title": "2026년도 하반기 한전원자력연료 체험형 청년인턴 채용 공고",
@@ -447,7 +483,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -500,7 +537,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -598,7 +636,8 @@
     "url": "https://mabik.recruiter.co.kr",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -629,6 +668,23 @@
     ]
   },
   {
+    "id": 307675,
+    "organization": "국립중앙의료원",
+    "title": "기술직 6급 전산행정(정보보호팀) 채용 공고",
+    "startDate": "2026-12-01",
+    "deadline": "2026-12-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274151",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 307671,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 서울지사)",
@@ -648,6 +704,25 @@
     ]
   },
   {
+    "id": 307610,
+    "organization": "한국보훈복지의료공단",
+    "title": "[본사] AI 체험형 청년인턴 채용 공고",
+    "startDate": "2026-11-30",
+    "deadline": "2026-12-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?mi=37029&bbsId=1158&bbsSysId=main&nttSn=191810",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 307595,
     "organization": "한국상하수도협회",
     "title": "2026년 한국상하수도협회 제3차 신규직원(정규직) 채용공고",
@@ -661,7 +736,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -738,6 +814,40 @@
     ]
   },
   {
+    "id": 307331,
+    "organization": "국제식물검역인증원",
+    "title": "2027년 신규직원 및 기간제근로자(장애인) 채용계획 공고",
+    "startDate": "2026-11-23",
+    "deadline": "2026-12-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.ipab.or.kr/kor/CMS/Board/Board.do?mCode=MN015&mode=view&mgr_seq=50&board_seq=8262",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 307291,
+    "organization": "공간정보산업진흥원",
+    "title": "공간정보산업진흥원 청년인턴 채용 공고",
+    "startDate": "2026-11-20",
+    "deadline": "2026-11-29",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617836&view_type=etc&ref=recruit_manage",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 307285,
     "organization": "한국수자원공사",
     "title": "[한국수자원공사] 2026년 하반기 AI 체험형 인턴 채용 공고",
@@ -754,7 +864,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -776,6 +887,24 @@
     ]
   },
   {
+    "id": 307240,
+    "organization": "한국원자력안전기술원",
+    "title": "한국원자력안전기술원 2027년 상반기 정규직 직원 채용(보훈제한경쟁)",
+    "startDate": "2026-11-19",
+    "deadline": "2026-12-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kins.recruiter.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 307238,
     "organization": "한국원자력안전기술원",
     "title": "한국원자력안전기술원 2027년 상반기 정규직 직원 채용",
@@ -793,7 +922,8 @@
     ],
     "fields": [
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -921,6 +1051,23 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 307067,
+    "organization": "신용보증재단중앙회",
+    "title": "2026년 제2차 신용보증재단중앙회 신입직원(5급) 공개채용",
+    "startDate": "2026-11-16",
+    "deadline": "2026-12-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koreg.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1065,7 +1212,47 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306913,
+    "organization": "한국해양과학기술원",
+    "title": "[제27-01-01호 및 제27-02-01호]한국해양과학기술원 2027년 1차 직원(정규직/무기계약직) 채용",
+    "startDate": "2026-11-11",
+    "deadline": "2026-11-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kiost.ac.kr/cop/bbs/BBSMSTR_000000000073/selectBoardList.do",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306746,
+    "organization": "국립중앙의료원",
+    "title": "기술직 6급 통신기사(건축팀) 채용 공고",
+    "startDate": "2026-11-05",
+    "deadline": "2026-11-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=271539",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1079,7 +1266,8 @@
     ],
     "url": "https://kidp.or.kr/?menuno=1010&bbsno=19263&siteno=16&cates=100521&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -1162,6 +1350,28 @@
     ]
   },
   {
+    "id": 306612,
+    "organization": "한국해양조사협회",
+    "title": "한국해양조사협회 2026년 제4차 직원 공개 채용 공고(일반직)",
+    "startDate": "2026-11-02",
+    "deadline": "2026-11-17",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khra.kr/hmpg/noto/note/bordContDetail.do?mode=W&bbs_no=5&pst_no=C533B35D5A924DDE8427B252ADA3A5D3",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 306556,
     "organization": "한국보훈복지의료공단",
     "title": "[중앙보훈병원]2026년 하반기 정규직 및 2027년 정신건강임상심리수련생 채용공고",
@@ -1177,7 +1387,27 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306473,
+    "organization": "중소벤처기업연구원",
+    "title": "2026년도 제6차 중소벤처기업연구원 공개채용 공고",
+    "startDate": "2026-10-29",
+    "deadline": "2026-11-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.kosi.re.kr",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1197,7 +1427,43 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306408,
+    "organization": "독립기념관",
+    "title": "2026년 독립기념관 하반기 직원 채용공고",
+    "startDate": "2026-10-28",
+    "deadline": "2026-11-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://i815.or.kr/2018/news/news.do?mode=V&no=997470",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306355,
+    "organization": "중소기업은행",
+    "title": "2027년 동계 IBK기업은행 체험형 청년인턴 채용공고",
+    "startDate": "2026-10-27",
+    "deadline": "2026-11-16",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ibk.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1216,6 +1482,27 @@
     ],
     "fields": [
       "전기·전자"
+    ]
+  },
+  {
+    "id": 306339,
+    "organization": "국민건강보험공단",
+    "title": "2026년도 제3차 국민건강보험공단 전문인력 채용 공고",
+    "startDate": "2026-10-26",
+    "deadline": "2026-11-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://www.nhis.or.kr/nhis/together/wbhaea02700m01.do?mode=view&articleNo=11014491",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1253,7 +1540,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -1310,7 +1598,26 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306272,
+    "organization": "울산항만공사",
+    "title": "NCS 및 블라인드 기반 직무능력중심 2026년 하반기 신입직원(채용형 인턴) 채용 공고",
+    "startDate": "2026-10-22",
+    "deadline": "2026-11-05",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=16710",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1331,6 +1638,40 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 306258,
+    "organization": "한국산업기술진흥원",
+    "title": "[한국산업기술진흥원] 2026년 하반기 전문분야 신규직원 공개채용 공고",
+    "startDate": "2026-10-22",
+    "deadline": "2026-11-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kiat.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306244,
+    "organization": "공무원연금공단",
+    "title": "2026년 하반기 신입직원(전산직 및 장애·보훈) 채용 공고",
+    "startDate": "2026-10-22",
+    "deadline": "2026-11-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.geps.or.kr/notiCommunication_info_incruit/43491?curPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1396,7 +1737,28 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 306146,
+    "organization": "한국건강증진개발원",
+    "title": "한국건강증진개발원 2026년 하반기 직원(일반직) 채용 공고",
+    "startDate": "2026-10-19",
+    "deadline": "2026-11-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://khepi-hr.jobnlab.co.kr/",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1518,7 +1880,8 @@
     ],
     "url": "http://recruit.incruit.com/drugsafe",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -1526,6 +1889,25 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 305905,
+    "organization": "한국청소년상담복지개발원",
+    "title": "제2026-6호 한국청소년상담복지개발원 직원 모집",
+    "startDate": "2026-10-12",
+    "deadline": "2026-10-27",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kyci.fairyhr.com",
+    "education": [
+      "고졸",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1548,6 +1930,24 @@
     ]
   },
   {
+    "id": 305775,
+    "organization": "한국산업인력공단",
+    "title": "한국산업인력공단 2026년 하반기 일반직 신규직원 채용공고",
+    "startDate": "2026-07-29",
+    "deadline": "2026-08-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hrdkorea.or.kr/3/1/2/2",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 305774,
     "organization": "코레일테크(주)",
     "title": "2026년 제2차 일반직사원(경력직 및 채용형인턴) 채용 공고",
@@ -1560,7 +1960,8 @@
     "url": "https://korailtech.cairos.co.kr/korailtech/",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -1584,6 +1985,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 305752,
+    "organization": "한국언론진흥재단",
+    "title": "한국언론진흥재단 2026년 2차 정규직 신입사원 채용 공고",
+    "startDate": "2026-10-06",
+    "deadline": "2026-10-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kpf.or.kr/front/board/boardContentsView.do?board_id=268&contents_id=74a9591e297944da81d66eb34493e7c5&link_g_topmenu_id=ccd1e88d6d7345cca51f20ce9f56d652&link_g_submenu_id=0017607aa5cc49deb9e877eff2ba59e8&link_g_homepage=F",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1619,7 +2037,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -1643,6 +2062,42 @@
     ]
   },
   {
+    "id": 305702,
+    "organization": "한국수출입은행",
+    "title": "한국수출입은행 2026년 하반기 전문직행원(신입) 채용",
+    "startDate": "2026-10-02",
+    "deadline": "2026-10-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://koreaexim.incruit.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305695,
+    "organization": "한국의료기기안전정보원",
+    "title": "2026년 제4차 한국의료기기안전정보원 직원(정규직 및 무기직) 채용공고",
+    "startDate": "2026-10-02",
+    "deadline": "2026-10-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://dware.intojob.co.kr/main/nids.jsp",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 305654,
     "organization": "한국도로공사",
     "title": "2026년 한국도로공사 정비직(8급) 채용 공고 [일반전형]",
@@ -1657,6 +2112,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 305641,
+    "organization": "국립중앙의료원",
+    "title": "기술직 6급 전산행정(정보운영팀) 채용 공고",
+    "startDate": "2026-10-01",
+    "deadline": "2026-10-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=268209",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1695,6 +2167,41 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 305584,
+    "organization": "동북아역사재단",
+    "title": "동북아역사재단 직원(행정직(일반,전산), 공무직(일반), 기간제, 청년인턴) 공개채용 공고(장애인 구분 모집 포함)",
+    "startDate": "2026-10-01",
+    "deadline": "2026-10-15",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://nahf.or.kr/web/portal/bbs/1978/102617?cp=1&pageSize=10&bcId=1978&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305568,
+    "organization": "한국벤처투자",
+    "title": "2026년 3차 한국벤처투자 채용 공고(신입 및 경력)",
+    "startDate": "2026-10-01",
+    "deadline": "2026-10-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kvic.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1766,7 +2273,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -1788,6 +2296,23 @@
     ]
   },
   {
+    "id": 305543,
+    "organization": "한국교육학술정보원",
+    "title": "2026년 제1차 직원(계약직 및 청년인턴) 채용",
+    "startDate": "2026-01-21",
+    "deadline": "2026-02-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 305542,
     "organization": "한국농어촌공사",
     "title": "2026년도 직무중심 신입사원(5급, 6급) 채용 공고",
@@ -1802,7 +2327,27 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305539,
+    "organization": "건강보험심사평가원",
+    "title": "2026년 하반기 건강보험심사평가원 체험형 청년인턴 채용 공고",
+    "startDate": "2026-10-01",
+    "deadline": "2026-10-15",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1821,7 +2366,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305522,
+    "organization": "농림식품기술기획평가원",
+    "title": "2026년도 2차 정규직 채용 공고",
+    "startDate": "2026-09-30",
+    "deadline": "2026-10-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ipet.plusrecruit.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1862,7 +2425,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -1900,7 +2464,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -1927,7 +2492,30 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305488,
+    "organization": "시청자미디어재단",
+    "title": "시청자미디어재단 2026년 제1차 채용 공고(채용형인턴, 기간제계약직)",
+    "startDate": "2026-02-20",
+    "deadline": "2026-03-06",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kcmf.or.kr/KCMF/contents/KCMF020500.do?schM=view&page=1&viewCount=10&id=20260220101117239895&schBdcode=&schGroupCode=&schGroupCode=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1947,6 +2535,24 @@
     "education": [
       "중졸이하",
       "고졸"
+    ]
+  },
+  {
+    "id": 305413,
+    "organization": "농업정책보험금융원",
+    "title": "농업정책보험금융원 신규직원 채용 공고",
+    "startDate": "2026-09-21",
+    "deadline": "2026-10-06",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://apfs.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -1987,7 +2593,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2037,12 +2644,30 @@
     ],
     "url": "https://www.tpf.or.kr/t1/contents/t1recruitment.do?&schM=view&page=1&viewCount=10&id=6855&schBdcode=&schGroupCode=",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 305398,
+    "organization": "스포츠윤리센터",
+    "title": "스포츠윤리센터 2026년 제2차 직원 신규채용 공고",
+    "startDate": "2026-09-28",
+    "deadline": "2026-10-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://k-sec.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2060,7 +2685,8 @@
       "고졸"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2138,7 +2764,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2159,7 +2786,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2179,7 +2807,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2218,7 +2847,42 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305275,
+    "organization": "해양수산과학기술진흥원",
+    "title": "2026년도 제1차 신규직원(일반정규직 및 무기계약직) 채용 공고",
+    "startDate": "2026-04-28",
+    "deadline": "2026-05-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kimst.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305253,
+    "organization": "한국교육학술정보원",
+    "title": "2026년 제6차 직원(정규직) 채용",
+    "startDate": "2026-09-22",
+    "deadline": "2026-10-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2235,7 +2899,81 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305222,
+    "organization": "국가평생교육진흥원",
+    "title": "[NCS기반 블라인드 채용] 2026년 국가평생교육진흥원 정규직 채용 공고",
+    "startDate": "2026-09-22",
+    "deadline": "2026-10-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nile.or.kr/usr/wap/detail.do?app=11626&seq=2196162&lang=ko",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305199,
+    "organization": "한국인터넷진흥원",
+    "title": "2026년 하반기 한국인터넷진흥원 일반직, 일반계약직 채용 공고",
+    "startDate": "2026-09-22",
+    "deadline": "2026-10-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kisa.applyin.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305198,
+    "organization": "한국장애인고용공단",
+    "title": "2026년 제2차 한국장애인고용공단 직원 채용",
+    "startDate": "2026-09-21",
+    "deadline": "2026-10-06",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://kead.careerlink.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305191,
+    "organization": "한국국방연구원",
+    "title": "한국국방연구원 2026년도 수시 2차 채용공고",
+    "startDate": "2026-09-21",
+    "deadline": "2026-10-06",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kida.brms.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2275,7 +3013,8 @@
       "대졸(4년)"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -2297,7 +3036,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -2358,7 +3098,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2398,7 +3139,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 305051,
+    "organization": "한국철도공사",
+    "title": "2026년 하반기 한국철도공사 청년 체험형 인턴사원 채용 공고",
+    "startDate": "2026-09-16",
+    "deadline": "2026-09-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://info.korail.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2449,10 +3208,29 @@
     ],
     "url": "https://kac.careerlink.kr/",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 305006,
+    "organization": "국민건강보험공단",
+    "title": "2026년도 하반기 국민건강보험공단 신규직원 채용 공고",
+    "startDate": "2026-09-15",
+    "deadline": "2026-09-29",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://www.nhis.or.kr/nhis/together/wbhaea02700m01.do?mode=view&articleNo=11013562&article.offset=0&articleLimit=10",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2467,7 +3245,8 @@
     ],
     "url": "https://fipa.careeron.co.kr/",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -2525,6 +3304,23 @@
     ]
   },
   {
+    "id": 304986,
+    "organization": "한국국제교류재단",
+    "title": "한국국제교류재단 일반직 신규 채용 공고",
+    "startDate": "2026-09-15",
+    "deadline": "2026-09-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kf.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 304972,
     "organization": "한국중부발전(주)",
     "title": "2026년도 제3차 4직급 신입직원 채용공고",
@@ -2540,7 +3336,8 @@
     "fields": [
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -2557,11 +3354,30 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 304956,
+    "organization": "국가아동권리보장원",
+    "title": "(제2026-2호) 국가아동권리보장원 직원 채용",
+    "startDate": "2026-09-14",
+    "deadline": "2026-09-28",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ncrc.or.kr/ncrc/na/ntt/selectNttInfo.do?mi=1548&bbsId=1012&nttSn=11054&cataGori=&tabName=",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2612,13 +3428,48 @@
     ],
     "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=321&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=&diviTp=",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "고졸",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 304922,
+    "organization": "한국저작권위원회",
+    "title": "한국저작권위원회 2026년 제3차 직원 채용",
+    "startDate": "2026-09-15",
+    "deadline": "2026-09-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://copyright.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 304896,
+    "organization": "(재)한국우편사업진흥원",
+    "title": "한국우편사업진흥원 2026년 신입직원(일반직, 전문직(사무), 전문직(특수)) 채용",
+    "startDate": "2026-09-11",
+    "deadline": "2026-09-25",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://posa.incruit.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2672,7 +3523,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -2699,6 +3551,29 @@
       "학력무관",
       "고졸",
       "석사"
+    ]
+  },
+  {
+    "id": 304793,
+    "organization": "국가생명윤리정책원",
+    "title": "제2026-3차 직원 채용 공고",
+    "startDate": "2026-09-09",
+    "deadline": "2026-09-23",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/nibp/",
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2731,7 +3606,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -2787,7 +3663,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -2805,7 +3682,8 @@
     ],
     "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -2829,6 +3707,42 @@
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 304653,
+    "organization": "한국고용정보원",
+    "title": "2026년도 한국고용정보원 2차 직원 채용 공고",
+    "startDate": "2026-09-07",
+    "deadline": "2026-09-22",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keis.or.kr",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 304632,
+    "organization": "한국인터넷진흥원",
+    "title": "2026년 한국인터넷진흥원 체험형 청년인턴 채용 공고",
+    "startDate": "2026-09-07",
+    "deadline": "2026-09-21",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kisa.applyin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -2860,7 +3774,8 @@
     ],
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -2939,6 +3854,26 @@
     ]
   },
   {
+    "id": 304557,
+    "organization": "중소기업은행",
+    "title": "2026년 하반기 IBK기업은행 일반직원(정규직) 수시채용 공고",
+    "startDate": "2026-09-04",
+    "deadline": "2026-09-21",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ibk.incruit.com",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 304556,
     "organization": "한국교통안전공단",
     "title": "2026년 한국교통안전공단 서울본부 기간제근로자 채용(통합4차) 공고",
@@ -2985,10 +3920,28 @@
     "url": "http://recruit.kepco.co.kr",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 304545,
+    "organization": "한국학중앙연구원",
+    "title": "기능직(통신) 채용 공고",
+    "startDate": "2026-09-02",
+    "deadline": "2026-09-17",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=323397&bbsId=BBSMSTR_000000000082&menuNo=4010110000&ctgryCode=NTC002",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3004,7 +3957,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -3021,7 +3975,8 @@
     ],
     "url": "https://kosaf.scout.co.kr",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -3041,7 +3996,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -3068,6 +4024,23 @@
     ]
   },
   {
+    "id": 304437,
+    "organization": "한국스포츠레저(주)",
+    "title": "2026년 한국스포츠레저(주) 일반직(7급) 채용 공고",
+    "startDate": "2026-04-16",
+    "deadline": "2026-04-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kospole.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 304433,
     "organization": "한국소방산업기술원",
     "title": "2026년 제2차 한국소방산업기술원 체험형 청년인턴 채용",
@@ -3084,6 +4057,23 @@
       "기계",
       "전기·전자",
       "화학"
+    ]
+  },
+  {
+    "id": 304432,
+    "organization": "신용보증기금",
+    "title": "2026년도 하반기 신용보증기금 신입직원 채용",
+    "startDate": "2026-09-02",
+    "deadline": "2026-09-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kodit.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3106,7 +4096,43 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 304403,
+    "organization": "한국마사회",
+    "title": "2026년 제2차 한국마사회 체험형 청년인턴 채용공고(장애인, 사회형평, 말산업 전문)",
+    "startDate": "2026-09-02",
+    "deadline": "2026-09-16",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kra.careerlink.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 304400,
+    "organization": "예금보험공사",
+    "title": "2026년도 예금보험공사 신입직원 채용안내",
+    "startDate": "2026-08-28",
+    "deadline": "2026-09-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kdic.or.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3140,7 +4166,8 @@
       "학력무관"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -3201,7 +4228,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -3244,7 +4272,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -3340,7 +4369,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -3357,7 +4387,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -3377,7 +4408,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -3396,7 +4428,8 @@
       "석사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -3440,6 +4473,26 @@
     ]
   },
   {
+    "id": 303961,
+    "organization": "건강보험심사평가원",
+    "title": "2026년 하반기 건강보험심사평가원 정규직 채용 공고",
+    "startDate": "2026-08-19",
+    "deadline": "2026-09-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 303892,
     "organization": "한국석유공사",
     "title": "한국석유공사 2026년 하반기 직원(정규직) 채용 공고(8급 고졸수준)",
@@ -3469,7 +4522,8 @@
     "url": "https://knoc.recruitlab.co.kr/",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -3520,7 +4574,8 @@
     ],
     "url": "https://kpx.saramin.co.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
@@ -3539,7 +4594,8 @@
     ],
     "url": "https://kpx.saramin.co.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -3583,6 +4639,79 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 303765,
+    "organization": "한국관세정보원",
+    "title": "한국관세정보원 2026년도 제2차 직원(정규직 및 무기계약직) 채용공고",
+    "startDate": "2026-08-12",
+    "deadline": "2026-08-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kcits.hubst.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 303722,
+    "organization": "한국중소벤처기업유통원",
+    "title": "[한국중소벤처기업유통원] 2026년 하반기 채용 공고(IT전산, 사업관리(일반, 보훈), 정산서무(장애인), 직접생산확인지원, 보건관리자)",
+    "startDate": "2026-08-12",
+    "deadline": "2026-08-31",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kodma.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 303713,
+    "organization": "한국문화정보원",
+    "title": "한국문화정보원 2026년 하반기 제1차 직원채용(정규직(일반), 한시적비정규직, 체험형인턴(보훈특별고용)) 공고",
+    "startDate": "2026-08-11",
+    "deadline": "2026-08-27",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.kcisa.kr/kr/board/recruit/boardView.do?bbsIdx=20554&pageIndex=1&searchCondition=&searchKeyword=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 303703,
+    "organization": "한국장애인고용공단",
+    "title": "[경기남부직업능력개발원] 기간제근로자(전산관리원 대체인력) 공개경쟁 채용",
+    "startDate": "2026-08-10",
+    "deadline": "2026-08-20",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kead.or.kr/bbs/deptgongji/bbsPage.do?menuId=MENU0895",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3637,7 +4766,8 @@
     "url": "https://komir.saramin.co.kr",
     "fields": [
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -3657,7 +4787,8 @@
     "url": "https://info.korail.com",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -3751,7 +4882,8 @@
     "url": "",
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -3810,6 +4942,23 @@
       "학력무관",
       "대졸(2~3년)",
       "대졸(4년)"
+    ]
+  },
+  {
+    "id": 303432,
+    "organization": "한국기술교육대학교",
+    "title": "한국기술교육대학교 기간제 근로자(대체인력, 청년인턴) 채용 공고",
+    "startDate": "2026-08-03",
+    "deadline": "2026-08-18",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604040000&board_id=150&post_seq=832&prefix_id=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3881,10 +5030,29 @@
     ],
     "url": "https://grandkorea.recruiter.co.kr",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 303344,
+    "organization": "한국주택금융공사",
+    "title": "2026년도 한국주택금융공사 직무능력 평가기반 신입직원 채용",
+    "startDate": "2026-07-31",
+    "deadline": "2026-08-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hf.go.kr/ko/sub05/sub05_07_03.do",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3928,6 +5096,23 @@
     ]
   },
   {
+    "id": 303227,
+    "organization": "한국교육학술정보원",
+    "title": "2026년 제5차 직원(계약직 및 청년인턴(장애·보훈 제한경쟁)) 채용",
+    "startDate": "2026-06-11",
+    "deadline": "2026-06-25",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 303215,
     "organization": "한국수자원조사기술원",
     "title": "2026년 제3차 공개채용(계약직 및 체험형 청년인턴) 공고",
@@ -3949,6 +5134,24 @@
     ]
   },
   {
+    "id": 303212,
+    "organization": "한국보건의료연구원",
+    "title": "한국보건의료연구원 2026년 제2차 직원채용 공고",
+    "startDate": "2026-07-29",
+    "deadline": "2026-08-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://neca.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 303191,
     "organization": "한국동서발전(주)",
     "title": "2026년도 하반기 한국동서발전(주) 체험형 인턴 선발",
@@ -3965,7 +5168,42 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 303177,
+    "organization": "정보통신산업진흥원",
+    "title": "정보통신산업진흥원 정규직(일반직 및 전문직) 채용 공고",
+    "startDate": "2026-07-28",
+    "deadline": "2026-08-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/nipa/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 303172,
+    "organization": "정보통신산업진흥원",
+    "title": "2026년 하반기 체험형 청년인턴 채용",
+    "startDate": "2026-07-28",
+    "deadline": "2026-08-12",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/nipa/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -3983,7 +5221,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -4003,7 +5242,8 @@
       "박사"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -4021,7 +5261,26 @@
       "고졸"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 303102,
+    "organization": "한국보훈복지의료공단",
+    "title": "한국보훈복지의료공단 2026년 사무직 신입사원 채용공고",
+    "startDate": "2026-07-27",
+    "deadline": "2026-08-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.bohun.or.kr/main/na/ntt/selectNttInfo.do?mi=37029&bbsId=1158&bbsSysId=main&nttSn=187835",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4061,6 +5320,25 @@
     ]
   },
   {
+    "id": 303032,
+    "organization": "전국재해구호협회",
+    "title": "[전국재해구호협회] 2026년 제2차 직원 채용",
+    "startDate": "2026-06-15",
+    "deadline": "2026-06-30",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://hopebridge.or.kr/",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 303027,
     "organization": "한국가스안전공사",
     "title": "2026년 한국가스안전공사 하반기 공무직 및 청년인턴 채용공고",
@@ -4093,6 +5371,23 @@
     ],
     "fields": [
       "전기·전자"
+    ]
+  },
+  {
+    "id": 303024,
+    "organization": "재단법인 한국자활복지개발원",
+    "title": "2026년 제3차 한국자활복지개발원 직원채용 공고",
+    "startDate": "2026-07-23",
+    "deadline": "2026-08-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kdissw.or.kr/board.es?mid=a10501020000&bid=0004#content",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4152,7 +5447,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 302962,
+    "organization": "신용보증재단중앙회",
+    "title": "2026년 신용보증재단중앙회 신입직원(5급) 공개채용",
+    "startDate": "2026-07-20",
+    "deadline": "2026-08-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koreg.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4191,7 +5504,25 @@
       "석사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 302915,
+    "organization": "대한적십자사",
+    "title": "상주적십자병원 직원(정규직 물리치료사, 정규직 기술원_전산) 모집",
+    "startDate": "2026-07-21",
+    "deadline": "2026-08-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.redcross.or.kr/redrecruit",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4228,7 +5559,25 @@
       "박사"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 302859,
+    "organization": "한국장애인고용공단",
+    "title": "[한국장애인고용공단 경기남부직업능력개발원] 기간제 근로자(전산관리원 대체인력) 공개경쟁채용",
+    "startDate": "2026-07-20",
+    "deadline": "2026-07-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kead.or.kr/bbs/deptgongji/bbsPage.do?menuId=MENU0895",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4262,7 +5611,8 @@
     ],
     "url": "http://recruit.incruit.com/drugsafe",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -4292,6 +5642,24 @@
     ]
   },
   {
+    "id": 302698,
+    "organization": "서울올림픽기념국민체육진흥공단",
+    "title": "2026년 서울올림픽기념국민체육진흥공단 채용형 청년인턴(8급 전환형) 채용공고",
+    "startDate": "2026-07-14",
+    "deadline": "2026-07-28",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kspo.or.kr/kspo/singl/empmn/view.do?empmnId=763&menuNo=200186",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 302694,
     "organization": "서울올림픽기념국민체육진흥공단",
     "title": "2026년 서울올림픽기념국민체육진흥공단 채용형 청년인턴(7급 전환형) 채용공고",
@@ -4304,10 +5672,33 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 302676,
+    "organization": "한국사회보장정보원",
+    "title": "한국사회보장정보원 2026년도 제3차 직원 채용공고",
+    "startDate": "2026-07-16",
+    "deadline": "2026-07-30",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.ssis.or.kr/lay1/bbs/S1T916C1391/O/130/view.do?article_seq=129491&cpage=1&rows=10&condition=&keyword=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4324,7 +5715,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -4399,7 +5791,8 @@
     "url": "http://www.keiti.re.kr",
     "fields": [
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -4407,6 +5800,43 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 302581,
+    "organization": "한국해양수산연수원",
+    "title": "한국해양수산연수원 2026년도 제3차 계약직 직원 채용 공고",
+    "startDate": "2026-07-10",
+    "deadline": "2026-07-24",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kimft.recruiter.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 302509,
+    "organization": "한국교육과정평가원",
+    "title": "2026년 한국교육과정평가원 제2차 전문직 및 무기계약직(행정조원) 채용 공고",
+    "startDate": "2026-07-08",
+    "deadline": "2026-07-23",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kice.re.kr/boardCnts/view.do?boardID=10028&boardSeq=5100765&lev=0&m=0503&searchType=S&statusYN=W&page=1&s=kice",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4460,12 +5890,30 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 302401,
+    "organization": "한국발명진흥회",
+    "title": "2026년 한국발명진흥회 정규직(6급 채용형 인턴) 채용",
+    "startDate": "2026-07-06",
+    "deadline": "2026-07-21",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kipa.org/kipa/notice/recruit_notice.jsp?mode=view&article_no=126358&board_wrapper=%2Fkipa%2Fnotice%2Frecruit_notice.jsp&pager.offset=0&board_no=1345",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4617,6 +6065,23 @@
     ]
   },
   {
+    "id": 302176,
+    "organization": "한국산업기술기획평가원",
+    "title": "2026년 체험형 청년인턴(일반, 자립준비청년) 채용공고",
+    "startDate": "2026-07-02",
+    "deadline": "2026-07-16",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keit.re.kr/board.es?mid=a10307020000&bid=0046&act=view&list_no=128115",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 302173,
     "organization": "한국교통안전공단",
     "title": "2026년 제3차 한국교통안전공단 부산본부 기간제근로자(청년인턴,실무원) 채용공고",
@@ -4738,6 +6203,24 @@
     ]
   },
   {
+    "id": 302115,
+    "organization": "농림수산식품교육문화정보원",
+    "title": "2026년 하반기 통합 채용(일반직, 계약직(육아휴직 대체), 체험형 청년인턴)",
+    "startDate": "2026-06-29",
+    "deadline": "2026-07-15",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.epis.or.kr/rcrit/pbanc/view.do?pbancSn=2606290001&key=2604210083&pageIndex=1&sc_pbancSeCd=&sc_pbancSttsCd=&sw=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 302112,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 전북지사)",
@@ -4791,6 +6274,23 @@
     ]
   },
   {
+    "id": 302093,
+    "organization": "세종학당재단",
+    "title": "2026년 세종학당재단 하반기 정규직, 무기계약직 채용 공고",
+    "startDate": "2026-06-26",
+    "deadline": "2026-07-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ksif.fairyhr.com/",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 302073,
     "organization": "코레일로지스(주)",
     "title": "코레일로지스(주) 2026년 제1차 직원 채용",
@@ -4805,7 +6305,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -4843,7 +6344,42 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 301967,
+    "organization": "축산물품질평가원",
+    "title": "2026년 상반기 2차 신규직원 보훈특별고용(행정직) 채용",
+    "startDate": "2026-06-23",
+    "deadline": "2026-07-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ekape.or.kr/board/view.do?menuId=menu138147&boardNo=844&dmlType=SELECT&pageIndex=1&pageUnit=10&categoryNo=&tabIndex=&searchCondition=SUBJECT&searchKeyword=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 301966,
+    "organization": "축산물품질평가원",
+    "title": "2026년 상반기 2차 신규직원 행정직(6급) 채용",
+    "startDate": "2026-06-23",
+    "deadline": "2026-07-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ekape.or.kr/board/view.do?menuId=menu138147&boardNo=843&dmlType=SELECT&pageIndex=1&pageUnit=10&categoryNo=&tabIndex=&searchCondition=SUBJECT&searchKeyword=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -4863,6 +6399,41 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 301943,
+    "organization": "주택도시보증공사",
+    "title": "2026년도 주택도시보증공사 정규직(신입직) 채용공고",
+    "startDate": "2026-06-23",
+    "deadline": "2026-07-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khug.or.kr/hug/web/ci/re/cire000051.jsp",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 301931,
+    "organization": "한국예술인복지재단",
+    "title": "한국예술인복지재단 2026년 제4차 직원 채용 공고(정규직, 계약직)(변경)",
+    "startDate": "2026-05-14",
+    "deadline": "2026-05-29",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19489",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5037,6 +6608,23 @@
     ]
   },
   {
+    "id": 301622,
+    "organization": "코레일네트웍스(주)",
+    "title": "코레일네트웍스(주) 2026년 상반기 수시채용",
+    "startDate": "2026-06-10",
+    "deadline": "2026-06-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://korailnetworks.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 301601,
     "organization": "한국도로공사",
     "title": "2026년 한국도로공사 정비직(8급) 인재영입 공고 [일반전형]",
@@ -5051,6 +6639,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 301583,
+    "organization": "한국교육학술정보원",
+    "title": "2026년 제5차 직원(계약직 및 청년인턴) 채용",
+    "startDate": "2026-06-11",
+    "deadline": "2026-06-25",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5091,6 +6696,24 @@
     ]
   },
   {
+    "id": 301446,
+    "organization": "한국국제협력단",
+    "title": "2026년도 한국국제협력단 일반직 및 공무직 채용 공고",
+    "startDate": "2026-06-08",
+    "deadline": "2026-06-23",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koica2026.recruiter.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 301381,
     "organization": "한국지역난방공사",
     "title": "2026년 한국지역난방공사 신입직원 채용 공고",
@@ -5126,7 +6749,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5161,7 +6785,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -5268,7 +6893,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5290,6 +6916,28 @@
     ]
   },
   {
+    "id": 301213,
+    "organization": "중앙사회서비스원",
+    "title": "2026년 제3차 중앙사회서비스원 직원(정규직, 무기계약직, 기간제) 채용 공고",
+    "startDate": "2026-06-01",
+    "deadline": "2026-06-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kcpass.ai-recruit.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 301211,
     "organization": "한국산업기술시험원",
     "title": "2026년 한국산업기술시험원 체험형 청년인턴 공개모집",
@@ -5302,7 +6950,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -5327,7 +6976,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5401,7 +7051,8 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5421,7 +7072,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5441,7 +7093,26 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 301070,
+    "organization": "국제식물검역인증원",
+    "title": "2026년 신규직원 및 결원인력(식물조사원·사업단) 채용계획 공고",
+    "startDate": "2026-05-28",
+    "deadline": "2026-06-11",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://ipab.jobplace.me",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5481,6 +7152,24 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 301041,
+    "organization": "한국방송통신전파진흥원",
+    "title": "한국방송통신전파진흥원 경력·신입 직원 채용 공고",
+    "startDate": "2026-05-28",
+    "deadline": "2026-06-11",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://www.kca.kr/boardList.do?boardId=CAREERS&pageId=www48",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5537,7 +7226,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5615,7 +7305,8 @@
       "대졸(4년)"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -5691,7 +7382,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -5709,6 +7401,44 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 300803,
+    "organization": "한국의료기기안전정보원",
+    "title": "2026년 제2차 한국의료기기안전정보원 직원 채용공고",
+    "startDate": "2026-05-26",
+    "deadline": "2026-06-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nids.incruit.com",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300775,
+    "organization": "양육비이행관리원",
+    "title": "양육비이행관리원 2026년 제3차 직원 채용 공고(제한경쟁, 공개경쟁)",
+    "startDate": "2026-05-20",
+    "deadline": "2026-06-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.childsupport.or.kr/lay1/program/S1T27C129/front/board.do?sa=view&sno=34813&bid=11&pg=1",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5731,6 +7461,27 @@
     ],
     "fields": [
       "건설"
+    ]
+  },
+  {
+    "id": 300695,
+    "organization": "한국장애인고용공단",
+    "title": "2026년 한국장애인고용공단 직원 채용",
+    "startDate": "2026-05-18",
+    "deadline": "2026-06-02",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://kead.careerlink.kr/",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5791,6 +7542,23 @@
     ]
   },
   {
+    "id": 300652,
+    "organization": "한국전력거래소",
+    "title": "2026년도 고졸 체험형 청년인턴 채용공고",
+    "startDate": "2026-05-15",
+    "deadline": "2026-05-29",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.work24.go.kr",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 300637,
     "organization": "한국장애인개발원",
     "title": "[제2026-61호] 한국장애인개발원 2026년도 제2차 직원 정기채용 공고",
@@ -5802,7 +7570,8 @@
     ],
     "url": "https://recruit.incruit.com/koddi/",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -5811,6 +7580,41 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 300635,
+    "organization": "한국환경산업기술원",
+    "title": "2026년도 한국환경산업기술원 체험형 청년인턴 채용 공고",
+    "startDate": "2026-05-15",
+    "deadline": "2026-05-29",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://www.keiti.re.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300607,
+    "organization": "한국지능정보사회진흥원",
+    "title": "2026년 한국지능정보사회진흥원 3차 계약직(무기계약직(시설, 서울사무소지원), 휴직대체계약직) 및 체험형 청년인턴 채용공고",
+    "startDate": "2026-05-18",
+    "deadline": "2026-06-01",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nia.plusrecruit.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -5928,7 +7732,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -5965,7 +7770,8 @@
     "fields": [
       "기계",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -6053,7 +7859,63 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300444,
+    "organization": "한국사회보장정보원",
+    "title": "한국사회보장정보원 2026년도 제2차 직원 채용공고",
+    "startDate": "2026-05-14",
+    "deadline": "2026-05-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.ssis.or.kr/lay1/bbs/S1T916C1391/O/130/list.do",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300438,
+    "organization": "(재)한국통계정보원",
+    "title": "[제2026-05] 한국통계정보원 채용형 청년인턴(장애인/보훈 제한경쟁) 채용 공고",
+    "startDate": "2026-05-12",
+    "deadline": "2026-05-25",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kosii.or.kr/kosii/dc/pstmng/dcCmPstMngDetail.do?bbsId=BBS00000000000000060&pstId=PST00000000000004059&menuCd=DC0505010000",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300436,
+    "organization": "(재)한국통계정보원",
+    "title": "[제2026-04] 한국통계정보원 채용형 청년인턴 채용 공고",
+    "startDate": "2026-05-12",
+    "deadline": "2026-05-25",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kosii.or.kr/kosii/dc/pstmng/dcCmPstMngDetail.do?menuCd=DC0505010000&bbsId=BBS00000000000000060&pstId=PST00000000000004058&page=1&srchTxt=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -6068,7 +7930,8 @@
     "url": "http://www.warmemo.or.kr",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -6137,6 +8000,24 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 300383,
+    "organization": "한국장학재단",
+    "title": "한국장학재단 2025년 종합직 채용(일반행정, IT 개발운영, 정보보호, 행정지원)",
+    "startDate": "2025-08-21",
+    "deadline": "2025-09-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kosaf.scout.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -6248,7 +8129,8 @@
     "url": "https://kepco-enc.cairos.co.kr/kepco-enc",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -6266,7 +8148,8 @@
     "url": "https://kepco-enc.cairos.co.kr/kepco-enc",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -6285,7 +8168,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -6310,6 +8194,23 @@
     ]
   },
   {
+    "id": 300318,
+    "organization": "한국문학번역원",
+    "title": "2026년도 제4차 공개채용(정규직 1명, 기간제 근로자 1명) 공고",
+    "startDate": "2026-05-07",
+    "deadline": "2026-05-21",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/ltikorea/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 300311,
     "organization": "한국수목원정원관리원",
     "title": "한국수목원정원관리원 2026년 제1차 신규직원 채용 공고",
@@ -6321,7 +8222,8 @@
     "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -6345,7 +8247,42 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300292,
+    "organization": "한국수출입은행",
+    "title": "한국수출입은행 2026년 상반기 전문직행원(신입) 채용",
+    "startDate": "2026-03-19",
+    "deadline": "2026-04-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://koreaexim.incruit.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300290,
+    "organization": "극지연구소",
+    "title": "2026년 상반기 극지연구소 정규직(기술직) 채용 공고",
+    "startDate": "2026-05-11",
+    "deadline": "2026-05-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kopri.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -6461,6 +8398,40 @@
     ]
   },
   {
+    "id": 300088,
+    "organization": "(주)공영홈쇼핑",
+    "title": "2026년 공영홈쇼핑 신입직 채용 공고(채용형 청년인턴)",
+    "startDate": "2026-05-01",
+    "deadline": "2026-05-16",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://gongyoung.recruitcenter.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 300077,
+    "organization": "한국마사회",
+    "title": "2026년 한국마사회 체험형 청년인턴 채용공고",
+    "startDate": "2026-05-01",
+    "deadline": "2026-05-15",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kra.careerlink.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 300070,
     "organization": "사립학교교직원연금공단",
     "title": "2026년도 사립학교교직원연금공단 정규직(일반경쟁) 신입직원 채용 공고",
@@ -6489,7 +8460,8 @@
     ],
     "url": "https://www.bohun.or.kr/seoul/na/ntt/selectNttInfo.do?mi=32253&bbsId=1158&bbsSysId=seoul&nttSn=185139",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -6513,7 +8485,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -6652,7 +8625,48 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 299709,
+    "organization": "노사발전재단",
+    "title": "2026-01호 노사발전재단 직원 채용 공고(채용형인턴·무기직)",
+    "startDate": "2026-01-16",
+    "deadline": "2026-01-30",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://nosa.saramin.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 299680,
+    "organization": "국가아동권리보장원",
+    "title": "(제2026-1호) 아동권리보장원 직원 채용",
+    "startDate": "2026-04-22",
+    "deadline": "2026-05-06",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.ncrc.or.kr/ncrc/na/ntt/selectNttInfo.do?nttSn=10447&bbsId=1012&mi=1057",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -6676,7 +8690,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -6693,7 +8708,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -6760,6 +8776,28 @@
     ]
   },
   {
+    "id": 299605,
+    "organization": "한국문화정보원",
+    "title": "한국문화정보원 2026년 상반기 제2차 직원채용(전문계약직, 한시적비정규직, 체험형인턴_장애인제한경쟁) 공고",
+    "startDate": "2026-04-22",
+    "deadline": "2026-05-07",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kcisa.kr/kr/board/recruit/boardView.do?bbsIdx=20456&pageIndex=1&searchCondition=&searchKeyword=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 299604,
     "organization": "코레일테크(주)",
     "title": "2026년 제1차 일반직사원(채용형인턴) 채용 공고",
@@ -6796,7 +8834,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -6816,7 +8855,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -6851,7 +8891,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -6929,6 +8970,24 @@
     ]
   },
   {
+    "id": 299517,
+    "organization": "한국도박문제예방치유원",
+    "title": "2026년 제2차 한국도박문제예방치유원 직원 채용 공고",
+    "startDate": "2026-04-21",
+    "deadline": "2026-05-06",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kcgp.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 299498,
     "organization": "한국승강기안전공단",
     "title": "한국승강기안전공단 2026년 채용형 인턴 채용 공고",
@@ -6944,7 +9003,26 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 299486,
+    "organization": "한국임업진흥원",
+    "title": "2026년도 한국임업진흥원 제1차 인재채용(일반직 및 공무직) 공고",
+    "startDate": "2026-04-20",
+    "deadline": "2026-05-06",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://www.kofpi.or.kr/notice/notice_04view.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -6964,7 +9042,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -7018,7 +9097,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -7033,7 +9113,8 @@
     "url": "https://kida.brms.kr/",
     "fields": [
       "기계",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
@@ -7052,10 +9133,28 @@
     ],
     "url": "https://kac.careerlink.kr/",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 299273,
+    "organization": "중소기업은행",
+    "title": "2026년 하계 IBK기업은행 체험형 청년인턴 채용공고",
+    "startDate": "2026-04-23",
+    "deadline": "2026-05-13",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ibk.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7121,7 +9220,8 @@
     "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=16238",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -7282,6 +9382,61 @@
     ]
   },
   {
+    "id": 299139,
+    "organization": "국가생명윤리정책원",
+    "title": "제2026-1차 직원 및 청년인턴 채용 공고",
+    "startDate": "2026-03-06",
+    "deadline": "2026-03-20",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/nibp/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 299137,
+    "organization": "한국교육학술정보원",
+    "title": "2026년 제2차 직원(정규직) 채용",
+    "startDate": "2026-04-13",
+    "deadline": "2026-04-27",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 299100,
+    "organization": "한국문학번역원",
+    "title": "2026년도 제3차 한국문학번역원 NCS기반  공개채용 (정규직 3명, 기간제 근로자 5명) 공고",
+    "startDate": "2026-04-03",
+    "deadline": "2026-04-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/ltikorea/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 299079,
     "organization": "한국소비자원",
     "title": "2026년 한국소비자원 제1차 신입 및 경력직원 채용 공고",
@@ -7292,7 +9447,8 @@
     ],
     "url": "https://www.kca.go.kr/kca/sub.do?menukey=5113&mode=view&no=1004452676",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -7312,7 +9468,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -7330,7 +9487,8 @@
     ],
     "url": "http://recruit.kepco.co.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -7369,11 +9527,30 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 299008,
+    "organization": "한국언론진흥재단",
+    "title": "한국언론진흥재단 2026년 1차 정규직 신입사원 채용 공고",
+    "startDate": "2026-04-08",
+    "deadline": "2026-04-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kpf.or.kr/front/board/boardContentsView.do?board_id=268&contents_id=13cd6c3d06ca41a3bed773f38f90b013&link_g_topmenu_id=ccd1e88d6d7345cca51f20ce9f56d652&link_g_submenu_id=0017607aa5cc49deb9e877eff2ba59e8&link_g_homepage=F",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7407,10 +9584,28 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 298940,
+    "organization": "한국해양교통안전공단",
+    "title": "2026년 제1차 청년인턴(체험형) 채용",
+    "startDate": "2026-04-08",
+    "deadline": "2026-04-23",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://komsa-1.ncsplus.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7444,7 +9639,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -7464,7 +9660,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -7482,7 +9679,8 @@
     ],
     "url": "https://www.koat.or.kr/board/recruit_info/list.do",
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -7508,6 +9706,26 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 298904,
+    "organization": "한국건강증진개발원",
+    "title": "한국건강증진개발원 2026년 직원(일반직, 공무직) 채용 공고",
+    "startDate": "2026-04-06",
+    "deadline": "2026-04-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://khepi-hr.jobnlab.co.kr/",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7560,7 +9778,8 @@
     ],
     "url": "https://kamco.saramin.co.kr/",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -7604,6 +9823,27 @@
     ]
   },
   {
+    "id": 298731,
+    "organization": "국민건강보험공단",
+    "title": "2026년도 제1차 국민건강보험공단 전문인력 채용 공고",
+    "startDate": "2026-04-01",
+    "deadline": "2026-04-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nhis.or.kr/nhis/together/wbhaea02700m01.do?mode=view&articleNo=11010276&article.offset=0&articleLimit=10",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 298675,
     "organization": "한국공항공사",
     "title": "2026년도 상반기 보훈(5급갑, 공항보안) 채용",
@@ -7636,7 +9876,8 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -7690,7 +9931,27 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298572,
+    "organization": "코레일네트웍스(주)",
+    "title": "코레일네트웍스(주) 2026년 상반기 공개채용",
+    "startDate": "2026-03-27",
+    "deadline": "2026-04-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://korailnetworks.recruiter.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7764,7 +10025,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -7787,6 +10049,24 @@
     ]
   },
   {
+    "id": 298486,
+    "organization": "한국인터넷진흥원",
+    "title": "2026년 한국인터넷진흥원 일반직 채용 공고(일반경쟁 및 제한경쟁(고졸, 보훈))",
+    "startDate": "2026-03-26",
+    "deadline": "2026-04-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kisa.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 298470,
     "organization": "한국동서발전(주)",
     "title": "한국동서발전(주) 2026년 하반기 신입직원(대졸수준(일반/보훈) 및 고졸, 별정직) 선발",
@@ -7804,7 +10084,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -7826,7 +10107,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -7843,7 +10125,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -7861,7 +10144,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -7878,7 +10162,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -7898,6 +10183,40 @@
     ],
     "fields": [
       "건설"
+    ]
+  },
+  {
+    "id": 298343,
+    "organization": "신용보증기금",
+    "title": "2026년도 상반기 신용보증기금 신입직원 채용",
+    "startDate": "2026-03-24",
+    "deadline": "2026-04-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kodit.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298313,
+    "organization": "한국무역보험공사",
+    "title": "한국무역보험공사 2026년 상반기 일반직 신입사원 채용공고",
+    "startDate": "2026-03-24",
+    "deadline": "2026-04-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ksure.or.kr/rh-kr/bbs/i-425/detail.do?ntt_sn=624561",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7938,7 +10257,25 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298267,
+    "organization": "한국투자공사",
+    "title": "한국투자공사 2026년 청년인턴(일반/장애인) 채용",
+    "startDate": "2026-03-20",
+    "deadline": "2026-04-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kicrecruit.fairyhr.com/announcement/detail/23",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7959,7 +10296,26 @@
       "석사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298240,
+    "organization": "(재)한국통계정보원",
+    "title": "[제2026-02] 한국통계정보원 무기계약직(경력직 및 채용형 청년인턴) 채용 공고",
+    "startDate": "2026-01-23",
+    "deadline": "2026-02-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kosii.or.kr/kosii/dc/pstmng/dcCmPstMngDetail.do?menuCd=DC0505010000&bbsId=BBS00000000000000060&pstId=PST00000000000004036&page=1&srchTxt=",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -7980,7 +10336,25 @@
     "fields": [
       "기계",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298192,
+    "organization": "한국보건산업진흥원",
+    "title": "2026년 제1차 계약직원(휴직대체 등) 채용 공고",
+    "startDate": "2026-01-05",
+    "deadline": "2026-01-19",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.khidi.or.kr/board?menuId=MENU00109",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8057,7 +10431,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -8094,7 +10469,45 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298103,
+    "organization": "한국고용정보원",
+    "title": "2026년도 한국고용정보원 청년인턴 채용 공고",
+    "startDate": "2026-03-18",
+    "deadline": "2026-04-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.keis.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 298095,
+    "organization": "식품안전정보원",
+    "title": "식품안전정보원 2026년 제1차 정규·무기직 직원 모집 공고",
+    "startDate": "2026-03-17",
+    "deadline": "2026-03-31",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://foodinfo.career.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8110,7 +10523,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -8130,7 +10544,8 @@
       "학력무관"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -8199,10 +10614,28 @@
     "url": "http://recruit.kepco.co.kr",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 297935,
+    "organization": "한국저작권보호원",
+    "title": "한국저작권보호원 2026년 직원 채용 공고",
+    "startDate": "2026-03-13",
+    "deadline": "2026-03-30",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kcopa.brms.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8217,10 +10650,30 @@
     "url": "https://www.nps.or.kr/pnsgdnc/hiregdnc/getOHAE0004M0List.do?menuId=MN24000969",
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 297921,
+    "organization": "한국청소년상담복지개발원",
+    "title": "2026-1호 한국청소년상담복지개발원 직원 모집",
+    "startDate": "2026-01-26",
+    "deadline": "2026-02-10",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kyci.fairyhr.com",
+    "education": [
+      "고졸",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8244,6 +10697,62 @@
     ]
   },
   {
+    "id": 297883,
+    "organization": "한국해양수산연수원",
+    "title": "2026년도 제1차 계약직 직원 및 청년인턴 채용 공고",
+    "startDate": "2026-02-19",
+    "deadline": "2026-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kimft.recruiter.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 297880,
+    "organization": "한국특허기술진흥원",
+    "title": "한국특허기술진흥원 직원(선행기술조사, 시설관리, 네트워크관리, 상표/디자인) 채용 안내",
+    "startDate": "2026-02-13",
+    "deadline": "2026-02-27",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kipro.or.kr/board/recruitment/view/186",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 297877,
+    "organization": "한국사학진흥재단",
+    "title": "한국사학진흥재단 2026년 1차 직원 채용 (일반경쟁채용 및 제한경쟁채용)",
+    "startDate": "2026-03-12",
+    "deadline": "2026-03-25",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kasfo.scout.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 297874,
     "organization": "대한장애인체육회",
     "title": "2026년 대한장애인체육회 제1차 채용",
@@ -8255,7 +10764,8 @@
     ],
     "url": "https://koreanpc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=247347",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -8273,7 +10783,8 @@
     "url": "http://www.keiti.re.kr",
     "fields": [
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -8298,7 +10809,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -8318,11 +10830,52 @@
     ],
     "url": "https://www.kopo.ac.kr/board.do?menu=10523&mode=view&post=772244",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 297783,
+    "organization": "건강보험심사평가원",
+    "title": "2026년 상반기 건강보험심사평가원 체험형 청년인턴 채용 공고",
+    "startDate": "2026-03-12",
+    "deadline": "2026-03-26",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 297780,
+    "organization": "건강보험심사평가원",
+    "title": "2026년 상반기 건강보험심사평가원 정규직 채용 공고",
+    "startDate": "2026-03-11",
+    "deadline": "2026-03-25",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8358,7 +10911,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -8381,6 +10935,24 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 297706,
+    "organization": "한국교육과정평가원",
+    "title": "2026년 한국교육과정평가원 제1차 행정직 및 전문직 채용 공고",
+    "startDate": "2026-03-09",
+    "deadline": "2026-03-23",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kice.re.kr/boardCnts/view.do?boardID=10028&boardSeq=5100238&lev=0&m=0503&searchType=S&statusYN=W&page=1&s=kice",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8455,7 +11027,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -8463,6 +11036,23 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 297602,
+    "organization": "한국직업능력연구원",
+    "title": "[한국직업능력연구원] 2025년도 제5차 직원(정규직 전문원 및 무기계약직 전문원) 채용 공고",
+    "startDate": "2025-12-26",
+    "deadline": "2026-01-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://krivet.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8477,13 +11067,31 @@
     "url": "https://iitp.kr/kr/1/notice/hire.it",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 297514,
+    "organization": "한국벤처투자",
+    "title": "2026년 상반기 한국벤처투자 채용 공고(신입 및 경력)",
+    "startDate": "2026-03-09",
+    "deadline": "2026-03-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kvic.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8497,7 +11105,8 @@
     ],
     "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=22&bbsId=8736",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -8521,10 +11130,31 @@
     "fields": [
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 297363,
+    "organization": "한국고용정보원",
+    "title": "2026년도 한국고용정보원 1차 직원 채용 공고",
+    "startDate": "2026-03-03",
+    "deadline": "2026-03-18",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keis.or.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8585,7 +11215,8 @@
       "석사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -8601,7 +11232,8 @@
     "url": "http://sdco.applyin.co.kr",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -8621,7 +11253,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -8640,7 +11273,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -8657,7 +11291,27 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 297230,
+    "organization": "중소기업은행",
+    "title": "2026년 상반기 IBK기업은행 일반직원(정규직) 수시채용 공고",
+    "startDate": "2026-03-04",
+    "deadline": "2026-03-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8678,7 +11332,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 297182,
+    "organization": "국제식물검역인증원",
+    "title": "2026년 체험형 청년인턴 및 기간제근로자(전산보조원·식물조사원·사업단) 채용계획 공고",
+    "startDate": "2026-02-25",
+    "deadline": "2026-03-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8699,7 +11371,8 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -8742,7 +11415,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -8762,7 +11436,26 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 297077,
+    "organization": "국민건강보험공단",
+    "title": "2026년도 상반기 국민건강보험공단 신규직원 채용 공고",
+    "startDate": "2026-02-20",
+    "deadline": "2026-03-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nhis.or.kr/nhis/together/wbhaea02700m01.do?mode=view&articleNo=11009043&article.offset=0&articleLimit=10",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8781,7 +11474,8 @@
       "석사"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -8802,7 +11496,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -8824,6 +11519,23 @@
     ]
   },
   {
+    "id": 297005,
+    "organization": "한국도로공사서비스(주)",
+    "title": "한국도로공사서비스(주) 2026년 신입직원(인턴) 채용공고",
+    "startDate": "2026-02-19",
+    "deadline": "2026-03-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://exservice.saramin.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 296953,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
@@ -8840,6 +11552,27 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 296946,
+    "organization": "한국사회보장정보원",
+    "title": "한국사회보장정보원 2026년도 제1차 직원 채용공고",
+    "startDate": "2026-02-19",
+    "deadline": "2026-03-04",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://ssis.recruiter.co.kr/",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8874,7 +11607,42 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 296781,
+    "organization": "정보통신산업진흥원",
+    "title": "2026년 상반기 체험형 청년인턴 채용",
+    "startDate": "2026-02-12",
+    "deadline": "2026-02-27",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/nipa/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 296772,
+    "organization": "한국상하수도협회",
+    "title": "2026년 한국상하수도협회 제1차 신규직원(정규직) 채용공고",
+    "startDate": "2026-02-12",
+    "deadline": "2026-03-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kwwa.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -8935,6 +11703,23 @@
     ]
   },
   {
+    "id": 296729,
+    "organization": "한국재정정보원",
+    "title": "한국재정정보원 2026년도 제1차 채용(체험형 청년인턴-장애)",
+    "startDate": "2026-02-11",
+    "deadline": "2026-02-25",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.fis.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 296672,
     "organization": "한식진흥원",
     "title": "2026년 제1차 한식진흥원 공개채용 공고",
@@ -8946,7 +11731,8 @@
     ],
     "url": "https://www.hansik.or.kr/board/no/empmn/view/303?bbsSeq=67139&bbsId=303&curPage=1&bbsType=no&menuSn=233&flag=N&searchWord=&rowSize=20",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -9016,11 +11802,29 @@
     ],
     "url": "https://ncc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=243228",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "대졸(2~3년)",
       "대졸(4년)"
+    ]
+  },
+  {
+    "id": 296446,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 본사)",
+    "startDate": "2026-02-05",
+    "deadline": "2026-02-19",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -9080,6 +11884,27 @@
     ]
   },
   {
+    "id": 296274,
+    "organization": "한국저작권위원회",
+    "title": "한국저작권위원회 2026년 제1차 직원 및 청년인턴 채용",
+    "startDate": "2026-02-05",
+    "deadline": "2026-02-20",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://copyright.recruiter.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 296272,
     "organization": "정보통신기획평가원",
     "title": "2026년 정보통신기획평가원 직원채용(정규직, 공무직) 공고",
@@ -9090,10 +11915,47 @@
     ],
     "url": "https://www.iitp.kr/kr/1/notice/hire.it",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 296225,
+    "organization": "대한법률구조공단",
+    "title": "대한법률구조공단 일반직 7급(전산담당) 제한경쟁채용 시험 공고",
+    "startDate": "2026-01-29",
+    "deadline": "2026-02-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.klac.or.kr/notification/hireNotice/selectHireNoticeView.do?boardCode=241&contentId=AD_0000154707&pageIndex=1&searchCnd=0&searchWrd=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 296144,
+    "organization": "한국해외인프라도시개발지원공사",
+    "title": "2026년 한국해외인프라도시개발지원공사(KIND) 직원(정규직/계약직/청년인턴) 채용공고",
+    "startDate": "2026-01-29",
+    "deadline": "2026-02-12",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kind.career.co.kr/",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -9188,7 +12050,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -9280,7 +12143,8 @@
     "fields": [
       "기계",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -9298,6 +12162,23 @@
     ],
     "fields": [
       "화학"
+    ]
+  },
+  {
+    "id": 295970,
+    "organization": "한국특허정보원",
+    "title": "2026년 1차 한국특허정보원 직원 채용 공고",
+    "startDate": "2026-01-29",
+    "deadline": "2026-02-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kipi.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -9319,7 +12200,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -9372,6 +12254,29 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 295936,
+    "organization": "한국문화정보원",
+    "title": "한국문화정보원 2026년 상반기 제1차 직원채용(정규직(무기직), 한시적비정규직, 체험형인턴) 공고",
+    "startDate": "2026-01-26",
+    "deadline": "2026-02-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kcisa.kr/kr/board/recruit/boardView.do?bbsIdx=20374&pageIndex=1&searchCondition=&searchKeyword=",
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -9440,7 +12345,8 @@
       "대졸(4년)"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -9562,7 +12468,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -9618,6 +12525,40 @@
     ]
   },
   {
+    "id": 295836,
+    "organization": "한국보건복지인재원",
+    "title": "(제2026-1호) 한국보건복지인재원 신규직원(일반직) 채용 공고",
+    "startDate": "2026-01-26",
+    "deadline": "2026-02-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kohi.or.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1116&q_bbscttSn=20260126093358482&q_currPage=&q_searchKeyTy=sj___1002&q_searchVal=&stateCk=S",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 295772,
+    "organization": "(재)한국통계정보원",
+    "title": "[제2026-03] 한국통계정보원 채용형 청년인턴(장애인 제한경쟁) 채용 공고",
+    "startDate": "2026-01-23",
+    "deadline": "2026-02-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kosii.or.kr/kosii/dc/pstmng/dcCmPstMngDetail.do?menuCd=DC0505010000&bbsId=BBS00000000000000060&pstId=PST00000000000004037&page=1&srchTxt=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 295664,
     "organization": "코레일유통(주)",
     "title": "코레일유통(주) 2026년 신입 및 경력사원 채용공고",
@@ -9632,7 +12573,8 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -9707,6 +12649,26 @@
     ]
   },
   {
+    "id": 295528,
+    "organization": "(재)우체국금융개발원",
+    "title": "우체국금융개발원 2026년 1차 공개채용 공고",
+    "startDate": "2025-12-23",
+    "deadline": "2026-01-06",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.posid.or.kr/",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 295508,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
@@ -9726,6 +12688,23 @@
     ]
   },
   {
+    "id": 295500,
+    "organization": "한국문학번역원",
+    "title": "2026년도 제1차 한국문학번역원 공개채용(체험형 청년인턴 9명) 공고",
+    "startDate": "2026-01-19",
+    "deadline": "2026-02-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ltikorea.or.kr/kr/board/recruit/boardView.do?bbsIdx=15729#none",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 295483,
     "organization": "인천국제공항공사",
     "title": "인천국제공항공사 2026년 체험형 인턴 채용 공고",
@@ -9741,7 +12720,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -9758,7 +12738,8 @@
     "url": "https://recruit.incruit.com/kcesi/",
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -9784,7 +12765,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -9805,7 +12787,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -9845,6 +12828,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 295361,
+    "organization": "한국기술교육대학교",
+    "title": "[한국기술교육대학교] 2025년 하반기 신입직원 채용 공고",
+    "startDate": "2025-10-13",
+    "deadline": "2025-10-27",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604040000&board_id=150&post_seq=714",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -9924,6 +12924,23 @@
     ]
   },
   {
+    "id": 295274,
+    "organization": "세종학당재단",
+    "title": "2025년 세종학당재단 정규직, 무기계약직 채용 공고",
+    "startDate": "2025-09-10",
+    "deadline": "2025-09-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://ksif.fairyhr.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 295262,
     "organization": "국립생태원",
     "title": "2026년 국립생태원 체험형 청년인턴 채용 공고",
@@ -9937,7 +12954,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -10009,11 +13027,49 @@
     "fields": [
       "기계",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "석사"
+    ]
+  },
+  {
+    "id": 295078,
+    "organization": "한국문화정보원",
+    "title": "한국문화정보원 2025년 상반기 제2차 직원채용(정규직(일반), 정규직(무기직), 전문계약직, 육아휴직대체, 한시적비정규직) 공고",
+    "startDate": "2025-05-26",
+    "deadline": "2025-06-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kcisa.kr/kr/board/recruit/boardView.do?bbsIdx=18106&pageIndex=1&searchCondition=&searchKeyword=",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 295048,
+    "organization": "한국의료기기안전정보원",
+    "title": "2026년 상반기 정보원 정규직 및 기간제 근로자 채용공고",
+    "startDate": "2026-01-09",
+    "deadline": "2026-01-23",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://dware.intojob.co.kr/main/nids.jsp",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -10027,7 +13083,8 @@
     ],
     "url": "https://www.foodpolis.kr/web/Board/4026/detailView.do?pageIndex=1&menu=2307",
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -10051,7 +13108,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -10117,6 +13175,23 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 294777,
+    "organization": "한국보건사회연구원",
+    "title": "한국보건사회연구원 계약직 전문원 채용 공고(경영지원실 정보기술팀)",
+    "startDate": "2026-01-05",
+    "deadline": "2026-01-20",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kihasa.recruiter.co.kr",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -10476,7 +13551,8 @@
     ],
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -10495,7 +13571,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -10516,7 +13593,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -10536,7 +13614,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -10556,7 +13635,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -10572,7 +13652,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
@@ -10633,7 +13714,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -10710,7 +13792,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -10726,7 +13809,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -10745,7 +13829,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
@@ -10807,6 +13892,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 293926,
+    "organization": "동북아역사재단",
+    "title": "동북아역사재단 직원(행정직(전산), 공무직(운전)) 공개채용 공고",
+    "startDate": "2025-12-11",
+    "deadline": "2025-12-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nahf.or.kr/web/portal/bbs/1978/100690?cp=1&pageSize=10&bcId=1978&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -10899,7 +14001,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -10917,11 +14020,29 @@
     ],
     "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=303&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 293685,
+    "organization": "한국장애인개발원",
+    "title": "[제2025-83호] 2025년도 제3차 한국장애인개발원 청년인턴(장애인 제한) 채용 공고",
+    "startDate": "2025-12-04",
+    "deadline": "2025-12-18",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://koddi.fairyhr.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -11014,7 +14135,8 @@
     ],
     "url": "https://kspo.kpcice.kr/",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "고졸"
@@ -11132,7 +14254,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -11207,7 +14330,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -11227,7 +14351,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -11247,7 +14372,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 293019,
+    "organization": "경제인문사회연구회",
+    "title": "2025년도 제6차 직원채용 공고(정규직 부전문위원)",
+    "startDate": "2025-11-17",
+    "deadline": "2025-12-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nrc.recruiter.co.kr/",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -11286,7 +14429,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292946,
+    "organization": "한국산업안전보건공단",
+    "title": "[안전보건공단] 본부(울산) 제4차 업무직 채용공고",
+    "startDate": "2025-11-14",
+    "deadline": "2025-11-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kosha.or.kr/kosha/work/jabData_b.do?mode=view&articleNo=456631&article.offset=0&articleLimit=10",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -11620,6 +14781,23 @@
     ]
   },
   {
+    "id": 292762,
+    "organization": "한국산업기술기획평가원",
+    "title": "2026년 상반기 일반직 채용공고",
+    "startDate": "2025-11-12",
+    "deadline": "2025-11-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://keit.re.kr/board.es?mid=a10307020000&bid=0046&act=view&list_no=127228",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 292754,
     "organization": "한국교통안전공단",
     "title": "2025년 제5차 한국교통안전공단 서울본부 기간제근로자 채용 공고",
@@ -11650,13 +14828,36 @@
     "url": "https://knfc.saramin.co.kr",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 292741,
+    "organization": "한국문화정보원",
+    "title": "한국문화정보원 2025년 하반기 제2차 직원채용(육아휴직대체, 한시적비정규직, 체험형인턴) 공고",
+    "startDate": "2025-11-10",
+    "deadline": "2025-11-25",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kcisa.kr/kr/board/recruit/boardView.do?bbsIdx=20288&pageIndex=1&searchCondition=&searchKeyword=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -11673,7 +14874,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -11696,7 +14898,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -11756,7 +14959,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -11815,7 +15019,8 @@
     "url": "https://iwest.machuda.kr",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "고졸"
@@ -11853,7 +15058,8 @@
     "url": "https://info.korail.com",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -11872,7 +15078,8 @@
     ],
     "url": "https://kead.careerlink.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -11899,6 +15106,43 @@
     ]
   },
   {
+    "id": 292483,
+    "organization": "국가생명윤리정책원",
+    "title": "제2025-4차 직원 채용 공고(채용공고 제2025-04호)",
+    "startDate": "2025-10-31",
+    "deadline": "2025-11-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/nibp/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292458,
+    "organization": "오송첨단의료산업진흥재단",
+    "title": "오송첨단의료산업진흥재단 2025년도 제4차 체험형 청년인턴 채용 공고",
+    "startDate": "2025-10-31",
+    "deadline": "2025-11-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kbiohealth.kr/board.es?mid=a10304000000&bid=0005#content",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 292438,
     "organization": "한전MCS(주)",
     "title": "한전MCS(주) 2025년 하반기 신규채용 공고",
@@ -11914,6 +15158,40 @@
     "fields": [
       "기계",
       "전기·전자"
+    ]
+  },
+  {
+    "id": 292386,
+    "organization": "농림식품기술기획평가원",
+    "title": "2025년도 하반기 2차 정규직 채용 공고",
+    "startDate": "2025-10-29",
+    "deadline": "2025-11-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ipet.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=232477&preview=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292326,
+    "organization": "중소기업은행",
+    "title": "2026년 IBK기업은행 동계 체험형 청년인턴 채용공고",
+    "startDate": "2025-10-29",
+    "deadline": "2025-11-17",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ibk.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -11951,7 +15229,8 @@
       "고졸"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -11990,7 +15269,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292257,
+    "organization": "한국지능정보사회진흥원",
+    "title": "2025년 한국지능정보사회진흥원 하반기 2차 체험형 청년인턴(장애인 제한경쟁) 채용공고",
+    "startDate": "2025-10-27",
+    "deadline": "2025-11-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nia.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12015,6 +15312,43 @@
     ]
   },
   {
+    "id": 292211,
+    "organization": "한국세라믹기술원",
+    "title": "한국세라믹기술원 2025년도 제4분기 채용 공고(정규직)",
+    "startDate": "2025-10-24",
+    "deadline": "2025-11-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kicet.re.kr/00020/00117/00253.web?gcode=1024&idx=11749&amode=view&",
+    "education": [
+      "대졸(4년)",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292180,
+    "organization": "건설근로자공제회",
+    "title": "2025년 제3차 건설근로자공제회 채용 공고[일반직, 기간제(전문직, 사무지원직), 체험형 청년인턴]",
+    "startDate": "2025-09-22",
+    "deadline": "2025-10-10",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://cw.careerlink.kr/",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 292161,
     "organization": "한국로봇산업진흥원",
     "title": "2025년 제4차 한국로봇산업진흥원 신규직원 채용",
@@ -12029,7 +15363,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -12050,7 +15385,26 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292157,
+    "organization": "소상공인시장진흥공단",
+    "title": "2025년 소상공인시장진흥공단 하반기 신입직원 채용 공고",
+    "startDate": "2025-10-22",
+    "deadline": "2025-11-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://semas.recruiter.co.kr/",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12095,6 +15449,44 @@
     ]
   },
   {
+    "id": 292088,
+    "organization": "중소벤처기업연구원",
+    "title": "2025년도 제5차 중소벤처기업연구원 공개채용 공고",
+    "startDate": "2025-10-20",
+    "deadline": "2025-11-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.kosi.re.kr",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 292084,
+    "organization": "국가아동권리보장원",
+    "title": "(제2025-3호) 아동권리보장원 직원 채용",
+    "startDate": "2025-10-20",
+    "deadline": "2025-11-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ncrc.or.kr/ncrc/na/ntt/selectNttInfo.do?mi=1548&bbsId=1012&nttSn=9407&cataGori=&tabName=",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 292082,
     "organization": "한국의약품안전관리원",
     "title": "한국의약품안전관리원 2025년 5차 직원 채용 공고 (정규직, 전문/일반계약직, 체험형 청년인턴(장애) 채용)",
@@ -12113,7 +15505,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -12151,7 +15544,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12166,7 +15560,8 @@
     "url": "http://www.keiti.re.kr",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -12206,7 +15601,8 @@
     ],
     "url": "https://kimft.recruiter.co.kr",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -12247,6 +15643,43 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 291841,
+    "organization": "국민건강보험공단",
+    "title": "2025년도 제3차 국민건강보험공단 전문인력 채용 공고",
+    "startDate": "2025-10-14",
+    "deadline": "2025-10-28",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nhis.applyin.co.kr",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291801,
+    "organization": "대한법률구조공단",
+    "title": "대한법률구조공단 일반직 7급(전산담당) 제한경쟁채용 시험 공고",
+    "startDate": "2025-10-13",
+    "deadline": "2025-10-27",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.klac.or.kr/notification/notice/selectNoticeView.do?boardCode=32&contentId=AD_0000148222",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12296,7 +15729,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -12371,7 +15805,27 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291640,
+    "organization": "창업진흥원",
+    "title": "2025년 창업진흥원 제2차 신규직원(정규·무기) 및 전문계약직 채용 공고",
+    "startDate": "2025-10-01",
+    "deadline": "2025-10-21",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kised.or.kr/board.es?mid=a10304000000&bid=0014&act=view&list_no=4293&tag=&nPage=1",
+    "education": [
+      "학력무관",
+      "고졸",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12406,7 +15860,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12428,7 +15883,8 @@
       "박사"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12449,7 +15905,26 @@
       "석사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291480,
+    "organization": "신용보증기금",
+    "title": "2025년도 하반기 신용보증기금 신입직원 채용",
+    "startDate": "2025-08-28",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kodit.saramin.co.kr",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12472,6 +15947,40 @@
     ]
   },
   {
+    "id": 291415,
+    "organization": "한국저작권보호원",
+    "title": "한국저작권보호원 2025년 하반기 직원 채용 공고",
+    "startDate": "2025-09-26",
+    "deadline": "2025-10-13",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kcopa.hrdms.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291336,
+    "organization": "정보통신산업진흥원",
+    "title": "정보통신산업진흥원 정규직(일반직 및 전문직) 채용 공고",
+    "startDate": "2025-09-25",
+    "deadline": "2025-10-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nipa.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 291330,
     "organization": "한국남부발전(주)",
     "title": "한국남부발전(주) 2025년 하반기 체험형인턴 채용공고",
@@ -12488,7 +15997,44 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291318,
+    "organization": "한국교육학술정보원",
+    "title": "2025년 제2차 직원(정규·계약·청년인턴) 채용",
+    "startDate": "2025-04-14",
+    "deadline": "2025-04-28",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291298,
+    "organization": "한국과학창의재단",
+    "title": "2025년 한국과학창의재단 상반기 직원(연구직, 위촉직) 채용 공고",
+    "startDate": "2025-03-17",
+    "deadline": "2025-04-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kosac.hrdms.kr/",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12548,7 +16094,42 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291261,
+    "organization": "한국마사회",
+    "title": "2025년 한국마사회 체험형 청년 인턴 채용공고(장애인)",
+    "startDate": "2025-06-09",
+    "deadline": "2025-06-23",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kra.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 291260,
+    "organization": "한국마사회",
+    "title": "2025년 한국마사회 체험형 청년 인턴 채용공고(일반, 자립준비청년, 북한이탈주민)",
+    "startDate": "2025-06-09",
+    "deadline": "2025-06-23",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kra.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12567,7 +16148,8 @@
     "fields": [
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12586,6 +16168,25 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 291194,
+    "organization": "중소벤처기업연구원",
+    "title": "2025년도 제2차 중소벤처기업연구원 공개채용 공고",
+    "startDate": "2025-04-22",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.kosi.re.kr",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12653,6 +16254,24 @@
     ]
   },
   {
+    "id": 291188,
+    "organization": "한국고용노동교육원",
+    "title": "2025년 한국고용노동교육원 정규직(교육,교수,공무직) 및 계약직(일반,정보화) 채용 공고",
+    "startDate": "2025-03-14",
+    "deadline": "2025-03-28",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keli.kr/cmmn/cmmnNtt/post/selectDetailOpen.do?cmmnNttIdOpn=t5HuHlhA4fNiaKuwgFmOtHhtE6qUzXiW&_paramMenuNo=910414",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 291176,
     "organization": "민주화운동기념사업회",
     "title": "민주화운동기념사업회 2025년 제2차 직원 (기간제근로자), 체험형 청년인턴 채용 공고",
@@ -12712,7 +16331,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12729,7 +16349,8 @@
       "학력무관"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -12748,7 +16369,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12765,7 +16387,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12802,7 +16425,8 @@
       "박사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -12819,7 +16443,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -12839,7 +16464,44 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 290928,
+    "organization": "한국교육학술정보원",
+    "title": "2025년 제3차 직원(정규직 및 계약직) 채용",
+    "startDate": "2025-09-16",
+    "deadline": "2025-09-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 290895,
+    "organization": "건강보험심사평가원",
+    "title": "2025년 하반기 건강보험심사평가원 체험형 청년인턴 채용 공고",
+    "startDate": "2025-09-18",
+    "deadline": "2025-10-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -12857,7 +16519,8 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -12914,7 +16577,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -12956,7 +16620,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -12973,7 +16638,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -13029,10 +16695,30 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 290718,
+    "organization": "국가수리과학연구소",
+    "title": "2025-07 국가수리과학연구소 박사후연구원, 체험형 청년인턴 공개채용",
+    "startDate": "2025-09-10",
+    "deadline": "2025-09-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nims.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=228005",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13046,7 +16732,8 @@
     ],
     "url": "https://airport.cairos.co.kr/airport",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13064,7 +16751,8 @@
     "url": "https://airport.cairos.co.kr/airport",
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13083,7 +16771,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13107,6 +16796,47 @@
     ]
   },
   {
+    "id": 290590,
+    "organization": "한국부동산원",
+    "title": "한국부동산원 신입직원 채용 공고",
+    "startDate": "2025-09-09",
+    "deadline": "2025-09-24",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://www.reb.or.kr/recruit",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 290543,
+    "organization": "한국산림복지진흥원",
+    "title": "2025년도 하반기 한국산림복지진흥원 정규직(4급, 5급, 6급) 채용 공고",
+    "startDate": "2025-09-05",
+    "deadline": "2025-09-22",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://fowi.or.kr/user/bbs/bbsView.do?bbsManageId=22&bbsId=8272",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 290503,
     "organization": "한국전력기술주식회사",
     "title": "2025년도 하반기 자립준비청년 체험형 인턴 채용 공고",
@@ -13120,7 +16850,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13140,7 +16871,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13160,7 +16892,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13179,7 +16912,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13227,6 +16961,26 @@
     ]
   },
   {
+    "id": 290444,
+    "organization": "노사발전재단",
+    "title": "2025-04호 노사발전재단 직원 채용 공고(채용형인턴·무기직)",
+    "startDate": "2025-09-01",
+    "deadline": "2025-09-15",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://nosa.recruiton.kr",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 290422,
     "organization": "울산항만공사",
     "title": "2026년 상반기 체험형 청년인턴 채용 공고",
@@ -13241,6 +16995,43 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 290420,
+    "organization": "한국산업기술기획평가원",
+    "title": "2025년 체험형 청년인턴 채용공고",
+    "startDate": "2025-09-04",
+    "deadline": "2025-09-18",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keit.re.kr/board.es?mid=a10307020000&bid=0046&list_no=126995&act=view",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 290419,
+    "organization": "한국고용정보원",
+    "title": "2025년도 한국고용정보원 3차 직원 채용 공고",
+    "startDate": "2025-09-04",
+    "deadline": "2025-09-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keis.or.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13295,7 +17086,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -13354,7 +17146,8 @@
     "fields": [
       "기계",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -13362,6 +17155,40 @@
       "대졸(2~3년)",
       "대졸(4년)",
       "석사"
+    ]
+  },
+  {
+    "id": 290310,
+    "organization": "공무원연금공단",
+    "title": "2025년 전산직 신입직원 채용",
+    "startDate": "2025-09-01",
+    "deadline": "2025-09-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.geps.or.kr/notiCommunication_info_incruit/39531",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 290306,
+    "organization": "국악방송",
+    "title": "국악방송 체험형 인턴 채용 공고",
+    "startDate": "2025-09-01",
+    "deadline": "2025-09-16",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.igbf.kr/gugak_web/?sub_num=762&state=view&idx=278024",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13414,10 +17241,29 @@
     ],
     "url": "https://www.tpf.or.kr/tpf/contents/recruitment.do?&schM=view&page=1&viewCount=10&id=6579&schBdcode=&schGroupCode=",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 290211,
+    "organization": "예금보험공사",
+    "title": "2025년도 예금보험공사 신입직원 채용안내",
+    "startDate": "2025-08-29",
+    "deadline": "2025-09-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kdic.or.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13437,6 +17283,23 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 290154,
+    "organization": "한전KDN",
+    "title": "한전KDN(주) 광주전라제주지역본부 전력통신분야 일용근로자 모집공고",
+    "startDate": "2025-09-03",
+    "deadline": "2025-09-17",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13460,7 +17323,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13481,7 +17345,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13519,6 +17384,24 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 290110,
+    "organization": "한국승강기안전공단",
+    "title": "한국승강기안전공단 2025년 하반기 채용형인턴 및 업무직 채용 공고",
+    "startDate": "2025-07-22",
+    "deadline": "2025-08-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://home.koelsa.or.kr/portal/bbs/view.do?mId=0404020000&bIdx=14456&ptIdx=158",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13659,6 +17542,27 @@
     ]
   },
   {
+    "id": 290026,
+    "organization": "건강보험심사평가원",
+    "title": "2025년 하반기 건강보험심사평가원 정규직 채용 공고",
+    "startDate": "2025-08-26",
+    "deadline": "2025-09-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 290018,
     "organization": "한국전력기술주식회사",
     "title": "2025년도 하반기 정규직(석·박사) 채용공고",
@@ -13679,6 +17583,25 @@
     ]
   },
   {
+    "id": 290017,
+    "organization": "중소기업은행",
+    "title": "2025년 2차 IBK기업은행 일반직원(정규직) 수시채용 공고",
+    "startDate": "2025-09-01",
+    "deadline": "2025-09-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ibk.co.kr/cyber/noticeDetailCyber.ibk?pageId=IR03010400&category=0&srno=316454",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 290016,
     "organization": "한국전력기술주식회사",
     "title": "2025년도 하반기 정규직(보훈) 채용공고",
@@ -13694,7 +17617,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13732,7 +17656,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 290003,
+    "organization": "(주)공영홈쇼핑",
+    "title": "2025년 공영홈쇼핑 체험형 청년인턴 채용 공고",
+    "startDate": "2025-07-01",
+    "deadline": "2025-07-16",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.gongyoung.kr/gongyoung/pt/pst/selectPstInfo.do?mi=1096&bbsId=1036&pstSn=50121",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13750,6 +17692,28 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 289991,
+    "organization": "한국문화정보원",
+    "title": "한국문화정보원 2025년 하반기 제1차 직원채용( 정규직(일반), 전문계약직(연구위원), 한시적비정규직(보훈특별고용, 장애)) 공고",
+    "startDate": "2025-08-25",
+    "deadline": "2025-09-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/kcisa/",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -13789,7 +17753,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13808,7 +17773,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13828,7 +17794,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13847,7 +17814,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13866,7 +17834,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13885,7 +17854,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13903,7 +17873,8 @@
     ],
     "fields": [
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -13928,6 +17899,24 @@
     ]
   },
   {
+    "id": 289824,
+    "organization": "동북아역사재단",
+    "title": "동북아역사재단 직원(행정직(일반, 전산), 공무직(일반, 운전, 홍보), 기간제, 청년인턴) 공개채용 공고 (장애인구분모집, 보훈특별고용 포함)",
+    "startDate": "2025-08-20",
+    "deadline": "2025-09-03",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.nahf.or.kr/web/portal/bbs/1978/100133?cp=1&pageSize=10&bcId=1978&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 289780,
     "organization": "한국수출입은행",
     "title": "한국수출입은행 2025년도 하반기 전문직행원(신입) 채용",
@@ -13946,6 +17935,25 @@
     ]
   },
   {
+    "id": 289765,
+    "organization": "재단법인 장애인기업종합지원센터",
+    "title": "2025년 제3차 장애인기업종합지원센터 직원채용 공고(정규직 인력 채용)",
+    "startDate": "2025-08-19",
+    "deadline": "2025-09-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.debc.or.kr/bbs/board.php?bo_table=s2_8&wr_id=1192",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 289754,
     "organization": "한국농업기술진흥원",
     "title": "2025년 한국농업기술진흥원 하반기 체험형 청년인턴 채용 공고",
@@ -13960,6 +17968,42 @@
     ],
     "fields": [
       "화학"
+    ]
+  },
+  {
+    "id": 289743,
+    "organization": "한국재정정보원",
+    "title": "2025년도 제2차 채용(체험형 청년인턴)",
+    "startDate": "2025-08-18",
+    "deadline": "2025-09-01",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://fis.plusrecruit.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 289742,
+    "organization": "한국재정정보원",
+    "title": "2025년도 제2차 채용(정규직)",
+    "startDate": "2025-08-18",
+    "deadline": "2025-09-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://fis.plusrecruit.co.kr",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14019,6 +18063,40 @@
     ]
   },
   {
+    "id": 289637,
+    "organization": "정보통신산업진흥원",
+    "title": "2025년 하반기 체험형 청년인턴 채용 공고",
+    "startDate": "2025-08-13",
+    "deadline": "2025-08-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nipa.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 289579,
+    "organization": "한국무역보험공사",
+    "title": "한국무역보험공사 2025년 하반기 일반직 신입사원 채용공고",
+    "startDate": "2025-08-14",
+    "deadline": "2025-08-28",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ksure.or.kr/rh-kr/bbs/i-425/detail.do?ntt_sn=624553",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 289558,
     "organization": "대한적십자사",
     "title": "부산혈액원 정규직 기술원 채용 공고",
@@ -14068,11 +18146,65 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 289461,
+    "organization": "한국주택금융공사",
+    "title": "2025년도 한국주택금융공사 직무능력 평가기반 신입직원 채용",
+    "startDate": "2025-08-12",
+    "deadline": "2025-09-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hf.go.kr/ko/sub05/sub05_07_03.do",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 289402,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 본사)",
+    "startDate": "2025-08-11",
+    "deadline": "2025-08-26",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 289388,
+    "organization": "한국특허기술진흥원",
+    "title": "한국특허기술진흥원 직원 및 기간제계약직 모집",
+    "startDate": "2025-08-11",
+    "deadline": "2025-08-25",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kipro.or.kr/board/recruitment/view/178",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14144,7 +18276,8 @@
     ],
     "url": "https://kimft.recruiter.co.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -14163,7 +18296,8 @@
     ],
     "url": "https://komsa.plusrecruit.co.kr",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -14181,7 +18315,8 @@
     "url": "https://kogas-tech.saramin.co.kr/",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -14218,12 +18353,47 @@
     ],
     "url": "https://recruit.incruit.com/nids/",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 289114,
+    "organization": "민주화운동기념사업회",
+    "title": "민주화운동기념사업회 2025년 제5차 직원 채용 공고",
+    "startDate": "2025-08-01",
+    "deadline": "2025-08-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kdemo.fairyhr.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 289110,
+    "organization": "한국원산지정보원",
+    "title": "2025년 제3차 한국원산지정보원 직원 채용 공고",
+    "startDate": "2025-08-01",
+    "deadline": "2025-08-18",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.origin.or.kr/lay1/program/S1T12C8/people/index.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14282,6 +18452,28 @@
     ]
   },
   {
+    "id": 289021,
+    "organization": "한국사회보장정보원",
+    "title": "한국사회보장정보원 2025년도 제3차 직원 채용공고",
+    "startDate": "2025-08-01",
+    "deadline": "2025-08-18",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ssis.ai-recruit.kr/",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 289003,
     "organization": "한국의약품안전관리원",
     "title": "한국의약품안전관리원 2025년 3차 직원 채용 공고 (전문/일반계약직, 청년인턴 채용)",
@@ -14299,7 +18491,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -14339,6 +18532,40 @@
     ]
   },
   {
+    "id": 288901,
+    "organization": "한국방송통신전파진흥원",
+    "title": "한국방송통신전파진흥원 신입·경력 직원 채용 공고",
+    "startDate": "2025-07-29",
+    "deadline": "2025-08-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kca.kr/boardList.do?boardId=CAREERS&pageId=www48",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 288879,
+    "organization": "중소기업기술정보진흥원",
+    "title": "2025년 TIPA 하반기 신규직원 채용 공고",
+    "startDate": "2025-07-28",
+    "deadline": "2025-08-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.tipa.or.kr/s040401/view/id/16577",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 288874,
     "organization": "국가유산진흥원",
     "title": "2025년 국가유산진흥원 7월 수시 채용",
@@ -14374,7 +18601,25 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 288844,
+    "organization": "한국산업기술진흥원",
+    "title": "[한국산업기술진흥원] 2025년 하반기 전문분야 신규직원 공개채용 공고",
+    "startDate": "2025-07-28",
+    "deadline": "2025-08-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kiat.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14435,7 +18680,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -14496,6 +18742,26 @@
     ]
   },
   {
+    "id": 288747,
+    "organization": "한국산업인력공단",
+    "title": "한국산업인력공단 2025년 하반기 일반직6급 신규직원 채용공고",
+    "startDate": "2025-07-23",
+    "deadline": "2025-08-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hrdkorea.or.kr/3/1/2/2",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 288690,
     "organization": "한국동서발전(주)",
     "title": "2025년도 하반기 신입사원(대졸 일반/고졸) 및 별정직(6직급) 선발",
@@ -14511,7 +18777,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -14534,7 +18801,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -14606,7 +18874,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -14646,7 +18915,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -14685,6 +18955,61 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 288460,
+    "organization": "한국항로표지기술원",
+    "title": "한국항로표지기술원 기간제 계약직(선임연구원, 주임기록물관리원, 지원직, 체험형 청년인턴) 채용 공고",
+    "startDate": "2025-07-16",
+    "deadline": "2025-07-31",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://katon.fairyhr.com/",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 288356,
+    "organization": "코레일네트웍스(주)",
+    "title": "코레일네트웍스(주) 2025년 하반기 수시채용 공고",
+    "startDate": "2025-07-14",
+    "deadline": "2025-07-28",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.korailnetworks.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 288336,
+    "organization": "(재)한국통계정보원",
+    "title": "2025년 한국통계정보원 무기계약직(경력직 및 채용형 청년인턴) 통합채용 공고",
+    "startDate": "2025-07-02",
+    "deadline": "2025-07-15",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kosii.or.kr/kosii/dc/pstmng/dcCmPstMngDetail.do?bbsId=BBS00000000000000060&pstId=PST00000000000000726&menuCd=DC0505010000",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14733,7 +19058,8 @@
     ],
     "url": "https://www.iitp.kr/kr/1/notice/hire.it",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -14759,6 +19085,23 @@
     ]
   },
   {
+    "id": 288222,
+    "organization": "한국영유아보육·교육진흥원",
+    "title": "[한국보육진흥원] 2025년 제3차 직원 채용 공고",
+    "startDate": "2025-07-10",
+    "deadline": "2025-07-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kcpi.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 288153,
     "organization": "(재)우체국시설관리단",
     "title": "(재)우체국시설관리단 (본사)청년인턴(채용형-부동산) 채용 공고",
@@ -14773,6 +19116,25 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 288122,
+    "organization": "한국원산지정보원",
+    "title": "2025년 제2차 한국원산지정보원 직원 채용 공고",
+    "startDate": "2025-05-26",
+    "deadline": "2025-06-11",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.origin.or.kr/lay1/program/S1T12C8/people/index.do",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14793,6 +19155,23 @@
       "대졸(2~3년)",
       "대졸(4년)",
       "석사"
+    ]
+  },
+  {
+    "id": 287991,
+    "organization": "한국과학창의재단",
+    "title": "2025년 한국과학창의재단 직원(체험형 청년인턴) 채용 공고",
+    "startDate": "2025-07-07",
+    "deadline": "2025-07-22",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kosac.hrdms.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -14979,7 +19358,8 @@
     "url": "https://nhis.applyin.co.kr",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -15099,7 +19479,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15122,7 +19503,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -15138,7 +19520,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -15164,7 +19547,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15224,7 +19608,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15241,7 +19626,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -15261,7 +19647,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15303,6 +19690,24 @@
     ]
   },
   {
+    "id": 287608,
+    "organization": "한국생명존중희망재단",
+    "title": "[제2025-3호] 한국생명존중희망재단 제3차 직원채용 공고(정규직, 무기계약직 및 계약직)",
+    "startDate": "2025-06-16",
+    "deadline": "2025-06-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kfsp.or.kr/home/kor/board.do?menuPos=64&act=detail&idx=5589&searchValue1=0&searchKeyword=&pageIndex=1",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 287591,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 경기남부지사)",
@@ -15319,6 +19724,23 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 287586,
+    "organization": "(주)강원랜드",
+    "title": "㈜강원랜드 2025년 상반기 신입직 채용 공고",
+    "startDate": "2025-06-24",
+    "deadline": "2025-07-09",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kangwon.cairos.co.kr/kangwon",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -15355,7 +19777,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15377,7 +19800,8 @@
       "박사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -15416,7 +19840,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -15489,7 +19914,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 287420,
+    "organization": "한국잡월드",
+    "title": "2025년 제1차 한국잡월드 채용형 청년인턴 채용 공고",
+    "startDate": "2025-06-23",
+    "deadline": "2025-07-08",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://koreajobworld.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -15525,7 +19968,25 @@
       "대졸(4년)"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 287357,
+    "organization": "한국국제협력단",
+    "title": "2025년도 한국국제협력단 일반직 및 공무직 채용 공고",
+    "startDate": "2025-06-18",
+    "deadline": "2025-07-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koica2025.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -15542,7 +20003,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15673,7 +20135,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15728,7 +20191,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -15980,7 +20444,8 @@
     "url": "https://www.kiost.ac.kr/cop/bbs/BBSMSTR_000000000073/selectBoardList.do",
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "고졸",
@@ -16000,7 +20465,8 @@
     ],
     "url": "https://www.srail.or.kr/hpg/hba/01/view.do?anncNo=197&pageId=KR0604000000",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -16038,10 +20504,50 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 286821,
+    "organization": "국립중앙의료원",
+    "title": "사무행정직 7급 전산행정(치매정보시스템운영팀)채용 공고",
+    "startDate": "2025-06-04",
+    "deadline": "2025-06-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=218525",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286739,
+    "organization": "한국사회보장정보원",
+    "title": "한국사회보장정보원 2025년도 제2차 직원 채용공고",
+    "startDate": "2025-06-05",
+    "deadline": "2025-06-19",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ssis.ai-recruit.kr/",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16079,7 +20585,8 @@
       "박사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -16098,7 +20605,25 @@
       "박사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286630,
+    "organization": "한국인터넷진흥원",
+    "title": "2025년 한국인터넷진흥원 체험형 청년인턴 및 시니어 인턴 채용 공고",
+    "startDate": "2025-06-02",
+    "deadline": "2025-06-17",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kisa.applyin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16120,7 +20645,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -16157,7 +20683,26 @@
       "박사"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286587,
+    "organization": "한국건강가정진흥원",
+    "title": "한국건강가정진흥원 2025년도 제2차 직원 채용 공고",
+    "startDate": "2025-05-30",
+    "deadline": "2025-06-11",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kihf.hrdms.kr/#/main",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16175,7 +20720,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -16194,7 +20740,25 @@
       "박사"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286493,
+    "organization": "한국장애인개발원",
+    "title": "[제2025-36호] 한국장애인개발원 2025년도 제2차 직원 정기채용 공고",
+    "startDate": "2025-05-28",
+    "deadline": "2025-06-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16214,6 +20778,41 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 286446,
+    "organization": "주택도시보증공사",
+    "title": "2025년도 주택도시보증공사 정규직 채용공고",
+    "startDate": "2025-05-28",
+    "deadline": "2025-06-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khug.or.kr/hug/web/ci/re/cire000051.jsp",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286437,
+    "organization": "한국해양진흥공사",
+    "title": "정규직(신입사원) 채용",
+    "startDate": "2025-04-21",
+    "deadline": "2025-05-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16274,6 +20873,58 @@
     ]
   },
   {
+    "id": 286420,
+    "organization": "한국도박문제예방치유원",
+    "title": "2025년 제2차 한국도박문제예방치유원 직원 채용 공고",
+    "startDate": "2025-04-03",
+    "deadline": "2025-04-18",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kcgp.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286411,
+    "organization": "소상공인시장진흥공단",
+    "title": "2025년 소상공인시장진흥공단 상반기 신입직원 채용 공고",
+    "startDate": "2025-05-26",
+    "deadline": "2025-06-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://semas-in.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286407,
+    "organization": "대한무역투자진흥공사",
+    "title": "2025년 KOTRA 전문직 채용 공고",
+    "startDate": "2025-05-26",
+    "deadline": "2025-06-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kotra.careerlink.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 286403,
     "organization": "동남권원자력의학원",
     "title": "[직원채용] 정규직 기술직(건축) 공개채용",
@@ -16308,6 +20959,41 @@
       "전기·전자",
       "화학",
       "건설"
+    ]
+  },
+  {
+    "id": 286318,
+    "organization": "국립중앙의료원",
+    "title": "기술직 6급 전산행정(정보운영팀) 채용 공고",
+    "startDate": "2025-05-23",
+    "deadline": "2025-06-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=217432",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 286214,
+    "organization": "한국영상자료원",
+    "title": "한국영상자료원 제2차 정규직(일반직) 2인, 정규직(공무직) 1인, 채용형청년인턴 2인, 기간제계약직 1인 공개경쟁 채용 공고",
+    "startDate": "2025-05-21",
+    "deadline": "2025-06-05",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://koreafilm.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16380,7 +21066,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -16398,7 +21085,8 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -16435,7 +21123,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -16455,7 +21144,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -16472,7 +21162,8 @@
       "학력무관"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -16492,6 +21183,23 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 286034,
+    "organization": "한국저작권보호원",
+    "title": "한국저작권보호원 2025년 상반기 직원 채용 공고",
+    "startDate": "2025-05-16",
+    "deadline": "2025-06-02",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://kcopa.hrdms.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16516,6 +21224,27 @@
     ]
   },
   {
+    "id": 286019,
+    "organization": "국가생명윤리정책원",
+    "title": "제2025-2차 직원 및 청년인턴 채용 공고(채용공고 제2025-02호)",
+    "startDate": "2025-05-19",
+    "deadline": "2025-06-03",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/nibp/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 286009,
     "organization": "한국교통안전공단",
     "title": "2025년 한국교통안전공단 상반기 정규직 직원 채용",
@@ -16536,7 +21265,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -16552,7 +21282,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -16572,7 +21303,8 @@
       "학력무관"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -16614,6 +21346,25 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 285912,
+    "organization": "한국환경산업기술원",
+    "title": "2025년도 한국환경산업기술원 체험형 청년인턴 채용 공고",
+    "startDate": "2025-05-14",
+    "deadline": "2025-05-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://www.keiti.re.kr",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16863,6 +21614,24 @@
     ]
   },
   {
+    "id": 285786,
+    "organization": "한국생명존중희망재단",
+    "title": "[제2025-2호] 한국생명존중희망재단 제2차 직원 채용 공고(정규직 및 계약직)",
+    "startDate": "2025-05-12",
+    "deadline": "2025-05-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kfsp.or.kr/home/kor/board.do?menuPos=64&act=detail&idx=5520&searchValue1=0&searchKeyword=&pageIndex=1#none",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 285726,
     "organization": "한국동서발전(주)",
     "title": "한국동서발전(주) 2025년도 체험형 인턴 선발",
@@ -16876,10 +21645,32 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 285707,
+    "organization": "한국건강증진개발원",
+    "title": "한국건강증진개발원 2025년 직원(일반직, 공무직) 채용 공고",
+    "startDate": "2025-05-09",
+    "deadline": "2025-05-23",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://khepi.jobnlab.co.kr/",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -16921,6 +21712,24 @@
     ]
   },
   {
+    "id": 285599,
+    "organization": "신용보증기금",
+    "title": "신용보증기금 전문인력(박사(정책, 환경), 언론홍보, 보건관리자) 채용 공고",
+    "startDate": "2025-05-08",
+    "deadline": "2025-05-22",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kodit2.saramin.co.kr",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 285593,
     "organization": "국민건강보험공단",
     "title": "2025년도 상반기 국민건강보험공단 업무지원직 및 수탁지원직 채용 공고",
@@ -16933,7 +21742,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -16955,7 +21765,8 @@
     "url": "",
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -16994,7 +21805,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -17097,6 +21909,24 @@
     ]
   },
   {
+    "id": 285176,
+    "organization": "코레일네트웍스(주)",
+    "title": "코레일네트웍스(주) 2025년도 상반기 공개채용",
+    "startDate": "2025-04-28",
+    "deadline": "2025-05-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://korailnetworks.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=214340",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 285149,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 경남지사)",
@@ -17168,7 +21998,8 @@
       "고졸"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -17189,7 +22020,8 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -17265,7 +22097,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -17284,7 +22117,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -17307,7 +22141,8 @@
       "박사"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -17374,6 +22209,23 @@
     ]
   },
   {
+    "id": 284985,
+    "organization": "한국투자공사",
+    "title": "한국투자공사 2025년 청년인턴(일반/장애인) 채용",
+    "startDate": "2025-01-14",
+    "deadline": "2025-02-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kic.kr/ko/recruit/01.jsp?mode=view&no=1229",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 284981,
     "organization": "한전KDN",
     "title": "2025년도 공개모집형 청년인턴 채용공고",
@@ -17387,7 +22239,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -17423,6 +22276,25 @@
     "fields": [
       "기계",
       "전기·전자"
+    ]
+  },
+  {
+    "id": 284953,
+    "organization": "독립기념관",
+    "title": "2025년 독립기념관 직원 채용 공고",
+    "startDate": "2025-04-23",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://i815.or.kr/2018/news/news.do;jsessionid=34CF8CCB3A801205FB33C29F195B1D41?mode=V&no=996307&key_bbs_cd=notice",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -17493,7 +22365,43 @@
     "fields": [
       "기계",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284897,
+    "organization": "한국서부발전(주)",
+    "title": "2025년도 직무전문가(변호사, 회계사, AI전문가) 모집공고",
+    "startDate": "2025-04-22",
+    "deadline": "2025-05-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://iwest.machuda.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284894,
+    "organization": "국제방송교류재단",
+    "title": "2025년 상반기 체험형 청년인턴 채용",
+    "startDate": "2025-04-23",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.arirang.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -17516,6 +22424,23 @@
     ]
   },
   {
+    "id": 284848,
+    "organization": "중소기업은행",
+    "title": "2025년 IBK기업은행 하계 체험형 청년인턴 채용공고",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-15",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ibk.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 284796,
     "organization": "한국보훈복지의료공단",
     "title": "[부산보훈병원] 정규직(간호조무사, 기능직-시설, 행정) 긴급공개채용",
@@ -17533,6 +22458,26 @@
     ]
   },
   {
+    "id": 284720,
+    "organization": "한국사학진흥재단",
+    "title": "한국사학진흥재단 2025년 1차 직원 채용(제한경쟁채용 및 일반경쟁채용)",
+    "startDate": "2025-04-16",
+    "deadline": "2025-04-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kasfo.recruiton.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 284711,
     "organization": "한국전력공사",
     "title": "2025년도 1차 연구직 채용공고",
@@ -17545,13 +22490,51 @@
     "fields": [
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "대졸(2~3년)",
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 284665,
+    "organization": "건강보험심사평가원",
+    "title": "2025년 상반기 건강보험심사평가원 체험형 청년인턴 채용 공고",
+    "startDate": "2025-04-16",
+    "deadline": "2025-04-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284650,
+    "organization": "에너지경제연구원",
+    "title": "[에너지경제연구원] 2025년 상반기 정규직(연구원, 행정원) 채용 공고",
+    "startDate": "2025-04-15",
+    "deadline": "2025-04-29",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://keei.recruiter.co.kr/career/jobs/66611",
+    "education": [
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -17636,7 +22619,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -17878,7 +22862,8 @@
     ],
     "url": "http://recruit.kepco.co.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -17952,7 +22937,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -17987,7 +22973,8 @@
     "url": "https://upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=14905",
     "fields": [
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -18004,7 +22991,8 @@
     ],
     "url": "https://tp.careerlink.kr",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -18021,7 +23009,8 @@
     ],
     "url": "http://www.reb.or.kr/recruit",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -18102,6 +23091,42 @@
     ]
   },
   {
+    "id": 284245,
+    "organization": "한국산업단지공단",
+    "title": "2025년 제2차 계약직 및 체험형 청년인턴 채용 공고",
+    "startDate": "2025-04-08",
+    "deadline": "2025-04-22",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kicox.saramin.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284223,
+    "organization": "한국국제교류재단",
+    "title": "한국국제교류재단 직원(국제교류, 경영관리, 정보보호 및 정보기술관리) 채용 공고",
+    "startDate": "2025-02-10",
+    "deadline": "2025-02-25",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kf.brms.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 284213,
     "organization": "한국석유관리원",
     "title": "2025년 한국석유관리원 정규직 직원 채용 공고",
@@ -18134,7 +23159,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -18155,10 +23181,49 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 284130,
+    "organization": "한국고용정보원",
+    "title": "2025년도 한국고용정보원 청년인턴 채용 공고",
+    "startDate": "2025-04-03",
+    "deadline": "2025-04-18",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.keis.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284087,
+    "organization": "국가생명윤리정책원",
+    "title": "제2025-1차 직원 채용 공고(채용공고 제2025-01호)",
+    "startDate": "2025-02-26",
+    "deadline": "2025-03-13",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/nibp/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18196,6 +23261,57 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 284038,
+    "organization": "신용보증재단중앙회",
+    "title": "2025년 신용보증재단중앙회 신입직원(5급) 공개채용",
+    "startDate": "2025-04-01",
+    "deadline": "2025-04-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koreg.or.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284012,
+    "organization": "한국지능정보사회진흥원",
+    "title": "2025년 한국지능정보사회진흥원 2차 계약직 및 체험형 청년인턴 채용공고",
+    "startDate": "2025-04-01",
+    "deadline": "2025-04-15",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nia.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=212348",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 284003,
+    "organization": "한국지능정보사회진흥원",
+    "title": "2025년 한국지능정보사회진흥원 상반기 정규직 및 무기계약직(일반직) 채용공고",
+    "startDate": "2025-04-01",
+    "deadline": "2025-04-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nia.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=212299",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18274,6 +23390,46 @@
     ]
   },
   {
+    "id": 283974,
+    "organization": "식품안전정보원",
+    "title": "식품안전정보원 2025년 제1차 정규직, 무기계약직 직원 채용",
+    "startDate": "2025-03-31",
+    "deadline": "2025-04-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://foodinfo.hrdms.kr/",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283965,
+    "organization": "노사발전재단",
+    "title": "2025-03호 노사발전재단 직원 채용 공고(채용형인턴·무기직·체험형 인턴)",
+    "startDate": "2025-03-31",
+    "deadline": "2025-04-14",
+    "hireTypes": [
+      "채용형 인턴",
+      "체험형 인턴"
+    ],
+    "url": "https://nosa.recruiton.kr",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 283948,
     "organization": "한국로봇산업진흥원",
     "title": "2025년 제2차 한국로봇산업진흥원 신규직원 채용",
@@ -18289,7 +23445,25 @@
     ],
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283929,
+    "organization": "태권도진흥재단",
+    "title": "2025년 태권도진흥재단 1차 일반 및 제한경쟁 채용공고",
+    "startDate": "2025-03-04",
+    "deadline": "2025-03-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.tpf.or.kr/tpf/contents/recruitment.do?&schM=view&act=UPDATE&page=1&viewCount=10&id=6146&schBdcode=&schGroupCode=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18382,7 +23556,8 @@
     ],
     "fields": [
       "기계",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -18422,7 +23597,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283793,
+    "organization": "정보통신기획평가원",
+    "title": "2025년 정보통신기획평가원 직원(정규직, 공무직(시설관리)) 채용 공고",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.iitp.kr/kr/1/notice/hire.it",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18463,7 +23656,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -18541,7 +23735,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -18561,7 +23756,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283628,
+    "organization": "한국청소년정책연구원",
+    "title": "[채용공고 2025-04호] 청년인턴 채용 공고(공동채용)",
+    "startDate": "2025-03-24",
+    "deadline": "2025-04-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.nypi.re.kr/brdartcl/boardarticleView.do?menu_nix=462brUtP&brd_id=BDIDX_8IVu162ox5qsT7617y57BG&cont_idx=1647&seltab_idx=0&edomweivgp=R",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18582,6 +23795,42 @@
     ]
   },
   {
+    "id": 283567,
+    "organization": "한국재정정보원",
+    "title": "2025년도 제1차 채용(체험형 청년인턴)",
+    "startDate": "2025-03-20",
+    "deadline": "2025-04-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://fis.plusrecruit.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283565,
+    "organization": "한국재정정보원",
+    "title": "2025년도 제1차 채용(정규직)",
+    "startDate": "2025-03-20",
+    "deadline": "2025-04-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://fis.plusrecruit.co.kr",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 283547,
     "organization": "서울올림픽기념국민체육진흥공단",
     "title": "2025년 체험형 청년인턴(사무, 전산, 건축, 식음) 채용 공고",
@@ -18597,7 +23846,26 @@
       "대졸(4년)"
     ],
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283531,
+    "organization": "한국사회복지협의회",
+    "title": "한국사회복지협의회 2025년 제2차 직원 채용 공고",
+    "startDate": "2025-03-21",
+    "deadline": "2025-04-04",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://bokji.net/not/recru/01_01.bokji?BOARDIDX=30431",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18617,7 +23885,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -18731,6 +24000,23 @@
     ]
   },
   {
+    "id": 283318,
+    "organization": "한국사회적기업진흥원",
+    "title": "2025년 한국사회적기업진흥원 일반직(사무행정, 정보화) 및 특정직(창업·성장지원 매니저) 채용공고",
+    "startDate": "2025-03-14",
+    "deadline": "2025-04-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.socialenterprise.or.kr/social/board/view.do?m_cd=F052&pg=1&board_code=BO01&category_id=&category_sub_id=&com_certifi_num=&selectyear=&magazine=&title=&search_word=&search_type=&seq_no=251986",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 283281,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 경기북부지사)",
@@ -18747,6 +24033,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 283259,
+    "organization": "정보통신기획평가원",
+    "title": "2025년 정보통신기획평가원 직원채용 공고(청년인턴)",
+    "startDate": "2025-03-17",
+    "deadline": "2025-04-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://iitp.kr/kr/1/notice/hire.it",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18781,7 +24084,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -18798,7 +24102,8 @@
     ],
     "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=321691&bbsId=BBSMSTR_000000000082&menuNo=4010110000&ctgryCode=NTC002",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -18820,7 +24125,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -18839,7 +24145,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -18924,6 +24231,29 @@
     ]
   },
   {
+    "id": 283100,
+    "organization": "건강보험심사평가원",
+    "title": "2025년 상반기 건강보험심사평가원 정규직 채용 공고",
+    "startDate": "2025-03-11",
+    "deadline": "2025-03-25",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 283097,
     "organization": "한국수력원자력(주)",
     "title": "2025년도 제1차 신입사원(대졸수준) 선발",
@@ -18937,7 +24267,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -18960,10 +24291,46 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 283078,
+    "organization": "재단법인 한국장기조직기증원",
+    "title": "(재)한국장기조직기증원 2025년 제1차 공개채용",
+    "startDate": "2025-03-07",
+    "deadline": "2025-03-21",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koda1458.recruitment.kr/app/jobnotice/list",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 283023,
+    "organization": "국가수리과학연구소",
+    "title": "2025-02 국가수리과학연구소 체험형 청년인턴 공개채용",
+    "startDate": "2025-03-10",
+    "deadline": "2025-03-25",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nims.recruiter.co.kr/appsite/company/index",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -18977,10 +24344,28 @@
     ],
     "url": "https://www.kanc.re.kr/gnb04/snb02_02.do?mode=view&page=&cid=4926&hcid=39",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 282996,
+    "organization": "신용보증기금",
+    "title": "2025년도 상반기 신용보증기금 신입직원 채용",
+    "startDate": "2025-03-11",
+    "deadline": "2025-03-25",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kodit.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19012,7 +24397,8 @@
     ],
     "url": "https://www.ibk.co.kr/cyber/noticeDetailCyber.ibk?pageId=IR03010400&category=0&srno=316062",
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)",
@@ -19033,10 +24419,28 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 282947,
+    "organization": "정보통신산업진흥원",
+    "title": "2025년 체험형 청년인턴 채용 공고",
+    "startDate": "2025-02-25",
+    "deadline": "2025-03-12",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nipa.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19089,7 +24493,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -19108,7 +24513,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -19127,7 +24533,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -19147,7 +24554,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -19167,10 +24575,30 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 282732,
+    "organization": "건설근로자공제회",
+    "title": "2025년 제1차 건설근로자공제회 채용 공고[일반직, 무기직(기능직, 사무지원직), 기간제(전문직, 사무지원직), 체험형 청년인턴]",
+    "startDate": "2025-02-28",
+    "deadline": "2025-03-17",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://cw.careerlink.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19211,7 +24639,25 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 282700,
+    "organization": "한국교육개발원",
+    "title": "2025년도 제2차 직원 채용 공고",
+    "startDate": "2025-02-28",
+    "deadline": "2025-03-17",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kedi.recruitment.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19276,7 +24722,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -19298,7 +24745,8 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -19336,7 +24784,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -19357,7 +24806,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -19490,7 +24940,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 282336,
+    "organization": "한국수출입은행",
+    "title": "한국수출입은행 2025년도 상반기 전문직행원(신입) 채용",
+    "startDate": "2025-02-21",
+    "deadline": "2025-03-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://koreaexim.incruit.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19510,7 +24978,8 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -19530,7 +24999,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -19546,10 +25016,29 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 282260,
+    "organization": "국민건강보험공단",
+    "title": "2025년도 상반기 국민건강보험공단 신규직원 채용 공고",
+    "startDate": "2025-02-20",
+    "deadline": "2025-03-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nhis.or.kr/nhis/together/wbhaea02700m01.do?mode=view&articleNo=11001345&article.offset=0&articleLimit=10",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19607,6 +25096,23 @@
     ]
   },
   {
+    "id": 282229,
+    "organization": "(재)우체국금융개발원",
+    "title": "우체국금융개발원 2025년 제3차(체험형 청년인턴) 공개채용",
+    "startDate": "2025-02-20",
+    "deadline": "2025-03-06",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.posid.or.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 282206,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
@@ -19619,7 +25125,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -19692,7 +25199,42 @@
       "대졸(4년)"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 282160,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 모빌리티교통안전본부 데이터융복합처 기간제근로자(청년인턴, 실무원(상담)) 채용(통합1차)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 282152,
+    "organization": "한국방송통신전파진흥원",
+    "title": "한국방송통신전파진흥원 신입·경력 직원 채용 공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kca.kr/boardList.do?boardId=CAREERS&pageId=www48",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -19744,7 +25286,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -19924,6 +25467,23 @@
     ]
   },
   {
+    "id": 282112,
+    "organization": "(재)한국통계정보원",
+    "title": "2025년 한국통계정보원 제1차 청년인턴(체험형) 채용",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kosii.or.kr/kosii/notices/52/1711/view.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 282106,
     "organization": "한국교통안전공단",
     "title": "한국교통안전공단 경남본부 기간제근로자 채용 공고(2025년 제1차 통합)",
@@ -20028,7 +25588,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -20082,7 +25643,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -20102,7 +25664,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -20122,7 +25685,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -20176,7 +25740,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -20210,10 +25775,33 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 281870,
+    "organization": "한국사회보장정보원",
+    "title": "한국사회보장정보원 2025년도 제1차 직원 채용공고",
+    "startDate": "2025-02-20",
+    "deadline": "2025-03-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://2025ssis.recruitlab.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20247,7 +25835,8 @@
     "url": "https://sdco.recruitlab.co.kr",
     "fields": [
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20287,10 +25876,48 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 281734,
+    "organization": "국립암센터",
+    "title": "국립암센터 정규직 기술직 채용공고",
+    "startDate": "2025-02-11",
+    "deadline": "2025-02-26",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ncc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=207350",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 281613,
+    "organization": "한국인터넷진흥원",
+    "title": "2025년 한국인터넷진흥원 채용형 청년인턴(일반, 고졸) 및 채용형 인턴(장애) 채용 공고",
+    "startDate": "2025-02-11",
+    "deadline": "2025-02-26",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://kisa.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20346,7 +25973,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -20361,7 +25989,8 @@
     "url": "https://www.busanpa.com/kor/Board.do?mode=view&mCode=MN1628&idx=33227",
     "fields": [
       "기계",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -20385,6 +26014,25 @@
       "학력무관",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 281263,
+    "organization": "한국저작권위원회",
+    "title": "한국저작권위원회 2025년 제1차 직원 채용",
+    "startDate": "2025-02-06",
+    "deadline": "2025-02-21",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://copyright.recruiter.co.kr/",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20423,7 +26071,26 @@
     ],
     "fields": [
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 281124,
+    "organization": "한국교육학술정보원",
+    "title": "2025년 제1차 직원(계약직 및 청년인턴) 채용",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-07",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://keris.recruiter.co.kr",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20442,7 +26109,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -20459,7 +26127,8 @@
       "학력무관"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -20477,6 +26146,26 @@
     ],
     "fields": [
       "전기·전자"
+    ]
+  },
+  {
+    "id": 281101,
+    "organization": "재단법인 한국자활복지개발원",
+    "title": "2025년 한국자활복지개발원 직원 채용 공고(1차)",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-07",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kdissw.or.kr/board.es?mid=a10501020000&bid=0004#content",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20499,6 +26188,23 @@
     ]
   },
   {
+    "id": 281047,
+    "organization": "한국청소년상담복지개발원",
+    "title": "2025-1호 한국청소년상담복지개발원 청년인턴(체험형) 모집",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kyci",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 280985,
     "organization": "한국환경보전원",
     "title": "2024년 한국환경보전원 하반기 정규직 채용 공고",
@@ -20512,7 +26218,28 @@
       "학력무관"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 280982,
+    "organization": "한국고용정보원",
+    "title": "2025년도 한국고용정보원 1차 직원 채용 공고",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keis.or.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20531,7 +26258,42 @@
     "fields": [
       "기계",
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 280974,
+    "organization": "한국양성평등교육진흥원",
+    "title": "2025년 제2회 신규직원 채용 공고",
+    "startDate": "2025-01-23",
+    "deadline": "2025-02-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kigepe.or.kr/user/cop/bbs/selectBoardArticle.do?nttId=7689&bbsId=BBSMSTR_000000000033&menuNo=13100",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 280946,
+    "organization": "대외경제정책연구원",
+    "title": "대외경제정책연구원(KIEP) 정규직 전문원급 채용 공고",
+    "startDate": "2025-01-23",
+    "deadline": "2025-02-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kiep.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20586,7 +26348,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -20619,10 +26382,31 @@
     ],
     "url": "https://www.komsco.com/kor/88/recruitment",
     "fields": [
-      "화학"
+      "화학",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 280728,
+    "organization": "(재)우체국물류지원단",
+    "title": "2025년 우체국물류지원단 상반기 통합채용 공고",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://pola.plusrecruit.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20641,7 +26425,8 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -20662,7 +26447,8 @@
       "석사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -20683,6 +26469,57 @@
     ]
   },
   {
+    "id": 280693,
+    "organization": "경제인문사회연구회",
+    "title": "2025년도 제1차 직원채용 공고(정규직 부전문위원)",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nrc.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 280670,
+    "organization": "국제식물검역인증원",
+    "title": "2025년 상반기 신규직원 및 사업단 기간제근로자 채용계획 공고",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ipab.jobplace.me/recruit/125",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 280641,
+    "organization": "한국문학번역원",
+    "title": "2025년도 제2차 한국문학번역원 공개채용(체험형 청년인턴 11인) 공고",
+    "startDate": "2025-01-17",
+    "deadline": "2025-01-31",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/ltikorea/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
     "id": 280582,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 전북지사)",
@@ -20699,6 +26536,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 280581,
+    "organization": "한국보건의료인국가시험원",
+    "title": "2025년도 제1차 한국보건의료인국가시험원 신규직원 채용 공고",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=3712&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&etc1=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20739,6 +26593,25 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 280348,
+    "organization": "건강보험심사평가원",
+    "title": "2025년 상반기 사회형평적 인재(보훈) 채용 공고",
+    "startDate": "2025-01-13",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.hira.or.kr",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20831,7 +26704,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20850,7 +26724,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20869,7 +26744,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20887,7 +26763,8 @@
     ],
     "url": "http://www.reb.or.kr/recruit",
     "fields": [
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
@@ -20908,7 +26785,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20927,7 +26805,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20946,7 +26825,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -20965,10 +26845,28 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 280116,
+    "organization": "한국문학번역원",
+    "title": "2025년도 제1차 한국문학번역원 공개채용(정규직 2인, 공무직 2인, 기간제 근로자 1인) 공고",
+    "startDate": "2025-01-06",
+    "deadline": "2025-01-20",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/ltikorea",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -20984,7 +26882,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -21003,7 +26902,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -21022,7 +26922,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -21041,10 +26942,29 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 280053,
+    "organization": "한식진흥원",
+    "title": "2025년 제1차 한식진흥원 공개채용 공고",
+    "startDate": "2025-01-03",
+    "deadline": "2025-01-20",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://hansik.jobnlab.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -21060,10 +26980,28 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 279991,
+    "organization": "한국등산·트레킹지원센터",
+    "title": "2025년도 센터 정규직 경력경쟁 채용 공고",
+    "startDate": "2025-01-02",
+    "deadline": "2025-01-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://komount.or.kr/board/view.do?boardCode=B02&selectedId=1800&pageIndex=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -21084,7 +27022,25 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 279955,
+    "organization": "한국사회복지협의회",
+    "title": "한국사회복지협의회 2025년 제1차 직원 채용 공고",
+    "startDate": "2025-01-01",
+    "deadline": "2025-01-15",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.bokji.net/not/nti/01_01.bokji?BOARDIDX=30201",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -21103,7 +27059,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -21122,7 +27079,8 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -21180,6 +27138,24 @@
       "기계",
       "전기·전자",
       "건설"
+    ]
+  },
+  {
+    "id": 279887,
+    "organization": "한국의료분쟁조정중재원",
+    "title": "한국의료분쟁조정중재원 2025년 제1차 직원채용 공고",
+    "startDate": "2024-12-30",
+    "deadline": "2025-01-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.k-medi.or.kr/web/lay1/bbs/S1T13C148/A/47/list.do",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -21276,7 +27252,8 @@
       "박사"
     ],
     "fields": [
-      "전기·전자"
+      "전기·전자",
+      "전산·IT"
     ]
   },
   {
@@ -21295,7 +27272,8 @@
       "학력무관"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ]
   },
   {
@@ -21315,7 +27293,8 @@
     ],
     "fields": [
       "전기·전자",
-      "화학"
+      "화학",
+      "전산·IT"
     ]
   },
   {
@@ -21332,7 +27311,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
@@ -21374,7 +27354,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ]
   },
   {
@@ -21423,7 +27404,8 @@
     ],
     "url": "https://nids.incruit.com",
     "fields": [
-      "기계"
+      "기계",
+      "전산·IT"
     ],
     "education": [
       "대졸(4년)"
@@ -21442,10 +27424,28 @@
     "fields": [
       "기계",
       "전기·전자",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 279200,
+    "organization": "국악방송",
+    "title": "국악방송 청년인턴(체험형) 채용 공고",
+    "startDate": "2024-12-05",
+    "deadline": "2024-12-20",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.igbf.kr/gugak_web/?sub_num=762&state=view&idx=251737",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -21536,7 +27536,8 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "전산·IT"
     ],
     "education": [
       "학력무관",
