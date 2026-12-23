@@ -392,6 +392,20 @@
       margin-top: 5px;
     }
 
+    /* 선택한 분야의 채용분야 이름 */
+    .positions {
+      margin-top: 5px;
+      color: var(--text-soft);
+      line-height: 1.45;
+    }
+
+    .positions strong {
+      padding: 1px 7px;
+      border-radius: 7px;
+      background: var(--tab-background);
+      color: var(--text);
+    }
+
     .deadline {
       font-weight: 700;
     }
@@ -662,10 +676,10 @@
 
     // 분야 버튼마다 기록에 적힌 이름, 읽을 파일, 본 공고를 브라우저에 저장하는 이름
     const fields = {
-      "field-mechanical": { name: "기계", file: "data/jobs.json", seenKey: "firstSeen" },
-      "field-electrical": { name: "전기·전자", file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
-      "field-chemical": { name: "화학", file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
-      "field-construction": { name: "건설", file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
+      "field-mechanical": { name: "기계", topic: "기계는", pattern: /기계(?!약)/, file: "data/jobs.json", seenKey: "firstSeen" },
+      "field-electrical": { name: "전기·전자", topic: "전기·전자는", pattern: /전기|전자/, file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
+      "field-chemical": { name: "화학", topic: "화학은", pattern: /화학|화공/, file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
+      "field-construction": { name: "건설", topic: "건설은", pattern: /건설|건축|토목/, file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
     };
 
     // 보기 버튼마다 보여줄 고용형태
@@ -727,6 +741,41 @@
     // 카드에 보여줄 학력
     function educationText(job) {
       return (job.education || []).join(", ") || "학력 확인 필요";
+    }
+
+    // 이름만 보고 어느 분야인지 알 수 있는 말. "기술"만 있으면 여러 분야일 수 있어서 넣지 않아요
+    const CLEAR_FIELD = /기계(?!약)|전기|전자|화학|화공|환경|건설|건축|토목|통신|전산|ICT|IT|데이터/;
+    const OFFICE_FIELD = /사무|행정|경영|경제|회계|법/;
+    const MAX_POSITIONS = 6;
+
+    // "고졸 이상"은 고졸만 뽑는다는 뜻이 아니에요
+    function isHighSchoolOnly(name) {
+      return /고졸(?!\s*이상)/.test(name) && !/대졸|학력\s*무관/.test(name);
+    }
+
+    // 선택한 분야를 고졸만 뽑는 게 분명한지. 고졸이 아닌 채용분야 중에 어느 분야인지 모르는 것이 있으면 false
+    function isFieldHighSchoolOnly(positions, matched) {
+      return matched.length > 0 && matched.every(isHighSchoolOnly) &&
+        positions.every((name) =>
+          isHighSchoolOnly(name) || CLEAR_FIELD.test(name) || (OFFICE_FIELD.test(name) && !name.includes("기술"))
+        );
+    }
+
+    // 선택한 분야의 채용분야 이름을 보여주는 줄. 보여줄 이름이 없으면 null
+    function makePositions(job) {
+      const { topic, pattern } = fields[currentField];
+      const positions = job.positions || [];
+      const matched = positions.filter((name) => pattern.test(name));
+      if (matched.length === 0) {
+        return null;
+      }
+      const line = makeElement("p", "", "positions");
+      if (isFieldHighSchoolOnly(positions, matched)) {
+        line.append(makeElement("strong", `${topic} 고졸만`), " ");
+      }
+      const more = matched.length - MAX_POSITIONS;
+      line.append(matched.slice(0, MAX_POSITIONS).join(", ") + (more > 0 ? ` 외 ${more}개` : ""));
+      return line;
     }
 
     // 석사나 박사만 뽑는 공고인지. 학력 정보가 없으면 숨기지 않게 false
@@ -810,6 +859,10 @@
       }
 
       card.append(top, makeElement("h2", job.title), details);
+      const positions = makePositions(job);
+      if (positions) {
+        card.append(positions);
+      }
       return card;
     }
 
