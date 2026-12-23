@@ -9,6 +9,9 @@
       "정규직"
     ],
     "url": "http://koenergy.saramin.co.kr/",
+    "education": [
+      "학력무관"
+    ],
     "fields": [
       "기계",
       "전기·전자",
@@ -26,6 +29,9 @@
       "체험형 인턴"
     ],
     "url": "https://www.lh.or.kr",
+    "education": [
+      "학력무관"
+    ],
     "fields": [
       "기계",
       "전기·전자",
@@ -43,6 +49,9 @@
       "채용형 인턴"
     ],
     "url": "https://kangwon.cairos.co.kr/kangwon",
+    "education": [
+      "학력무관"
+    ],
     "fields": [
       "기계"
     ]
@@ -57,6 +66,9 @@
       "정규직"
     ],
     "url": "https://diramsjob.recruiter.co.kr/career/home",
+    "education": [
+      "대졸(2~3년)"
+    ],
     "fields": [
       "전기·전자"
     ]
@@ -71,6 +83,11 @@
       "정규직"
     ],
     "url": "https://kriso.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
     "fields": [
       "기계",
       "전기·전자",
@@ -87,6 +104,11 @@
       "정규직"
     ],
     "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
+    ],
     "fields": [
       "기계",
       "전기·전자",

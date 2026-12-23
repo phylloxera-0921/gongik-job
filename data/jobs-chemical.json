@@ -8,7 +8,10 @@
     "hireTypes": [
       "정규직"
     ],
-    "url": "http://koenergy.saramin.co.kr/"
+    "url": "http://koenergy.saramin.co.kr/",
+    "education": [
+      "학력무관"
+    ]
   },
   {
     "id": 308272,
@@ -19,6 +22,9 @@
     "hireTypes": [
       "체험형 인턴"
     ],
-    "url": "https://www.lh.or.kr"
+    "url": "https://www.lh.or.kr",
+    "education": [
+      "학력무관"
+    ]
   }
 ]

@@ -8,7 +8,10 @@
     "hireTypes": [
       "정규직"
     ],
-    "url": "http://koenergy.saramin.co.kr/"
+    "url": "http://koenergy.saramin.co.kr/",
+    "education": [
+      "학력무관"
+    ]
   },
   {
     "id": 308272,
@@ -19,7 +22,10 @@
     "hireTypes": [
       "체험형 인턴"
     ],
-    "url": "https://www.lh.or.kr"
+    "url": "https://www.lh.or.kr",
+    "education": [
+      "학력무관"
+    ]
   },
   {
     "id": 308122,
@@ -30,7 +36,10 @@
     "hireTypes": [
       "정규직"
     ],
-    "url": "https://diramsjob.recruiter.co.kr/career/home"
+    "url": "https://diramsjob.recruiter.co.kr/career/home",
+    "education": [
+      "대졸(2~3년)"
+    ]
   },
   {
     "id": 308057,
@@ -41,7 +50,12 @@
     "hireTypes": [
       "정규직"
     ],
-    "url": "https://kriso.recruiter.co.kr/"
+    "url": "https://kriso.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ]
   },
   {
     "id": 308024,
@@ -52,6 +66,11 @@
     "hireTypes": [
       "정규직"
     ],
-    "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009"
+    "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
+    ]
   }
 ]
