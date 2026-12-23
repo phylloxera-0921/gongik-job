@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>공기업 기계직 채용 공고</title>
+  <title>공기업 채용 공고</title>
   <style>
     * {
       box-sizing: border-box;
@@ -43,9 +43,10 @@
       font-size: 14px;
     }
 
-    /* 보기 버튼과 정렬 버튼 */
+    /* 분야 버튼, 보기 버튼, 정렬 버튼 */
     .buttons {
       display: flex;
+      flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 12px;
     }
@@ -158,7 +159,13 @@
   </style>
 </head>
 <body>
-  <h1>공기업 기계직 채용 공고</h1>
+  <h1>공기업 채용 공고</h1>
+  <div class="buttons" role="group" aria-label="직무 분야">
+    <button type="button" id="field-mechanical" aria-pressed="true">기계</button>
+    <button type="button" id="field-electrical" aria-pressed="false">전기·전자</button>
+    <button type="button" id="field-chemical" aria-pressed="false">화학</button>
+    <button type="button" id="field-construction" aria-pressed="false">건설(건축·토목)</button>
+  </div>
   <p id="checked"></p>
   <p id="stale-notice" class="notice" hidden>갱신이 멈춘 것 같아요</p>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
@@ -185,6 +192,14 @@
       "체험형 인턴": "type-trial",
     };
 
+    // 분야 버튼마다 읽을 파일과, 본 공고를 브라우저에 저장하는 이름
+    const fields = {
+      "field-mechanical": { file: "data/jobs.json", seenKey: "firstSeen" },
+      "field-electrical": { file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
+      "field-chemical": { file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
+      "field-construction": { file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
+    };
+
     // 보기 버튼마다 보여줄 고용형태
     const views = {
       "view-all": ["정규직", "채용형 인턴", "체험형 인턴"],
@@ -202,6 +217,7 @@
     let loaded = false;
     let firstSeen = {};
     const DAY = 24 * 60 * 60 * 1000;
+    let currentField = "field-mechanical";
     let currentView = "view-all";
     let currentSort = "sort-newest";
 
@@ -232,16 +248,17 @@
       return line;
     }
 
-    // 공고마다 처음 본 시각을 브라우저에 저장하기
+    // 공고마다 처음 본 시각을 분야별로 브라우저에 저장하기
     function rememberJobs() {
+      const { seenKey } = fields[currentField];
       let saved = null;
       try {
-        saved = JSON.parse(localStorage.getItem("firstSeen"));
+        saved = JSON.parse(localStorage.getItem(seenKey));
       } catch (error) {
         console.error(error);
       }
 
-      // 처음 방문이면 0을 저장해서 NEW를 붙이지 않기
+      // 이 분야를 처음 열었으면 0을 저장해서 NEW를 붙이지 않기
       const now = saved ? Date.now() : 0;
       firstSeen = saved || {};
       for (const job of jobs) {
@@ -251,7 +268,7 @@
       }
 
       try {
-        localStorage.setItem("firstSeen", JSON.stringify(firstSeen));
+        localStorage.setItem(seenKey, JSON.stringify(firstSeen));
       } catch (error) {
         console.error(error);
       }
@@ -308,10 +325,10 @@
       return (a.deadline || "9999").localeCompare(b.deadline || "9999") || compareNewest(a, b);
     }
 
-    // 지금 선택된 보기와 정렬로 목록을 다시 그리기
+    // 지금 선택된 분야, 보기, 정렬로 목록을 다시 그리기
     function showJobs() {
-      for (const id of [...Object.keys(views), ...Object.keys(sorts)]) {
-        const selected = id === currentView || id === currentSort;
+      for (const id of [...Object.keys(fields), ...Object.keys(views), ...Object.keys(sorts)]) {
+        const selected = [currentField, currentView, currentSort].includes(id);
         document.getElementById(id).setAttribute("aria-pressed", selected);
       }
 
@@ -331,6 +348,13 @@
       message.hidden = visible.length > 0;
     }
 
+    for (const id of Object.keys(fields)) {
+      document.getElementById(id).addEventListener("click", () => {
+        currentField = id;
+        loadJobs();
+      });
+    }
+
     for (const id of Object.keys(views)) {
       document.getElementById(id).addEventListener("click", () => {
         currentView = id;
@@ -345,14 +369,26 @@
       });
     }
 
-    // data/jobs.json 파일을 읽어서 화면에 보여주기
+    // 지금 선택된 분야의 파일을 읽어서 화면에 보여주기
     async function loadJobs() {
+      const field = currentField;
+      loaded = false;
+      list.replaceChildren();
+      message.textContent = "공고를 불러오는 중이에요.";
+      message.hidden = false;
+      showJobs();
+
       try {
-        const response = await fetch("data/jobs.json", { cache: "no-cache" });
+        const response = await fetch(fields[field].file, { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
-        jobs = await response.json();
+        const data = await response.json();
+        // 불러오는 동안 다른 분야를 눌렀으면 이 결과는 버리기
+        if (field !== currentField) {
+          return;
+        }
+        jobs = data;
         loaded = true;
         rememberJobs();
         showJobs();
@@ -360,6 +396,9 @@
         document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
       } catch (error) {
         console.error(error);
+        if (field !== currentField) {
+          return;
+        }
         message.textContent = "공고를 불러오지 못했어요. 새로고침해 주세요.";
       }
     }

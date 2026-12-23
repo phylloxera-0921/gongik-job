@@ -1,5 +1,6 @@
 """공공기관 채용정보 API에서 진행 중인 공고를 받아
-기계 분야, 신입 가능, 정규직 또는 인턴 공고만 data/jobs.json에 저장한다.
+신입 가능, 정규직 또는 인턴 공고만 직무 분야별 파일로 저장한다.
+기계 분야는 data/jobs.json이고, 이 파일은 메일 스크립트도 읽는다.
 확인한 시각은 data/status.json에 저장한다.
 
 문제가 하나라도 있으면 저장하지 않고 이유를 알려준 뒤 끝난다.
@@ -19,7 +20,6 @@ import urllib.request
 from datetime import datetime, timezone
 
 API_URL = "https://apis.data.go.kr/1051000/recruitment/list"
-OUTPUT = "data/jobs.json"
 STATUS = "data/status.json"
 ROWS = 100
 MAX_PAGES = 100
@@ -41,7 +41,13 @@ FIELDS = [
 ]
 
 # 필터 조건
-FIELD_WORD = "기계"
+# 화면에 보여줄 분야 이름: (실제 직무 분야 이름에서 찾을 낱말, 저장할 파일)
+FIELD_FILES = {
+    "기계": (("기계",), "data/jobs.json"),
+    "전기·전자": (("전기", "전자"), "data/jobs-electrical.json"),
+    "화학": (("화학",), "data/jobs-chemical.json"),
+    "건설": (("건설",), "data/jobs-construction.json"),
+}
 ENTRY_CODES = {"R2010": "신입", "R2030": "신입+경력"}
 REGULAR_CODE = "R1010"
 INTERN_CODE = "R1070"  # 청년인턴(채용형)
@@ -246,8 +252,18 @@ def check_codes(items):
         raise FetchError("고용형태에서 정규직 코드(R1010)를 확인하지 못했어요.")
 
 
+def in_field(name, field):
+    """실제 직무 분야 이름이 화면의 분야에 들어가는지 확인한다."""
+    words, _ = FIELD_FILES[field]
+    return any(word in name for word in words)
+
+
+def is_field(item, field):
+    return any(in_field(name, field) for name in split_list(item, "ncsCdNmLst"))
+
+
 def is_mechanical(item):
-    return any(FIELD_WORD in name for name in split_list(item, "ncsCdNmLst"))
+    return is_field(item, "기계")
 
 
 def is_entry(item):
@@ -286,40 +302,67 @@ def make_table(items, escape):
 
 
 def report(items, total, pages, key):
-    """같은 내용을 로그와 실행 결과 화면에 모두 남긴다."""
-    mechanical = [item for item in items if is_mechanical(item)]
-    entry = [item for item in mechanical if is_entry(item)]
-    regular = [item for item in entry if has_hire_type(item, [REGULAR_CODE])]
-    with_intern = [item for item in entry if has_hire_type(item, [REGULAR_CODE, INTERN_CODE])]
-    kept = [item for item in entry if has_hire_type(item, HIRE_LABELS)]
-    trial = [item for item in kept if has_hire_type(item, [TRIAL_CODE])]
+    """같은 내용을 로그와 실행 결과 화면에 모두 남기고, 분야별로 저장할 공고를 돌려준다."""
+    warnings = []
+    if len(items) != total:
+        warnings.append(f"API가 알려준 전체 개수({total}개)와 받은 개수({len(items)}개)가 달라요.")
 
-    skipped = [item for item in mechanical if reasons_to_skip(item)]
+    # 실제 응답에 있는 직무 분야 이름을 모아서 어떤 이름을 썼는지 보여준다
+    names = sorted({name for item in items for name in split_list(item, "ncsCdNmLst")})
+    kept = {}
+    columns = []
+    for field in FIELD_FILES:
+        matched = [name for name in names if in_field(name, field)]
+        if not matched:
+            warnings.append(f"실제 응답의 직무 분야 이름 중에 {field}에 해당하는 것이 없어요.")
+        group = [item for item in items if is_field(item, field)]
+        entry = [item for item in group if is_entry(item)]
+        kept[field] = [item for item in entry if has_hire_type(item, HIRE_LABELS)]
+        columns.append([
+            field,
+            "---",
+            ", ".join(matched) or "없음",
+            f"{len(group)}개",
+            f"{len(entry)}개",
+            f"{sum(has_hire_type(item, [REGULAR_CODE]) for item in entry)}개",
+            f"{sum(has_hire_type(item, [REGULAR_CODE, INTERN_CODE]) for item in entry)}개",
+            f"{len(kept[field])}개",
+            f"{sum(has_hire_type(item, [TRIAL_CODE]) for item in kept[field])}개",
+        ])
+
+    skipped = [item for item in items if is_mechanical(item) and reasons_to_skip(item)]
     title_only = [
         item
         for item in items
         if not is_mechanical(item) and TITLE_PATTERN.search(str(item["recrutPbancTtl"]))
     ]
 
-    headline = f"전체 {len(items)}개 중 {len(kept)}개가 남았어요."
+    counts = ", ".join(f"{field} {len(group)}개" for field, group in kept.items())
+    headline = f"전체 {len(items)}개 중 {counts}가 남았어요."
     # ::notice와 ::warning은 실행 결과 화면의 Annotations에도 보인다
     print("::notice::" + headline)
     head = [f"## {headline}", ""]
-    if len(items) != total:
-        warning = f"API가 알려준 전체 개수({total}개)와 받은 개수({len(items)}개)가 달라요."
+    for warning in warnings:
         print("::warning::" + warning)
         head += [f"⚠️ **{warning}**", ""]
+    head += [f"API가 알려준 전체 개수 {total}개, 받은 개수 {len(items)}개 ({pages}페이지)", ""]
+    labels = [
+        "단계",
+        "---",
+        "실제 직무 분야 이름",
+        "해당 분야",
+        "→ 신입 가능",
+        "→ 정규직만 포함할 때",
+        "→ 채용형 인턴도 포함할 때",
+        "→ 체험형 인턴도 포함할 때 (저장 기준)",
+        "저장한 공고 중 체험형 인턴을 뽑는 공고",
+    ]
+    head += ["| " + " | ".join(row) + " |" for row in zip(labels, *columns)]
     head += [
-        "| 단계 | 개수 |",
-        "|---|---|",
-        f"| API가 알려준 전체 개수 | {total}개 |",
-        f"| 받은 개수 ({pages}페이지) | {len(items)}개 |",
-        f"| 기계 분야 | {len(mechanical)}개 |",
-        f"| → 신입 가능 | {len(entry)}개 |",
-        f"| → 정규직만 포함할 때 | {len(regular)}개 |",
-        f"| → 채용형 인턴도 포함할 때 | {len(with_intern)}개 |",
-        f"| → 체험형 인턴도 포함할 때 (저장 기준) | {len(kept)}개 |",
-        f"| 저장한 공고 중 체험형 인턴을 뽑는 공고 | {len(trial)}개 |",
+        "",
+        "여러 분야를 뽑는 공고는 분야마다 한 번씩 세요.",
+        "",
+        "응답에 있는 모든 직무 분야 이름: " + " / ".join(shorten(name) for name in names),
         "",
     ]
 
@@ -365,13 +408,21 @@ def main():
         if not any(job["url"] for job in checked):
             raise FetchError("srcUrl에 웹 주소가 하나도 없어요. 공고 링크 항목이 아닌 것 같아요.")
         check_codes(items)
-        jobs = [make_job(item) for item in report(items, total, pages, key)]
+        kept = report(items, total, pages, key)
         # 0개는 전체 공고를 빠짐없이 받았을 때만 믿는다
-        if not jobs and len(items) != total:
+        incomplete = len(items) != total
+        if incomplete and not kept["기계"]:
             raise FetchError(
-                f"조건에 맞는 공고가 0개인데, 전체 {total}개 중 {len(items)}개만 받아서 믿을 수 없어요."
+                f"조건에 맞는 기계 공고가 0개인데, 전체 {total}개 중 {len(items)}개만 받아서 믿을 수 없어요."
             )
-        save(OUTPUT, jobs)
+        for field, group in kept.items():
+            if incomplete and not group:
+                # 다른 분야 때문에 기계 공고 저장까지 막히지 않게 이 파일만 건너뛴다
+                warning = f"{field} 공고가 0개인데 전체를 다 받지 못해서, {field} 파일은 바꾸지 않았어요."
+                print("::warning::" + warning)
+                add_summary(f"⚠️ **{warning}**\n")
+                continue
+            save(FIELD_FILES[field][1], [make_job(item) for item in group])
         save(STATUS, {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds")})
     except FetchError as error:
         reason = hide_key(str(error), key)
@@ -379,8 +430,8 @@ def main():
         add_summary(f"## ❌ 실패\n\n{reason}\n\n기존 공고 파일은 그대로예요.")
         return 1
 
-    no_link = sum(not job["url"] for job in jobs)
-    result = f"공고 {len(jobs)}개를 저장할게요. (링크가 없는 공고 {no_link}개)"
+    counts = ", ".join(f"{field} {len(group)}개" for field, group in kept.items())
+    result = f"공고를 저장할게요. ({counts})"
     print(result)
     add_summary(f"## ✅ 성공\n\n{result}")
     return 0
