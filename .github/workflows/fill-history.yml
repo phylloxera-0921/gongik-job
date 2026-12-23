@@ -1,0 +1,51 @@
+name: 지난 공고 2년치 채우기
+
+# 버튼을 눌렀을 때만 실행돼요
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write # 지난 공고 기록 저장
+  pages: write # 웹사이트에 반영 요청
+
+# 자동 갱신과 같은 이름을 써서, 둘이 동시에 기록 파일을 고치지 않고 차례를 기다리게 해요
+concurrency:
+  group: fetch-jobs
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: 한 달씩 받아서 더하기
+        timeout-minutes: 100
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+        run: python3 scripts/fill_history.py
+
+      # 중간에 실패해도 끝낸 달까지는 저장해요
+      - name: 저장하고 웹사이트에 반영하기
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f data/history-progress.json ]; then
+            echo "저장할 것이 없어요."
+            exit 0
+          fi
+          git add data/history.json data/history-progress.json
+          if git diff --cached --quiet; then
+            echo "바뀐 것이 없어요."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add past job postings"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
+            || echo "::warning::기록은 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."
