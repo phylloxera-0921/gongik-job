@@ -224,6 +224,37 @@
       background: #ebe6f8;
     }
 
+    /* 목록의 한 줄: 카드와 공고문 버튼을 흰 상자 하나로 묶기 */
+    .job {
+      overflow: hidden;
+      margin-bottom: 8px;
+      border-radius: 18px;
+      background: #ffffff;
+    }
+
+    .job .card {
+      margin-bottom: 0;
+      border-radius: 0;
+    }
+
+    .notice-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      margin: 0 12px 12px;
+      border-radius: 12px;
+      background: var(--background);
+      color: var(--purple);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .notice-link:active {
+      background: var(--tab-background);
+    }
+
     /* 지난 공고의 월 제목. 누르면 그 달이 접히고 펼쳐져요 */
     .month button {
       display: flex;
@@ -625,6 +656,7 @@
     let jobs = [];
     let loaded = false;
     let firstSeen = {};
+    const NOTICE_URL = "https://job.alio.go.kr/recruitview.do?idx=";
     const DAY = 24 * 60 * 60 * 1000;
     let currentField = "field-mechanical";
     let currentView = "view-all";
@@ -752,7 +784,10 @@
     // 공고 하나를 목록의 한 줄로 만드는 함수
     function makeItem(job) {
       const item = makeElement("li", "", "job");
-      item.append(makeCard(job));
+      // 카드는 기관 채용 사이트로, 버튼은 공고 번호로 찾은 잡알리오의 공고로 가요
+      const notice = makeElement("a", "공고문 보기", "notice-link");
+      notice.href = NOTICE_URL + job.id;
+      item.append(makeCard(job), notice);
       return item;
     }
 
