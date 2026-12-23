@@ -20,7 +20,7 @@ START = "2024-12-01"
 # 이날 뒤에 마감하는 공고는 자동 갱신이 기록하고 있다. 날짜를 고정해야 며칠에 나눠 받아도 쪽이 밀리지 않는다
 END = "2026-12-22"
 PAGE_SIZES = [500, base.ROWS]  # 큰 쪽부터 해 보고, 안 되면 원래 크기로
-DAILY_LIMIT = 500
+DAILY_LIMIT = 1000  # API의 하루 호출 한도
 RESERVED = 60  # 자동 갱신이 쓸 몫
 PROGRESS = "data/history-progress.json"
 
