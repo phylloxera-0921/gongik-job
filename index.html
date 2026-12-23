@@ -224,10 +224,41 @@
       background: #ebe6f8;
     }
 
-    /* 지난 공고의 월 제목 */
-    .month {
-      padding: 10px 4px 6px;
+    /* 지난 공고의 월 제목. 누르면 그 달이 접히고 펼쳐져요 */
+    .month button {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      min-height: 44px;
+      margin-bottom: 8px;
+      padding: 0 16px;
+      border-radius: 14px;
+      background: var(--tab-background);
       font-size: 16px;
+      font-weight: 700;
+    }
+
+    .month-count {
+      margin-left: 6px;
+      color: var(--text-soft);
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    /* 접히면 아래, 펼치면 위를 가리키는 화살표 */
+    .month button::after {
+      width: 9px;
+      height: 9px;
+      margin: -4px 3px 0 auto;
+      border-right: 2px solid var(--purple);
+      border-bottom: 2px solid var(--purple);
+      content: "";
+      transform: rotate(45deg);
+    }
+
+    .month button[aria-expanded="true"]::after {
+      margin-top: 5px;
+      transform: rotate(225deg);
     }
 
     /* 첫 줄: 기관명, NEW, D-day */
@@ -718,11 +749,11 @@
       return card;
     }
 
-    // 공고 하나를 목록에 넣는 함수
-    function showJob(job) {
+    // 공고 하나를 목록의 한 줄로 만드는 함수
+    function makeItem(job) {
       const item = makeElement("li", "", "job");
       item.append(makeCard(job));
-      list.append(item);
+      return item;
     }
 
     // 최신순: 시작일이 늦은 것부터, 같으면 공고 번호가 큰 것부터
@@ -762,7 +793,7 @@
         (!job.deadline || daysLeft(job.deadline) >= 0)
       ));
       list.replaceChildren();
-      visible.sort(sorts[currentSort]).forEach(showJob);
+      list.append(...visible.sort(sorts[currentSort]).map(makeItem));
       message.textContent = "해당하는 공고가 없어요.";
       message.hidden = visible.length > 0;
     }
@@ -771,6 +802,9 @@
     function simplify(text) {
       return text.replace(/\s/g, "").toLowerCase();
     }
+
+    // 지난 공고에서 직접 접거나 펼친 달 (예: "2026-11" → true면 펼침)
+    const openMonths = new Map();
 
     // 지난 공고를 마감일이 최근인 것부터, 마감한 달로 묶어서 보여주기
     function showPastJobs() {
@@ -783,21 +817,49 @@
       ));
       visible.sort((a, b) => b.deadline.localeCompare(a.deadline) || b.id - a.id);
 
-      list.replaceChildren();
-      let lastMonth = "";
+      // 마감한 달마다 공고를 나눠 담기
+      const months = new Map();
       for (const job of visible) {
         const month = job.deadline.slice(0, 7);
-        if (month !== lastMonth) {
-          const [year, number] = month.split("-");
-          const item = makeElement("li", "");
-          item.append(makeElement("h2", `${year}년 ${Number(number)}월 마감`, "month"));
-          list.append(item);
-          lastMonth = month;
-        }
-        showJob(job);
+        months.set(month, [...(months.get(month) || []), job]);
+      }
+
+      list.replaceChildren();
+      let isFirst = true;
+      for (const [month, found] of months) {
+        // 처음에는 가장 최근 달만 펼치기. 검색했을 때는 결과가 바로 보이게 모두 펼치기
+        showPastMonth(month, found, openMonths.get(month) ?? (isFirst || word !== ""));
+        isFirst = false;
       }
       message.textContent = word ? "검색한 기관의 지난 공고가 없어요." : "아직 지난 공고가 없어요.";
       message.hidden = visible.length > 0;
+    }
+
+    // 달 제목과 그 달의 공고를 넣기. 제목을 누르면 접고 펼치기
+    function showPastMonth(month, found, open) {
+      const button = makeElement("button", `${monthName(month)} 마감`);
+      button.type = "button";
+      button.append(makeElement("span", `${found.length}개`, "month-count"));
+      const heading = makeElement("h2", "");
+      heading.append(button);
+      const title = makeElement("li", "", "month");
+      title.append(heading);
+      list.append(title);
+
+      let items = [];
+      const setOpen = (value) => {
+        button.setAttribute("aria-expanded", value);
+        items.forEach((item) => item.remove());
+        items = value ? found.map(makeItem) : [];
+        title.after(...items);
+      };
+      setOpen(open);
+
+      button.addEventListener("click", () => {
+        const value = button.getAttribute("aria-expanded") !== "true";
+        openMonths.set(month, value);
+        setOpen(value);
+      });
     }
 
     // 공고가 아주 많아서 달력에서는 처음에 숨기는 기관
@@ -1045,7 +1107,10 @@
       });
     }
 
-    search.addEventListener("input", showJobs);
+    search.addEventListener("input", () => {
+      openMonths.clear();
+      showJobs();
+    });
 
     graduateButton.addEventListener("click", () => {
       includeGraduate = !includeGraduate;
