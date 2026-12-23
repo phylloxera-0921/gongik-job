@@ -282,6 +282,16 @@
       background: #ffffff;
     }
 
+    /* PC: 화면 버튼이 세 개라서 좁으면 제목 아래로 내리고, 지금 화면은 보라색으로 */
+    .pc header {
+      flex-wrap: wrap;
+    }
+
+    .screens button[aria-pressed="true"] {
+      background: var(--purple);
+      color: #ffffff;
+    }
+
     /* PC: 화면이 넓으면 카드를 한 줄에 두 개씩 */
     @media (min-width: 720px) {
       .pc {
@@ -576,7 +586,7 @@
       background: #ffffff;
     }
 
-    /* PC에서 화면이 넓으면 한 줄에 2주씩. 짝이 없는 마지막 주는 반쪽 너비로 */
+    /* PC에서 화면이 넓거나 휴대폰을 가로로 돌리면 한 줄에 2주씩. 짝이 없는 마지막 주는 반쪽 너비로 */
     .two-weeks .week-names,
     .two-weeks .week:not(.single) {
       grid-template-columns: repeat(14, minmax(0, 1fr));
@@ -686,7 +696,8 @@
       <h1>공기업 채용 공고</h1>
       <p id="checked"></p>
     </div>
-    <div class="screens">
+    <div class="screens" role="group" aria-label="화면 고르기">
+      <button type="button" id="show-now" hidden>진행 중 공고</button>
       <button type="button" id="toggle-past">지난 공고</button>
       <button type="button" id="toggle-season">채용 시기</button>
     </div>
@@ -790,6 +801,8 @@
       "device-pc": "https://job.alio.go.kr/recruitview.do?idx=",
     };
     const wideScreen = window.matchMedia("(min-width: 720px)");
+    // 가로로 돌린 휴대폰 (손가락으로 누르는 기기)
+    const rotatedPhone = window.matchMedia("(min-width: 560px) and (orientation: landscape) and (pointer: coarse)");
     // 처음에는 기기에 맞춰 고르고, 직접 고르면 브라우저에 저장하기
     let currentDevice = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "device-mobile" : "device-pc";
     const DAY = 24 * 60 * 60 * 1000;
@@ -1183,7 +1196,7 @@
       showSeasonMonths(word, makePeriods(searched), firstMonth, lastMonth);
 
       calendar.replaceChildren();
-      const twoWeeks = currentDevice === "device-pc" && wideScreen.matches;
+      const twoWeeks = rotatedPhone.matches || (currentDevice === "device-pc" && wideScreen.matches);
       season.classList.toggle("two-weeks", twoWeeks);
       const step = twoWeeks ? 14 : 7;
       for (let sunday = from; sunday <= to; sunday += step) {
@@ -1309,19 +1322,38 @@
       showJobs();
     });
 
-    // 화면을 바꾸는 버튼. 열려 있는 화면의 버튼을 누르면 진행 중 공고로 돌아가기
+    // 화면을 바꾸는 버튼
+    // PC: 버튼 세 개가 그대로 있고 지금 화면을 색으로 표시하기
+    // 모바일: 버튼 두 개. 열려 있는 화면의 버튼은 "진행 중 공고"로 바뀌고, 누르면 돌아가기
     const screenButtons = {
+      "show-now": { screen: "now", label: "진행 중 공고" },
       "toggle-past": { screen: "past", label: "지난 공고" },
       "toggle-season": { screen: "season", label: "채용 시기" },
     };
 
+    function showScreenButtons() {
+      const pc = currentDevice === "device-pc";
+      document.getElementById("show-now").hidden = !pc;
+      for (const [id, button] of Object.entries(screenButtons)) {
+        const element = document.getElementById(id);
+        const selected = button.screen === screen;
+        element.textContent = selected && !pc ? "진행 중 공고" : button.label;
+        if (pc) {
+          element.setAttribute("aria-pressed", selected);
+        } else {
+          element.removeAttribute("aria-pressed");
+        }
+      }
+    }
+
     for (const id of Object.keys(screenButtons)) {
       document.getElementById(id).addEventListener("click", () => {
         const target = screenButtons[id].screen;
-        screen = screen === target ? "now" : target;
-        for (const [other, button] of Object.entries(screenButtons)) {
-          document.getElementById(other).textContent = button.screen === screen ? "진행 중 공고" : button.label;
+        if (screen === target && currentDevice === "device-pc") {
+          return;
         }
+        screen = screen === target ? "now" : target;
+        showScreenButtons();
         search.hidden = screen === "now";
         document.getElementById("sort").hidden = screen !== "now";
         loadJobs();
@@ -1438,6 +1470,7 @@
         document.getElementById(id).setAttribute("aria-pressed", id === currentDevice);
       }
       document.body.classList.toggle("pc", currentDevice === "device-pc");
+      showScreenButtons();
     }
 
     try {
@@ -1462,8 +1495,14 @@
       });
     }
 
-    // 창 크기가 바뀌면 달력을 1주씩이나 2주씩으로 다시 그리기
-    wideScreen.addEventListener("change", showJobs);
+    // 창 크기가 바뀌거나 휴대폰을 돌리면 달력을 1주씩이나 2주씩으로 다시 그리기
+    for (const query of [wideScreen, rotatedPhone]) {
+      query.addEventListener("change", () => {
+        if (screen === "season") {
+          showJobs();
+        }
+      });
+    }
 
     showDevice();
     loadJobs();
