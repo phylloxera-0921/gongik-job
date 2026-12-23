@@ -19,7 +19,7 @@ jobs:
         with:
           ref: main
 
-      - name: 지방공기업 공고 살펴보기 (저장 안 함)
+      - name: 한 번에 몇 개까지 오는지 시험하기 (저장 안 함)
         env:
           DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
-        run: python3 scripts/try_local_jobs.py
+        run: python3 scripts/try_local_limit.py
