@@ -2,6 +2,7 @@
 신입 가능, 정규직 또는 인턴 공고만 직무 분야별 파일로 저장한다.
 기계 분야는 data/jobs.json이고, 이 파일은 메일 스크립트도 읽는다.
 확인한 시각은 data/status.json에 저장한다.
+저장한 공고는 data/history.json에 계속 쌓고, 마감돼도 지우지 않는다.
 
 문제가 하나라도 있으면 저장하지 않고 이유를 알려준 뒤 끝난다.
 인증키가 들어 있는 요청 주소는 절대 출력하지 않는다.
@@ -21,6 +22,7 @@ from datetime import datetime, timezone
 
 API_URL = "https://apis.data.go.kr/1051000/recruitment/list"
 STATUS = "data/status.json"
+HISTORY = "data/history.json"
 ROWS = 100
 MAX_PAGES = 100
 RETRY_WAITS = [60, 180, 300]  # 다시 시도하기 전에 기다리는 시간(초): 1분, 3분, 5분
@@ -408,6 +410,30 @@ def report(items, total, pages, key):
     return kept
 
 
+def load_history():
+    """지금까지 쌓은 기록을 읽는다. 읽지 못하면 덮어쓰지 않게 실패로 끝낸다."""
+    try:
+        with open(HISTORY, encoding="utf-8") as file:
+            history = json.load(file)
+        return {record["id"]: record for record in history}
+    except FileNotFoundError:
+        return {}
+    except (ValueError, KeyError, TypeError):
+        raise FetchError(f"지난 공고 기록({HISTORY})을 읽지 못했어요. 기록을 지키려고 멈췄어요.") from None
+
+
+def update_history(history, kept):
+    """이번 공고를 기록에 더한다. 같은 공고 번호는 최신 내용으로 바꾼다."""
+    records = {}
+    for field, group in kept.items():
+        for item in group:
+            job = make_job(item)
+            record = records.setdefault(job["id"], {**job, "fields": []})
+            record["fields"].append(field)
+    merged = {**history, **records}
+    return sorted(merged.values(), key=lambda record: record["id"], reverse=True)
+
+
 def save(path, data):
     temporary = path + ".tmp"
     with open(temporary, "w", encoding="utf-8") as file:
@@ -441,6 +467,7 @@ def main():
             raise FetchError(
                 f"조건에 맞는 기계 공고가 0개인데, 전체 {total}개 중 {len(items)}개만 받아서 믿을 수 없어요."
             )
+        history = update_history(load_history(), kept)
         for field, group in kept.items():
             if incomplete and not group:
                 # 다른 분야 때문에 기계 공고 저장까지 막히지 않게 이 파일만 건너뛴다
@@ -449,6 +476,7 @@ def main():
                 add_summary(f"⚠️ **{warning}**\n")
                 continue
             save(FIELD_FILES[field][1], [make_job(item) for item in group])
+        save(HISTORY, history)
         save(STATUS, {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds")})
     except FetchError as error:
         reason = hide_key(str(error), key)

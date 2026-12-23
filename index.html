@@ -71,6 +71,16 @@
       color: var(--text-soft);
     }
 
+    /* 진행 중 공고와 지난 공고를 바꾸는 버튼 */
+    #toggle-past {
+      height: 44px;
+      padding: 0 14px;
+      border-radius: 14px;
+      background: var(--tab-background);
+      color: var(--purple);
+      font-weight: 700;
+    }
+
     /* 노란 안내 상자 */
     .notice {
       margin: 6px 12px 8px;
@@ -142,6 +152,21 @@
       margin-left: auto;
     }
 
+    /* 지난 공고의 기관명 검색 */
+    #search {
+      display: block;
+      width: calc(100% - 24px);
+      height: 44px;
+      margin: 0 12px 8px;
+      padding: 0 14px;
+      border: 1px solid #8a82a3;
+      border-radius: 14px;
+      background: #ffffff;
+      color: inherit;
+      font: inherit;
+      font-size: 16px;
+    }
+
     #message {
       padding: 24px 16px;
       color: var(--text-soft);
@@ -166,6 +191,12 @@
 
     a.card:active {
       background: #ebe6f8;
+    }
+
+    /* 지난 공고의 월 제목 */
+    .month {
+      padding: 10px 4px 6px;
+      font-size: 16px;
     }
 
     /* 첫 줄: 기관명, NEW, D-day */
@@ -203,6 +234,12 @@
     /* 3일 이하로 남았을 때 */
     .dday.urgent {
       color: var(--red);
+    }
+
+    /* 지난 공고 */
+    .dday.closed {
+      color: var(--text-soft);
+      font-size: 16px;
     }
 
     /* 제목은 두 줄까지만 보여주기 */
@@ -267,8 +304,11 @@
 </head>
 <body>
   <header>
-    <h1>공기업 채용 공고</h1>
-    <p id="checked"></p>
+    <div>
+      <h1>공기업 채용 공고</h1>
+      <p id="checked"></p>
+    </div>
+    <button type="button" id="toggle-past">지난 공고</button>
   </header>
   <p id="stale-notice" class="notice" hidden>갱신이 멈춘 것 같아요</p>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
@@ -289,6 +329,7 @@
       <option value="sort-deadline">마감 임박순</option>
     </select>
   </div>
+  <input type="search" id="search" placeholder="기관명 검색" aria-label="지난 공고 기관명 검색" autocomplete="off" hidden>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
 
@@ -303,12 +344,12 @@
       "체험형 인턴": "type-trial",
     };
 
-    // 분야 버튼마다 읽을 파일과, 본 공고를 브라우저에 저장하는 이름
+    // 분야 버튼마다 기록에 적힌 이름, 읽을 파일, 본 공고를 브라우저에 저장하는 이름
     const fields = {
-      "field-mechanical": { file: "data/jobs.json", seenKey: "firstSeen" },
-      "field-electrical": { file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
-      "field-chemical": { file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
-      "field-construction": { file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
+      "field-mechanical": { name: "기계", file: "data/jobs.json", seenKey: "firstSeen" },
+      "field-electrical": { name: "전기·전자", file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
+      "field-chemical": { name: "화학", file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
+      "field-construction": { name: "건설", file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
     };
 
     // 보기 버튼마다 보여줄 고용형태
@@ -324,6 +365,9 @@
       "sort-deadline": compareDeadline,
     };
 
+    const search = document.getElementById("search");
+    let showingPast = false;
+    let loadCount = 0;
     let jobs = [];
     let loaded = false;
     let firstSeen = {};
@@ -356,6 +400,9 @@
     // D-day 표시 만들기
     function makeDday(deadline) {
       const left = daysLeft(deadline);
+      if (left < 0) {
+        return makeElement("span", "마감", "dday closed");
+      }
       return makeElement("span", left === 0 ? "D-DAY" : "D-" + left, left <= 3 ? "dday urgent" : "dday");
     }
 
@@ -400,7 +447,7 @@
 
       const top = makeElement("div", "", "top");
       top.append(makeElement("span", job.organization, "organization"));
-      if (isNew(job)) {
+      if (!showingPast && isNew(job)) {
         top.append(makeElement("span", "NEW", "new"));
       }
       if (job.deadline) {
@@ -449,6 +496,11 @@
         return;
       }
 
+      if (showingPast) {
+        showPastJobs();
+        return;
+      }
+
       // 마감일이 지난 공고는 숨기기
       const visible = jobs.filter((job) =>
         job.hireTypes.some((name) => views[currentView].includes(name)) &&
@@ -459,6 +511,49 @@
       message.textContent = "해당하는 공고가 없어요.";
       message.hidden = visible.length > 0;
     }
+
+    // 검색할 때 띄어쓰기와 대소문자는 신경 쓰지 않기
+    function simplify(text) {
+      return text.replace(/\s/g, "").toLowerCase();
+    }
+
+    // 지난 공고를 마감일이 최근인 것부터, 마감한 달로 묶어서 보여주기
+    function showPastJobs() {
+      const word = simplify(search.value);
+      const visible = jobs.filter((job) =>
+        job.deadline && daysLeft(job.deadline) < 0 &&
+        job.fields.includes(fields[currentField].name) &&
+        job.hireTypes.some((name) => views[currentView].includes(name)) &&
+        simplify(job.organization).includes(word)
+      );
+      visible.sort((a, b) => b.deadline.localeCompare(a.deadline) || b.id - a.id);
+
+      list.replaceChildren();
+      let lastMonth = "";
+      for (const job of visible) {
+        const month = job.deadline.slice(0, 7);
+        if (month !== lastMonth) {
+          const [year, number] = month.split("-");
+          const item = makeElement("li", "");
+          item.append(makeElement("h2", `${year}년 ${Number(number)}월 마감`, "month"));
+          list.append(item);
+          lastMonth = month;
+        }
+        showJob(job);
+      }
+      message.textContent = word ? "검색한 기관의 지난 공고가 없어요." : "아직 지난 공고가 없어요.";
+      message.hidden = visible.length > 0;
+    }
+
+    document.getElementById("toggle-past").addEventListener("click", (event) => {
+      showingPast = !showingPast;
+      event.target.textContent = showingPast ? "진행 중 공고" : "지난 공고";
+      search.hidden = !showingPast;
+      document.getElementById("sort").hidden = showingPast;
+      loadJobs();
+    });
+
+    search.addEventListener("input", showJobs);
 
     for (const id of Object.keys(fields)) {
       document.getElementById(id).addEventListener("click", () => {
@@ -479,9 +574,10 @@
       showJobs();
     });
 
-    // 지금 선택된 분야의 파일을 읽어서 화면에 보여주기
+    // 지금 선택된 분야의 파일이나 지난 공고 기록을 읽어서 화면에 보여주기
     async function loadJobs() {
-      const field = currentField;
+      loadCount += 1;
+      const count = loadCount;
       loaded = false;
       list.replaceChildren();
       message.textContent = "공고를 불러오는 중이에요.";
@@ -489,24 +585,26 @@
       showJobs();
 
       try {
-        const response = await fetch(fields[field].file, { cache: "no-cache" });
+        const response = await fetch(showingPast ? "data/history.json" : fields[currentField].file, { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
         const data = await response.json();
-        // 불러오는 동안 다른 분야를 눌렀으면 이 결과는 버리기
-        if (field !== currentField) {
+        // 불러오는 동안 다른 버튼을 눌러 새로 불러왔으면 이 결과는 버리기
+        if (count !== loadCount) {
           return;
         }
         jobs = data;
         loaded = true;
-        rememberJobs();
+        if (!showingPast) {
+          rememberJobs();
+        }
         showJobs();
         // 가짜 공고가 있을 때만 노란 상자 보여주기
         document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
       } catch (error) {
         console.error(error);
-        if (field !== currentField) {
+        if (count !== loadCount) {
           return;
         }
         message.textContent = "공고를 불러오지 못했어요. 새로고침해 주세요.";
