@@ -611,6 +611,19 @@
       width: calc(50% - 12px);
     }
 
+    /* PC: 아래로 내려도 달 넘기는 줄이 위에 붙어 있고, 요일은 그 아래에 */
+    .pc .month-bar {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      padding: 4px 0;
+      background: var(--background);
+    }
+
+    .pc .week-names {
+      top: 52px;
+    }
+
     #season:not(.two-weeks) .second-week {
       display: none;
     }
@@ -1342,8 +1355,24 @@
     for (const [id, count] of [["month-before", -1], ["month-after", 1]]) {
       document.getElementById(id).addEventListener("click", () => {
         currentMonth = moveMonth(currentMonth, count);
-        showJobs();
+        showMonthInPlace();
       });
+    }
+
+    // 달마다 달력 길이가 달라도 화살표가 화면의 같은 자리에 있게 하기
+    function showMonthInPlace() {
+      const bar = document.querySelector(".month-bar");
+      let top = window.scrollY;
+      if (currentDevice === "device-pc") {
+        // 줄이 위에 붙어 있으면 새 달을 첫 주부터 보여주기
+        bar.style.position = "static";
+        top = Math.min(top, bar.getBoundingClientRect().top + window.scrollY);
+        bar.style.position = "";
+      }
+      // 짧은 달로 넘어가도 화면이 밀리지 않게 페이지 길이를 남겨 두기
+      document.body.style.minHeight = `${top + window.innerHeight}px`;
+      showJobs();
+      window.scrollTo(0, top);
     }
 
     frequentButton.addEventListener("click", () => {
@@ -1383,6 +1412,7 @@
         }
         screen = screen === target ? "now" : target;
         showScreenButtons();
+        document.body.style.minHeight = "";
         search.hidden = screen === "now";
         document.getElementById("sort").hidden = screen !== "now";
         loadJobs();
