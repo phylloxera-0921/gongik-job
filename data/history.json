@@ -129,6 +129,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -145,6 +148,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -159,6 +165,9 @@
     "url": "http://www.knudh.or.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -175,6 +184,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -192,6 +204,12 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -206,6 +224,10 @@
     "url": "https://www.kead.or.kr/bbs/deptgongji/bbsView.do?pageIndex=1&menuId=MENU0895&bbsCode=deptgongji&bbsCnId=218004",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -221,6 +243,11 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -236,6 +263,9 @@
     "url": "https://ltikorea.recruiter.co.kr/career/home",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -252,6 +282,13 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -266,6 +303,12 @@
     "url": "https://nikom.recruiter.co.kr/career/jobs/136221",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -282,6 +325,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -296,6 +342,9 @@
     "url": "https://kidp.or.kr/?menuno=1010&bbsno=19263&siteno=16&cates=100521&act=view&ztag=rO0ABXQAMzxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNjIyIiBza2luPSJraWRwX2JicyI%2BPC9jYWxsPg%3D%3D",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -312,6 +361,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -328,6 +380,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -344,6 +399,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -360,6 +418,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -376,6 +437,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -390,6 +454,9 @@
     "url": "https://www.bohun.or.kr/bohunedu/na/ntt/selectNttInfo.do?mi=34395&bbsId=1403&bbsSysId=bohunedu&nttSn=190418",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -406,6 +473,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -420,6 +490,9 @@
     "url": "https://kps.saramin.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -434,6 +507,9 @@
     "url": "https://kps.saramin.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -449,6 +525,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -463,6 +543,13 @@
     "url": "http://recruit.incruit.com/drugsafe",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -479,6 +566,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -495,6 +585,12 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -509,6 +605,9 @@
     "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000046&menuCd=DOM_000000107001001000&paging=ok&startPage=1&dataSid=36901",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -525,6 +624,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -542,6 +644,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -556,6 +661,9 @@
     "url": "https://kamcointern.saramin.co.kr/service/kamcointern/4006/applicant/apply/recruit_default.asp",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -570,6 +678,9 @@
     "url": "https://www.ex.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -586,6 +697,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -602,6 +716,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -617,6 +734,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -633,6 +753,12 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -649,6 +775,13 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -664,6 +797,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "중졸이하",
+      "고졸"
     ]
   },
   {
@@ -678,6 +815,13 @@
     "url": "https://kosm.ncsplus.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -692,6 +836,11 @@
     "url": "https://www.tpf.or.kr/t1/contents/t1recruitment.do?&schM=view&page=1&viewCount=10&id=6855&schBdcode=&schGroupCode=",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -706,6 +855,9 @@
     "url": "https://recruit.incruit.com/i815/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -722,6 +874,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -736,6 +891,10 @@
     "url": "https://diramsjob.recruiter.co.kr/career/home",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "석사"
     ]
   },
   {
@@ -751,6 +910,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "박사"
     ]
   },
   {
@@ -765,6 +928,10 @@
     "url": "https://kac.careerlink.kr/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -779,6 +946,9 @@
     "url": "https://kac.careerlink.kr/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -794,6 +964,14 @@
     "url": "https://fipa.careeron.co.kr/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -810,6 +988,13 @@
     "url": "https://www.kcesi.or.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1023&q_bbscttSn=20260915141515970&q_estnColumn1=&q_estnColumn2=&q_estnColumn5=&q_searchVal=&q_currPage=1&q_sortName=&q_sortOrder=&",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -827,6 +1012,12 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "박사"
     ]
   },
   {
@@ -844,6 +1035,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -858,6 +1053,9 @@
     "url": "https://kosti.recruiter.co.kr/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -874,6 +1072,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -889,6 +1090,12 @@
     "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=321&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=&diviTp=",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -905,6 +1112,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -920,6 +1130,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -937,6 +1150,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -954,6 +1171,11 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
     ]
   },
   {
@@ -968,6 +1190,9 @@
     "url": "https://kesco.or.kr/recruit/main.do",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -984,6 +1209,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -998,6 +1227,9 @@
     "url": "http://recruit.kepco.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1014,6 +1246,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1030,6 +1265,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1044,6 +1283,11 @@
     "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbsList.do?q_bbsSn=1009",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
     ]
   },
   {
@@ -1058,6 +1302,10 @@
     "url": "https://www.nps.or.kr/pnsgdnc/hiregdnc/getOHAE0004M0List.do?menuId=MN24000969",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1072,6 +1320,10 @@
     "url": "https://fowi.or.kr/user/bbs/bbsView.do?bbsManageId=22&bbsId=9165",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1086,6 +1338,11 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -1100,6 +1357,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1114,6 +1374,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1130,6 +1393,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1144,6 +1410,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1158,6 +1427,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1172,6 +1444,10 @@
     "url": "https://www.busanpa.com/board/list.bpa?boardId=BBS_0000046&menuCd=DOM_000000107001001000&contentsSid=47",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1187,6 +1463,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1203,6 +1482,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1217,6 +1499,9 @@
     "url": "https://kosaf.scout.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1234,6 +1519,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -1250,6 +1539,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1267,6 +1559,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1283,6 +1578,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1298,6 +1596,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "고졸"
     ]
   },
   {
@@ -1313,6 +1614,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1327,6 +1631,9 @@
     "url": "https://kpx.saramin.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1341,6 +1648,9 @@
     "url": "https://kangwon.cairos.co.kr/kangwon",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1355,6 +1665,11 @@
     "url": "https://kpx.saramin.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1369,6 +1684,9 @@
     "url": "https://kpx.saramin.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1383,6 +1701,13 @@
     "url": "https://kihs.recruiter.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1399,6 +1724,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1415,6 +1743,12 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1429,6 +1763,9 @@
     "url": "http://www.kps.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1445,6 +1782,10 @@
     "fields": [
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1461,6 +1802,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1475,6 +1820,10 @@
     "url": "https://korad.scout.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -1491,6 +1840,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1507,6 +1859,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1523,6 +1878,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1538,6 +1896,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1552,6 +1913,9 @@
     "url": "https://recruit.incruit.com/katon/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1566,6 +1930,11 @@
     "url": "",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -1582,6 +1951,10 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1598,6 +1971,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1614,6 +1990,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1628,6 +2007,9 @@
     "url": "https://grandkorea.recruiter.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1644,6 +2026,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1660,6 +2045,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1675,6 +2063,13 @@
     "url": "http://recruit.incruit.com/drugsafe",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1691,6 +2086,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1707,6 +2105,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1724,6 +2125,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1740,6 +2144,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1754,6 +2161,9 @@
     "url": "https://www.comwel.or.kr/recruit/hp/main.do",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1768,6 +2178,13 @@
     "url": "https://kosm.ncsplus.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1783,6 +2200,13 @@
     "fields": [
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1799,6 +2223,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1815,6 +2242,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1831,6 +2261,11 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -1847,6 +2282,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1863,6 +2301,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1878,6 +2319,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -1894,6 +2339,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1908,6 +2356,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1924,6 +2375,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1940,6 +2394,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1954,6 +2411,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1968,6 +2428,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1982,6 +2445,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -1996,6 +2462,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2010,6 +2479,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2024,6 +2496,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2038,6 +2513,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2052,6 +2530,11 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -2066,6 +2549,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2082,6 +2568,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2098,6 +2587,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2114,6 +2606,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2130,6 +2625,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2146,6 +2644,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2162,6 +2663,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2178,6 +2682,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2192,6 +2699,9 @@
     "url": "https://www.ex.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2206,6 +2716,10 @@
     "url": "https://kimft.recruiter.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)"
     ]
   },
   {
@@ -2222,6 +2736,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2240,6 +2757,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -2255,6 +2776,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2272,6 +2796,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2286,6 +2813,9 @@
     "url": "https://kangwon.cairos.co.kr/kangwon",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2302,6 +2832,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2316,6 +2849,9 @@
     "url": "https://iwest.machuda.kr",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2330,6 +2866,9 @@
     "url": "https://www.koem.or.kr/site/insa/ex/board/View.do?cbIdx=478&bcIdx=35867",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2344,6 +2883,9 @@
     "url": "https://www.koem.or.kr/site/insa/ex/board/View.do?cbIdx=478&bcIdx=35865",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "대졸(4년)"
     ]
   },
   {
@@ -2358,6 +2900,10 @@
     "url": "https://kedi.recruiter.co.kr/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -2374,6 +2920,11 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -2388,6 +2939,9 @@
     "url": "https://recruit.incruit.com/kdemo",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2404,6 +2958,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2420,6 +2977,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2436,6 +2996,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2451,6 +3014,14 @@
     "url": "https://recruit.incruit.com/koddi/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2465,6 +3036,9 @@
     "url": "https://www.kopo.ac.kr/gm/board.do?menu=10557&mode=view&post=776090",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2482,6 +3056,12 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -2498,6 +3078,13 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2514,6 +3101,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2530,6 +3120,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2547,6 +3140,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -2561,6 +3158,9 @@
     "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=316&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=&diviTp=",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2577,6 +3177,13 @@
       "기계",
       "화학",
       "건설"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2593,6 +3200,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2609,6 +3219,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2625,6 +3238,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2640,6 +3256,11 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -2655,6 +3276,13 @@
     "url": "https://www.fira.or.kr/newfira/web/news/news01_02.jsp?mode=view&article_no=34820&board_wrapper=%2Fnewfira%2Fweb%2Fnews%2Fnews01_02.jsp&pager.offset=0&board_no=3",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2669,6 +3297,14 @@
     "url": "https://www.kh.or.kr/brd/board/721/L/CATEGORY/719/menu/377?brdType=R&thisPage=1&bbIdx=119219&searchField=&searchText=",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2685,6 +3321,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2701,6 +3340,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2717,6 +3359,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2732,6 +3377,10 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2747,6 +3396,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2762,6 +3414,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2778,6 +3433,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2793,6 +3451,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2808,6 +3469,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2824,6 +3488,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2840,6 +3507,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2854,6 +3524,9 @@
     "url": "https://kodit2.saramin.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2870,6 +3543,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2886,6 +3562,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2901,6 +3580,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2915,6 +3597,9 @@
     "url": "https://www.bohun.or.kr/seoul/na/ntt/selectNttInfo.do?mi=32253&bbsId=1158&bbsSysId=seoul&nttSn=185139",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2931,6 +3616,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2947,6 +3635,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2962,6 +3653,11 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -2976,6 +3672,9 @@
     "url": "https://kac.careerlink.kr/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -2990,6 +3689,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3004,6 +3706,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3018,6 +3723,9 @@
     "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=16239",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3033,6 +3741,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3047,6 +3758,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3061,6 +3775,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3075,6 +3792,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3089,6 +3809,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3103,6 +3826,10 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -3117,6 +3844,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3131,6 +3861,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3145,6 +3878,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3159,6 +3895,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3173,6 +3912,10 @@
     "url": "https://www.kca.go.kr/kca/sub.do?menukey=5113&mode=view&no=1004452676",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "박사"
     ]
   },
   {
@@ -3189,6 +3932,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -3203,6 +3950,9 @@
     "url": "http://recruit.kepco.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3219,6 +3969,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3236,6 +3989,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -3250,6 +4007,9 @@
     "url": "https://www.comwel.or.kr/recruit/hp/main.do",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3267,6 +4027,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3281,6 +4044,9 @@
     "url": "http://www.reb.or.kr/recruit",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3298,6 +4064,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3315,6 +4084,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3330,6 +4102,10 @@
     "url": "https://www.koat.or.kr/board/recruit_info/list.do",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -3344,6 +4120,13 @@
     "url": "https://kihs.recruiter.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3359,6 +4142,11 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
     ]
   },
   {
@@ -3375,6 +4163,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3389,6 +4180,10 @@
     "url": "https://kamco.saramin.co.kr/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -3405,6 +4200,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3419,6 +4217,9 @@
     "url": "https://kamco.saramin.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3435,6 +4236,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3451,6 +4255,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3467,6 +4274,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3483,6 +4293,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3497,6 +4310,9 @@
     "url": "http://www.kps.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3513,6 +4329,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3527,6 +4346,9 @@
     "url": "http://recruit.kepco.co.kr/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3543,6 +4365,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3558,6 +4383,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3573,6 +4401,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3587,6 +4418,12 @@
     "url": "https://kinac.recruiter.co.kr/appsite/company/index",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3602,6 +4439,9 @@
     "url": "https://koreanpc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=247347",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3617,6 +4457,13 @@
     "fields": [
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3635,6 +4482,12 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3649,6 +4502,10 @@
     "url": "https://www.kopo.ac.kr/board.do?menu=10523&mode=view&post=772244",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -3664,6 +4521,11 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3680,6 +4542,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3696,6 +4561,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3711,6 +4579,11 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "박사"
     ]
   },
   {
@@ -3727,6 +4600,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3743,6 +4619,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3760,6 +4639,13 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3775,6 +4661,12 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3789,6 +4681,14 @@
     "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=22&bbsId=8736",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -3805,6 +4705,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3821,6 +4724,11 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
     ]
   },
   {
@@ -3837,6 +4745,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3853,6 +4764,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3867,6 +4781,10 @@
     "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=313&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=&diviTp=",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "박사"
     ]
   },
   {
@@ -3883,6 +4801,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3899,6 +4820,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3915,6 +4839,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3930,6 +4857,9 @@
     "url": "https://www.hansik.or.kr/board/no/empmn/view/303?bbsSeq=67139&bbsId=303&curPage=1&bbsType=no&menuSn=233&flag=N&searchWord=&rowSize=20",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3944,6 +4874,9 @@
     "url": "https://www.comwel.or.kr/recruit/hp/main.do",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3959,6 +4892,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -3973,6 +4910,9 @@
     "url": "https://www.srail.or.kr/hpg/hba/01/view.do?anncNo=223&pageId=KR0604000000",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -3987,6 +4927,10 @@
     "url": "https://ncc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=243228",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -4003,6 +4947,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4018,6 +4965,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4034,6 +4984,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4048,6 +5001,9 @@
     "url": "https://www.iitp.kr/kr/1/notice/hire.it",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4063,6 +5019,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4079,6 +5038,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4096,6 +5058,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4112,6 +5077,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4128,6 +5096,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4144,6 +5115,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4160,6 +5134,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4176,6 +5153,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4190,6 +5170,9 @@
     "url": "https://nie.fairy.im/announcement/detail/3",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4206,6 +5189,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4223,6 +5209,10 @@
       "기계",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -4237,6 +5227,13 @@
     "url": "https://www.foodpolis.kr/web/Board/4026/detailView.do?pageIndex=1&menu=2307",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -4254,6 +5251,11 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -4270,6 +5272,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4286,6 +5291,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4301,6 +5309,14 @@
     "url": "https://www.kcarbon.or.kr/",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -4317,6 +5333,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4333,6 +5352,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4349,6 +5371,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4365,6 +5390,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4381,6 +5409,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4395,6 +5426,10 @@
     "url": "https://www.kead.or.kr/bbsDept/deptgongji/bbsDeptView.do?pageIndex=1&bbsCnId=209960&menuId=MENU0820&selectUseYn=&searchBranchId=B06&searchStationId=E000&searchPartKeyword=",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -4411,6 +5446,11 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -4427,6 +5467,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4443,6 +5486,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4459,6 +5505,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4475,6 +5524,10 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -4491,6 +5544,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4507,6 +5563,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4523,6 +5582,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4539,6 +5601,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4555,6 +5620,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4569,6 +5637,9 @@
     "url": "",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4584,6 +5655,12 @@
     "url": "https://koem.fairyhr.com/announcement",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -4601,6 +5678,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4616,6 +5696,10 @@
     "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=303&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -4631,6 +5715,13 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -4647,6 +5738,11 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -4661,6 +5757,9 @@
     "url": "https://www.bohun.or.kr/dgcare/na/ntt/selectNttInfo.do?mi=34010&bbsId=1368&bbsSysId=dgcare&nttSn=179648",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4677,6 +5776,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4691,6 +5793,9 @@
     "url": "https://kspo.kpcice.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "고졸"
     ]
   },
   {
@@ -4707,6 +5812,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4723,6 +5831,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4737,6 +5848,9 @@
     "url": "http://www.kmedihub.re.kr",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4751,6 +5865,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4765,6 +5882,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4779,6 +5899,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4793,6 +5916,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4807,6 +5933,10 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -4821,6 +5951,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4835,6 +5968,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4849,6 +5985,10 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -4863,6 +6003,9 @@
     "url": "http://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4877,6 +6020,10 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -4891,6 +6038,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4905,6 +6055,12 @@
     "url": "https://www.posid.or.kr/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -4919,6 +6075,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4933,6 +6092,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4947,6 +6109,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4961,6 +6126,10 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -4975,6 +6144,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -4989,6 +6161,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5004,6 +6179,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5020,6 +6198,12 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -5037,6 +6221,13 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -5053,6 +6244,12 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -5069,6 +6266,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5085,6 +6285,13 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -5101,6 +6308,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5116,6 +6326,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5131,6 +6344,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "고졸"
     ]
   },
   {
@@ -5148,6 +6364,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5163,6 +6382,10 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5178,6 +6401,10 @@
     "url": "https://kead.careerlink.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -5194,6 +6421,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5210,6 +6440,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5225,6 +6458,13 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -5241,6 +6481,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5255,6 +6498,11 @@
     "url": "https://kimft.recruiter.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -5270,6 +6518,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5284,6 +6535,9 @@
     "url": "http://recruit.kepco.co.kr/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5298,6 +6552,9 @@
     "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=322454&bbsId=BBSMSTR_000000000082&menuNo=4010110000&ctgryCode=NTC002#",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5312,6 +6569,9 @@
     "url": "https://kps.saramin.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5328,6 +6588,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5342,6 +6606,9 @@
     "url": "https://www.srail.or.kr/hpg/hba/01/view.do?anncNo=203&pageId=KR0604000000",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5356,6 +6623,9 @@
     "url": "https://kamco.saramin.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5370,6 +6640,9 @@
     "url": "https://kamco.saramin.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5384,6 +6657,9 @@
     "url": "https://ghcare.bohun.or.kr/bbs/bbs_dataroom.asp",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5398,6 +6674,9 @@
     "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=15443",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5412,6 +6691,12 @@
     "url": "https://www.kcarbon.or.kr/bbs/board.php?bo_id=employ&&wr_id=4714",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -5427,6 +6712,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5443,6 +6731,14 @@
       "기계",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -5457,6 +6753,12 @@
     "url": "https://kdemo.fairyhr.com/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -5473,6 +6775,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5487,6 +6792,11 @@
     "url": "https://kind.career.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -5504,6 +6814,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "박사"
     ]
   },
   {
@@ -5518,6 +6832,9 @@
     "url": "https://www.aviation.or.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5535,6 +6852,10 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5549,6 +6870,9 @@
     "url": "http://recruit.kepco.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "고졸"
     ]
   },
   {
@@ -5565,6 +6889,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5581,6 +6908,9 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5595,6 +6925,9 @@
     "url": "https://airport.cairos.co.kr/airport",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5610,6 +6943,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5626,6 +6962,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5640,6 +6979,9 @@
     "url": "https://www.koreanpc.kr/coc/CocNotiRcrutPbancDtl/BBS0000003/PST0013200",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5657,6 +6999,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5674,6 +7019,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5691,6 +7039,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5707,6 +7058,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5722,6 +7076,13 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -5738,6 +7099,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5752,6 +7116,9 @@
     "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=15444",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5768,6 +7135,10 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5783,6 +7154,10 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5799,6 +7174,9 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5815,6 +7193,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5831,6 +7212,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5848,6 +7233,13 @@
       "기계",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -5864,6 +7256,10 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -5880,6 +7276,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5894,6 +7293,9 @@
     "url": "https://www.tpf.or.kr/tpf/contents/recruitment.do?&schM=view&page=1&viewCount=10&id=6579&schBdcode=&schGroupCode=",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5908,6 +7310,13 @@
     "url": "http://www.kmedihub.re.kr",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -5924,6 +7333,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5938,6 +7350,9 @@
     "url": "https://www.redcross.or.kr/recruit",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5954,6 +7369,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -5971,6 +7389,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -5987,6 +7409,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6002,6 +7427,12 @@
     "fields": [
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6017,6 +7448,9 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6031,6 +7465,11 @@
     "url": "https://kimft.recruiter.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -6045,6 +7484,9 @@
     "url": "https://komsa.plusrecruit.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6060,6 +7502,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6076,6 +7521,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -6090,6 +7539,11 @@
     "url": "https://recruit.incruit.com/nids/",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6106,6 +7560,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6120,6 +7577,9 @@
     "url": "https://fomo.fairyhr.com/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6136,6 +7596,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6152,6 +7615,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6168,6 +7634,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6182,6 +7651,9 @@
     "url": "",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6197,6 +7669,9 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6211,6 +7686,9 @@
     "url": "https://www.iitp.kr/kr/1/notice/hire.it",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6227,6 +7705,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6241,6 +7722,9 @@
     "url": "https://www.poma.or.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6256,6 +7740,11 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -6272,6 +7761,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6288,6 +7780,11 @@
       "기계",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6304,6 +7801,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6318,6 +7818,9 @@
     "url": "https://ghcare.bohun.or.kr/bbs/bbs_dataroom.asp",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6334,6 +7837,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6350,6 +7856,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6365,6 +7874,10 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -6381,6 +7894,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6396,6 +7912,12 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6412,6 +7934,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6428,6 +7953,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6444,6 +7972,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -6460,6 +7992,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6476,6 +8011,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6492,6 +8030,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6508,6 +8049,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6524,6 +8068,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6540,6 +8087,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6556,6 +8106,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6571,6 +8124,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6587,6 +8143,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6602,6 +8161,12 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6616,6 +8181,9 @@
     "url": "https://www.srail.or.kr/hpg/hba/01/view.do?anncNo=197&pageId=KR0604000000",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6631,6 +8199,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6648,6 +8219,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6662,6 +8236,9 @@
     "url": "https://kcesi.incruit.com/hire/viewhire.asp?projectid=101",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6678,6 +8255,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6694,6 +8274,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6710,6 +8293,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6726,6 +8312,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6743,6 +8332,11 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6759,6 +8353,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6775,6 +8372,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6791,6 +8391,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6807,6 +8410,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6823,6 +8429,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6839,6 +8448,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6855,6 +8467,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6870,6 +8485,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6886,6 +8504,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6902,6 +8523,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6918,6 +8542,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6934,6 +8561,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6950,6 +8580,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6967,6 +8600,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -6981,6 +8617,11 @@
     "url": "http://www.kmedihub.re.kr",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -6997,6 +8638,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7013,6 +8657,13 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -7028,6 +8679,9 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7044,6 +8698,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7061,6 +8718,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7075,6 +8735,13 @@
     "url": "https://www.kopo.ac.kr/namincheon/board.do?menu=6989&mode=view&post=748459",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -7091,6 +8758,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7105,6 +8775,9 @@
     "url": "https://busan.bohun.or.kr/010intro/05_body_view.php?left=5&postidx=63664&boardid=cbid2",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7121,6 +8794,12 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -7135,6 +8814,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7149,6 +8831,9 @@
     "url": "http://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7163,6 +8848,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7177,6 +8865,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7194,6 +8885,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7208,6 +8902,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7222,6 +8919,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7236,6 +8936,10 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)"
     ]
   },
   {
@@ -7250,6 +8954,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7264,6 +8971,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7278,6 +8988,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7292,6 +9005,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7306,6 +9022,9 @@
     "url": "https://kotsa1.career.co.kr/",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7320,6 +9039,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7334,6 +9056,9 @@
     "url": "http://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7348,6 +9073,9 @@
     "url": "https://www.innopolis.or.kr/board/view?pageNum=1&rowCnt=10&no1=96&linkId=51084&menuId=MENU00321&schType=1&schText=%EC%B1%84%EC%9A%A9%20%EA%B3%B5%EA%B3%A0&boardStyle=&categoryId=&continent=&country=",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7362,6 +9090,9 @@
     "url": "https://kotsa1.career.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7378,6 +9109,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -7392,6 +9127,9 @@
     "url": "http://recruit.kepco.co.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7406,6 +9144,9 @@
     "url": "https://www.ex.co.kr",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7422,6 +9163,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7438,6 +9182,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7454,6 +9201,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7468,6 +9218,9 @@
     "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=14906",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7483,6 +9236,9 @@
     "fields": [
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7497,6 +9253,9 @@
     "url": "https://tp.careerlink.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7511,6 +9270,9 @@
     "url": "http://www.reb.or.kr/recruit",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7525,6 +9287,9 @@
     "url": "https://www.ex.co.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7541,6 +9306,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7557,6 +9325,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7573,6 +9344,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7588,6 +9362,10 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -7605,6 +9383,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -7622,6 +9404,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7638,6 +9423,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7653,6 +9441,9 @@
     "fields": [
       "기계",
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7669,6 +9460,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사"
     ]
   },
   {
@@ -7685,6 +9480,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7701,6 +9499,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7717,6 +9518,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7733,6 +9537,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7749,6 +9556,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7765,6 +9575,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7781,6 +9594,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7795,6 +9611,12 @@
     "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=321691&bbsId=BBSMSTR_000000000082&menuNo=4010110000&ctgryCode=NTC002",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -7811,6 +9633,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7827,6 +9652,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7841,6 +9669,9 @@
     "url": "https://fipa.careerlink.kr",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7857,6 +9688,10 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -7872,6 +9707,10 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사"
     ]
   },
   {
@@ -7886,6 +9725,14 @@
     "url": "http://www.posid.or.kr",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -7903,6 +9750,13 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
     ]
   },
   {
@@ -7919,6 +9773,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7933,6 +9790,9 @@
     "url": "https://www.kanc.re.kr/gnb04/snb02_02.do?mode=view&page=&cid=4926&hcid=39",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7948,6 +9808,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7962,6 +9825,11 @@
     "url": "https://www.ibk.co.kr/cyber/noticeDetailCyber.ibk?pageId=IR03010400&category=0&srno=316062",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -7978,6 +9846,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -7993,6 +9864,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8009,6 +9883,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8025,6 +9902,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8041,6 +9921,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8058,6 +9941,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8075,6 +9961,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8092,6 +9981,12 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8108,6 +10003,13 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8124,6 +10026,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8138,6 +10043,9 @@
     "url": "https://busan.bohun.or.kr/010intro/intro05.php?left=7&boardid=cbid2",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8154,6 +10062,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8170,6 +10081,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8186,6 +10100,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8201,6 +10118,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "대졸(2~3년)"
     ]
   },
   {
@@ -8217,6 +10137,9 @@
     "fields": [
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8231,6 +10154,13 @@
     "url": "https://kihs.recruiter.co.kr/",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8247,6 +10177,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8261,6 +10194,9 @@
     "url": "https://www.srail.or.kr/hpg/hba/01/view.do?anncNo=185&pageId=KR0604000000",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8275,6 +10211,9 @@
     "url": "https://www.bohun.or.kr/060notice/notice03_view.php?left=3&postidx=62932&boardid=cbid2&page=1&opt=&keyword=&tcheck=",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8290,6 +10229,10 @@
     "fields": [
       "기계",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "고졸"
     ]
   },
   {
@@ -8304,6 +10247,11 @@
     "url": "https://www.energy.or.kr/front/board/etc/jobList.do",
     "fields": [
       "전기·전자"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8318,6 +10266,9 @@
     "url": "https://bohun.fairyhr.com/announcement/detail/126",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8334,6 +10285,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8348,6 +10302,9 @@
     "url": "https://www.komsco.com/kor/88/recruitment",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8364,6 +10321,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8380,6 +10340,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8395,6 +10358,12 @@
     "fields": [
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8411,6 +10380,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8428,6 +10400,11 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8443,6 +10420,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8458,6 +10438,9 @@
     "fields": [
       "기계",
       "전기·전자"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8474,6 +10457,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8490,6 +10476,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8506,6 +10495,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8521,6 +10513,11 @@
     "url": "http://www.reb.or.kr/recruit",
     "fields": [
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8537,6 +10534,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8553,6 +10553,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8569,6 +10572,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8585,6 +10591,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8601,6 +10610,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8617,6 +10629,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8633,6 +10648,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8649,6 +10667,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8665,6 +10686,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8681,6 +10705,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8698,6 +10725,9 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8714,6 +10744,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8728,6 +10761,9 @@
     "url": "https://nids.incruit.com",
     "fields": [
       "기계"
+    ],
+    "education": [
+      "대졸(4년)"
     ]
   },
   {
@@ -8744,6 +10780,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8760,6 +10799,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8776,6 +10818,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8792,6 +10837,9 @@
       "기계",
       "전기·전자",
       "건설"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8806,6 +10854,9 @@
     "url": "https://iwest.recruitlab.co.kr",
     "fields": [
       "화학"
+    ],
+    "education": [
+      "학력무관"
     ]
   },
   {
@@ -8823,6 +10874,11 @@
       "전기·전자",
       "화학",
       "건설"
+    ],
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
     ]
   },
   {
@@ -8839,6 +10895,13 @@
       "기계",
       "전기·전자",
       "화학"
+    ],
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
     ]
   }
 ]
