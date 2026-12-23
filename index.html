@@ -152,6 +152,28 @@
       margin-left: auto;
     }
 
+    /* 석·박사만 뽑는 공고를 보여주는 버튼 */
+    #toggle-graduate {
+      display: block;
+      height: 44px;
+      margin: 0 12px;
+      padding: 0 2px;
+      color: var(--text-soft);
+    }
+
+    #toggle-graduate span {
+      display: block;
+      padding: 5px 12px;
+      border-radius: 99px;
+      background: var(--tab-background);
+    }
+
+    #toggle-graduate[aria-pressed="true"] span {
+      background: var(--purple);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
     /* 지난 공고의 기관명 검색 */
     #search {
       display: block;
@@ -254,7 +276,7 @@
       -webkit-line-clamp: 2;
     }
 
-    /* 마지막 줄: 마감일, 고용형태, 시작일 */
+    /* 마지막 줄: 마감일, 고용형태, 학력, 시작일 */
     .details {
       display: flex;
       flex-wrap: wrap;
@@ -266,6 +288,10 @@
 
     .deadline {
       font-weight: 700;
+    }
+
+    .education {
+      color: var(--text-soft);
     }
 
     .start {
@@ -329,6 +355,7 @@
       <option value="sort-deadline">마감 임박순</option>
     </select>
   </div>
+  <button type="button" id="toggle-graduate" aria-pressed="false" hidden><span></span></button>
   <input type="search" id="search" placeholder="기관명 검색" aria-label="지난 공고 기관명 검색" autocomplete="off" hidden>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
@@ -366,7 +393,9 @@
     };
 
     const search = document.getElementById("search");
+    const graduateButton = document.getElementById("toggle-graduate");
     let showingPast = false;
+    let includeGraduate = false;
     let loadCount = 0;
     let jobs = [];
     let loaded = false;
@@ -395,6 +424,29 @@
       // 한국 시간은 UTC보다 9시간 빨라요
       const today = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
       return (Date.parse(deadline) - Date.parse(today)) / DAY;
+    }
+
+    // 카드에 보여줄 학력. 학력을 저장하기 전에 쌓은 지난 공고는 비워 두기
+    function educationText(job) {
+      if (showingPast && !job.education) {
+        return "";
+      }
+      return (job.education || []).join(", ") || "학력 확인 필요";
+    }
+
+    // 석사나 박사만 뽑는 공고인지. 학력 정보가 없으면 숨기지 않게 false
+    function isGraduateOnly(job) {
+      const names = job.education || [];
+      return names.length > 0 && names.every((name) => /석사|박사/.test(name));
+    }
+
+    // 석·박사만 뽑는 공고를 빼고, 그런 공고가 있을 때만 버튼 보여주기
+    function applyGraduate(found) {
+      const count = found.filter(isGraduateOnly).length;
+      graduateButton.hidden = count === 0;
+      graduateButton.setAttribute("aria-pressed", includeGraduate);
+      graduateButton.firstElementChild.textContent = `석·박사 포함 (${count}개)`;
+      return includeGraduate ? found : found.filter((job) => !isGraduateOnly(job));
     }
 
     // D-day 표시 만들기
@@ -460,6 +512,10 @@
       for (const name of job.hireTypes) {
         details.append(makeElement("span", name, "type " + typeClasses[name]));
       }
+      const education = educationText(job);
+      if (education) {
+        details.append(makeElement("span", education, "education"));
+      }
       if (job.startDate) {
         details.append(makeElement("span", shortDate(job.startDate) + " 시작", "start"));
       }
@@ -502,10 +558,10 @@
       }
 
       // 마감일이 지난 공고는 숨기기
-      const visible = jobs.filter((job) =>
+      const visible = applyGraduate(jobs.filter((job) =>
         job.hireTypes.some((name) => views[currentView].includes(name)) &&
         (!job.deadline || daysLeft(job.deadline) >= 0)
-      );
+      ));
       list.replaceChildren();
       visible.sort(sorts[currentSort]).forEach(showJob);
       message.textContent = "해당하는 공고가 없어요.";
@@ -520,12 +576,12 @@
     // 지난 공고를 마감일이 최근인 것부터, 마감한 달로 묶어서 보여주기
     function showPastJobs() {
       const word = simplify(search.value);
-      const visible = jobs.filter((job) =>
+      const visible = applyGraduate(jobs.filter((job) =>
         job.deadline && daysLeft(job.deadline) < 0 &&
         job.fields.includes(fields[currentField].name) &&
         job.hireTypes.some((name) => views[currentView].includes(name)) &&
         simplify(job.organization).includes(word)
-      );
+      ));
       visible.sort((a, b) => b.deadline.localeCompare(a.deadline) || b.id - a.id);
 
       list.replaceChildren();
@@ -555,6 +611,11 @@
 
     search.addEventListener("input", showJobs);
 
+    graduateButton.addEventListener("click", () => {
+      includeGraduate = !includeGraduate;
+      showJobs();
+    });
+
     for (const id of Object.keys(fields)) {
       document.getElementById(id).addEventListener("click", () => {
         currentField = id;
@@ -579,6 +640,7 @@
       loadCount += 1;
       const count = loadCount;
       loaded = false;
+      graduateButton.hidden = true;
       list.replaceChildren();
       message.textContent = "공고를 불러오는 중이에요.";
       message.hidden = false;

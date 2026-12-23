@@ -213,6 +213,7 @@ def make_job(item):
             label for code, label in HIRE_LABELS.items() if code in split_list(item, "hireTypeLst")
         ],
         "url": url,
+        "education": education_names(item),
     }
 
 
@@ -235,6 +236,46 @@ def fetch_with_retry(key):
 def split_list(item, name):
     """"가,나"처럼 쉼표로 이어진 값을 목록으로 나눈다."""
     return [part.strip() for part in str(item.get(name) or "").split(",") if part.strip()]
+
+
+def education_names(item):
+    """학력 조건의 실제 이름 목록. 괄호 안의 쉼표에서는 나누지 않는다. 없으면 빈 목록"""
+    text = str(item.get("acbgCondNmLst") or "")
+    return [name.strip() for name in re.split(r",(?![^(]*\))", text) if name.strip()]
+
+
+def is_graduate(name):
+    """석사나 박사 학력인지 이름으로 확인한다. (화면의 isGraduateOnly와 같은 기준)"""
+    return "석사" in name or "박사" in name
+
+
+def report_education(items):
+    """실제 응답의 학력 이름과 코드를 보여줄 줄과 경고를 만든다. 학력 때문에 저장을 막지는 않는다."""
+    counts = {}
+    mismatched = 0
+    for item in items:
+        names = education_names(item)
+        codes = split_list(item, "acbgCondLst")
+        if len(names) != len(codes):
+            mismatched += 1
+        for name in names:
+            counts.setdefault(name, [0, set()])[0] += 1
+        if len(names) == len(codes) == 1:
+            counts[names[0]][1].add(codes[0])
+
+    warnings = []
+    if not counts:
+        warnings.append("응답에 학력 이름(acbgCondNmLst)이 하나도 없어요. 화면에는 '학력 확인 필요'로 나와요.")
+    if mismatched:
+        warnings.append(f"학력 코드와 이름의 개수가 다른 공고가 {mismatched}개 있어요.")
+
+    lines = ["| 실제 학력 이름 | 코드 | 공고 수 | 석·박사 |", "|---|---|---|---|"]
+    for name, (count, codes) in sorted(counts.items()):
+        cells = [name, ", ".join(sorted(codes)) or "확인 못 함", f"{count}개", "예" if is_graduate(name) else ""]
+        lines.append("| " + " | ".join(shorten(cell).replace("~", "\\~") for cell in cells) + " |")
+    empty = sum(not education_names(item) for item in items)
+    lines += ["", f"학력이 비어 있는 공고: {empty}개", ""]
+    return lines, warnings
 
 
 def check_codes(items):
@@ -358,6 +399,9 @@ def report(items, total, pages, key):
             f"{sum(has_hire_type(item, [TRIAL_CODE]) for item in kept[field])}개",
         ])
 
+    education_lines, education_warnings = report_education(items)
+    warnings += education_warnings
+
     skipped = [item for item in items if is_mechanical(item) and reasons_to_skip(item)]
     title_only = [
         item
@@ -392,6 +436,7 @@ def report(items, total, pages, key):
         "",
         "응답에 있는 모든 직무 분야 이름: " + " / ".join(shorten(name) for name in names),
         "",
+        *education_lines,
     ]
 
     def build(escape):
