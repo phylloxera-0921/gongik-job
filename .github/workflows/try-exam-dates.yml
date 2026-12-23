@@ -1,0 +1,25 @@
+name: 필기시험 날짜 시험 조회
+
+# 버튼을 눌렀을 때만 실행돼요. 결과를 보여주기만 하고 저장하지 않아요
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: try-exam-dates
+
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45 # 재시도하며 기다리는 시간 포함
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: 필기시험 날짜 찾아보기 (저장 안 함)
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+        run: python3 scripts/try_exam_dates.py
