@@ -158,8 +158,9 @@
       margin-left: auto;
     }
 
-    /* 석·박사만 뽑는 공고를 보여주는 버튼 */
-    #toggle-graduate {
+    /* 석·박사만 뽑는 공고, 공고가 아주 많은 기관을 보여주는 버튼 */
+    #toggle-graduate,
+    #toggle-frequent {
       display: block;
       height: 44px;
       margin: 0 12px;
@@ -167,14 +168,16 @@
       color: var(--text-soft);
     }
 
-    #toggle-graduate span {
+    #toggle-graduate span,
+    #toggle-frequent span {
       display: block;
       padding: 5px 12px;
       border-radius: 99px;
       background: var(--tab-background);
     }
 
-    #toggle-graduate[aria-pressed="true"] span {
+    #toggle-graduate[aria-pressed="true"] span,
+    #toggle-frequent[aria-pressed="true"] span {
       background: var(--purple);
       color: #ffffff;
       font-weight: 700;
@@ -333,91 +336,160 @@
       color: #7c2d12;
     }
 
-    /* 채용 시기: 색과 숫자 설명 */
-    .legend {
+    /* 채용 시기: 달 넘기기 */
+    .month-bar {
       display: flex;
-      flex-wrap: wrap;
-      gap: 4px 12px;
-      margin: 0 16px 8px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
     }
 
-    .legend p {
-      width: 100%;
-      color: var(--text-soft);
-    }
-
-    /* 채용 시기 표: 기관 이름 아래에 1~12월 칸 */
-    #season-table {
-      width: calc(100% - 24px);
-      margin: 0 12px;
-      border-spacing: 0;
-      table-layout: fixed;
-    }
-
-    #season-table thead th {
-      position: sticky;
-      top: 0;
-      height: 28px;
-      background: var(--background);
-      color: var(--text-soft);
-      font-size: 12px;
-      letter-spacing: -0.8px;
-      white-space: nowrap;
-    }
-
-    .season-name {
-      padding: 10px 4px 4px;
-      font-size: 15px;
-      text-align: left;
-    }
-
-    .season-cell {
-      height: 44px;
-      border: 1px solid var(--background);
-      border-radius: 8px;
-      background: #ffffff;
-      vertical-align: top;
-    }
-
-    .season-cell button {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      width: 100%;
-      min-height: 42px;
-      padding: 2px 1px;
-      border-radius: 7px;
-    }
-
-    .season-cell button[aria-expanded="true"] {
-      outline: 2px solid var(--purple);
-    }
-
-    /* 연도 표시 (고용형태 배지와 같은 색) */
-    .year {
-      display: block;
-      border-radius: 5px;
-      font-size: 12px;
-      font-weight: 700;
-      line-height: 18px;
+    .month-bar h2 {
+      min-width: 130px;
+      font-size: 18px;
       text-align: center;
     }
 
-    .legend .year {
+    .month-bar button {
+      width: 56px;
+      height: 44px;
+      border-radius: 14px;
+      background: var(--tab-background);
+      color: var(--purple);
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .month-bar button:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    /* 검색한 기관이 접수를 시작한 달로 바로 가는 버튼 */
+    #season-months {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin: 0 16px 8px;
+    }
+
+    #season-months button {
+      height: 40px;
+      padding: 0 10px;
+      border-radius: 12px;
+      background: var(--tab-background);
+      color: var(--purple);
+      font-weight: 700;
+    }
+
+    /* 채용 시기: 색과 선 설명 */
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 16px;
+    }
+
+    .legend .bar {
       padding: 0 8px;
     }
 
-    .year-career {
+    /* 달력 */
+    .week-names,
+    .week {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      margin: 0 12px;
+    }
+
+    .week-names {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      padding: 4px 0;
+      background: var(--background);
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .week {
+      grid-auto-rows: 24px;
+      gap: 3px 0;
+      min-height: 60px;
+      margin-bottom: 5px;
+      padding-bottom: 4px;
+      border-radius: 10px;
+      background: #ffffff;
+    }
+
+    .date {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 24px;
+      text-align: center;
+    }
+
+    .date.outside {
+      opacity: 0.4;
+    }
+
+    .date.today {
+      width: 24px;
+      margin: 0 auto;
+      border-radius: 99px;
+      background: var(--purple);
+      color: #ffffff;
+    }
+
+    .sunday {
+      color: var(--red);
+    }
+
+    /* 공고 하나의 접수 기간 선 */
+    .bar {
+      display: block;
+      overflow: hidden;
+      height: 24px;
+      margin-right: 2px;
+      padding: 0 4px;
+      border-radius: 5px;
+      font-size: 12px;
+      line-height: 24px;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    /* 시작하는 날에 진한 세로줄 */
+    .bar.starts {
+      border-left: 5px solid currentColor;
+      font-weight: 700;
+    }
+
+    .bar-career {
       background: #ddd8ea;
       color: #453d5c;
     }
 
-    .season-jobs {
-      padding: 4px 0;
+    /* 아직 오지 않은 날에 보여주는 작년 기록 */
+    .bar.last-year {
+      border-top: 1px dashed currentColor;
+      border-bottom: 1px dashed currentColor;
+      background: #ffffff;
+      line-height: 22px;
     }
 
-    .season-jobs h3 {
-      padding: 6px 4px;
+    .bar[aria-expanded="true"] {
+      outline: 2px solid var(--purple);
+    }
+
+    .season-job {
+      margin: 0 12px;
+    }
+
+    .season-job h3 {
+      padding: 4px;
       font-size: 14px;
     }
   </style>
@@ -458,15 +530,24 @@
   <ul id="job-list"></ul>
   <section id="season" aria-label="채용 시기" hidden>
     <p class="notice"><strong>과거 기록이며 매년 달라질 수 있어요.</strong> 실제 일정은 꼭 채용 공고에서 확인하세요.</p>
-    <div class="legend">
-      <span class="year type-regular">신입(정규직·채용형)</span>
-      <span class="year type-trial">체험형</span>
-      <span class="year year-career">제목에 "경력직"</span>
-      <p>접수를 시작한 달이에요. 숫자는 연도예요. (25 = 2025년)<br><span id="season-range"></span></p>
+    <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
+    <div id="season-months" hidden></div>
+    <div class="month-bar">
+      <button type="button" id="month-before" aria-label="이전 달">‹</button>
+      <h2 id="month-title" aria-live="polite"></h2>
+      <button type="button" id="month-after" aria-label="다음 달">›</button>
     </div>
-    <table id="season-table">
-      <thead><tr></tr></thead>
-    </table>
+    <div class="legend">
+      <span class="bar type-regular">신입(정규직·채용형)</span>
+      <span class="bar type-trial">체험형</span>
+      <span class="bar bar-career">제목에 "경력직"</span>
+      <span class="bar starts type-regular">진한 줄 = 시작일</span>
+      <span class="bar starts last-year" id="last-year-legend">점선 = 작년 기록 (올해 일정 아님)</span>
+    </div>
+    <div class="week-names" aria-hidden="true">
+      <span class="sunday">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+    </div>
+    <div id="calendar"></div>
   </section>
 
   <script>
@@ -504,10 +585,12 @@
     const search = document.getElementById("search");
     const graduateButton = document.getElementById("toggle-graduate");
     const season = document.getElementById("season");
-    const seasonTable = document.getElementById("season-table");
+    const calendar = document.getElementById("calendar");
+    const frequentButton = document.getElementById("toggle-frequent");
     // 지금 화면: "now"(진행 중 공고), "past"(지난 공고), "season"(채용 시기)
     let screen = "now";
     let includeGraduate = false;
+    let includeFrequent = false;
     let loadCount = 0;
     let jobs = [];
     let loaded = false;
@@ -531,11 +614,14 @@
       return `${Number(month)}월 ${Number(day)}일`;
     }
 
+    // 한국의 오늘 날짜. 한국 시간은 UTC보다 9시간 빨라요
+    function getToday() {
+      return new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    }
+
     // 마감일까지 남은 날짜 수 (한국 날짜 기준, 오늘 마감이면 0, 지났으면 음수)
     function daysLeft(deadline) {
-      // 한국 시간은 UTC보다 9시간 빨라요
-      const today = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
-      return (Date.parse(deadline) - Date.parse(today)) / DAY;
+      return (Date.parse(deadline) - Date.parse(getToday())) / DAY;
     }
 
     // 카드에 보여줄 학력
@@ -715,130 +801,214 @@
       message.hidden = visible.length > 0;
     }
 
-    // 채용 시기 표에서 색을 나누는 기준
-    const seasonKinds = [
-      { label: "신입(정규직·채용형)", className: "type-regular", types: views["view-regular"] },
-      { label: "체험형", className: "type-trial", types: views["view-trial"] },
-      { label: "제목에 경력직", className: "year-career", types: [] },
-    ];
+    // 공고가 아주 많아서 달력에서는 처음에 숨기는 기관
+    const frequentNames = ["주택관리공단", "교통안전공단"];
 
-    // 공고가 어느 색에 들어가는지. 제목에 "경력직"이 있으면 따로 표시하기
-    function findKinds(job) {
-      if (job.title.includes("경력직")) {
-        return [seasonKinds[2]];
-      }
-      return seasonKinds.filter((kind) =>
-        job.hireTypes.some((name) => kind.types.includes(name) && views[currentView].includes(name))
-      );
+    // 채용 시기 달력에서 보고 있는 달 (예: "2026-12")
+    let currentMonth = getToday().slice(0, 7);
+
+    // 날짜를 1970년부터 센 날 수로 바꾸기와 되돌리기 (달력 칸 계산용)
+    function toDay(date) {
+      return Date.parse(date) / DAY;
     }
 
-    // 기관별로 접수를 시작한 달을 1~12월 표로 보여주기
+    function toDate(day) {
+      return new Date(day * DAY).toISOString().slice(0, 10);
+    }
+
+    // "2026-12"에서 몇 달 뒤(음수면 앞)의 달 구하기
+    function moveMonth(month, count) {
+      const [year, number] = month.split("-").map(Number);
+      return new Date(Date.UTC(year, number - 1 + count, 1)).toISOString().slice(0, 7);
+    }
+
+    function monthName(month) {
+      const [year, number] = month.split("-");
+      return `${year}년 ${Number(number)}월`;
+    }
+
+    // 선의 색과 이름. 제목에 "경력직"이 있으면 따로 표시하기
+    function findKind(job) {
+      if (job.title.includes("경력직")) {
+        return { label: "제목에 경력직", className: "bar-career" };
+      }
+      const names = job.hireTypes.filter((name) => views[currentView].includes(name));
+      return names.some((name) => views["view-regular"].includes(name))
+        ? { label: "신입", className: "type-regular" }
+        : { label: "체험형", className: "type-trial" };
+    }
+
+    // 공고를 달력의 선으로 바꾸기. 작년 기록은 1년 뒤 같은 날짜로 옮기기
+    function makePeriods(found) {
+      const periods = [];
+      for (const job of found) {
+        const start = toDay(job.startDate);
+        const end = Math.max(start, toDay(job.deadline));
+        periods.push({ job, start, end, lastYear: false });
+
+        const [year, rest] = [Number(job.startDate.slice(0, 4)), job.startDate.slice(5).split("-").map(Number)];
+        const moved = Date.UTC(year + 1, rest[0] - 1, rest[1]) / DAY;
+        // 아직 오지 않은 날에만 보여주기
+        if (moved > toDay(getToday())) {
+          periods.push({ job, start: moved, end: moved + end - start, lastYear: true });
+        }
+      }
+      return periods;
+    }
+
+    // 접수 기간을 달력에 선으로 보여주기
     function showSeason() {
       const word = simplify(search.value);
-      const visible = applyGraduate(jobs.filter((job) =>
-        job.startDate &&
+      const found = jobs.filter((job) =>
+        job.startDate && job.deadline &&
         job.fields.includes(fields[currentField].name) &&
         job.hireTypes.some((name) => views[currentView].includes(name)) &&
         simplify(job.organization).includes(word)
-      ));
-      visible.sort(compareNewest);
+      );
 
-      // 기관마다 12달 칸에 공고를 나눠 담기
-      const organizations = new Map();
-      for (const job of visible) {
-        if (!organizations.has(job.organization)) {
-          organizations.set(job.organization, Array.from({ length: 12 }, () => []));
-        }
-        organizations.get(job.organization)[Number(job.startDate.slice(5, 7)) - 1].push(job);
+      // 달력에 보이는 첫날(일요일)과 마지막 날(토요일)
+      const first = toDay(currentMonth + "-01");
+      const last = toDay(moveMonth(currentMonth, 1) + "-01") - 1;
+      const from = first - new Date(first * DAY).getUTCDay();
+      const to = last + 6 - new Date(last * DAY).getUTCDay();
+      let periods = makePeriods(found).filter((period) => period.start <= to && period.end >= from);
+
+      // 석·박사만 뽑는 공고 빼기
+      const allowed = new Set(applyGraduate([...new Set(periods.map((period) => period.job))]));
+      periods = periods.filter((period) => allowed.has(period.job));
+
+      // 공고가 아주 많은 기관 빼기. 기관명을 검색했을 때는 빼지 않기
+      const isFrequent = (period) => frequentNames.some((name) => period.job.organization.includes(name));
+      const count = periods.filter(isFrequent).length;
+      frequentButton.hidden = count === 0 || word !== "";
+      frequentButton.setAttribute("aria-pressed", includeFrequent);
+      frequentButton.firstElementChild.textContent = `${frequentNames.join("·")} 포함 (${count}개)`;
+      if (!includeFrequent && word === "") {
+        periods = periods.filter((period) => !isFrequent(period));
       }
-      const names = [...organizations.keys()].sort((a, b) => a.localeCompare(b, "ko"));
 
-      for (const body of [...seasonTable.tBodies]) {
-        body.remove();
+      // 달 제목과 넘기는 버튼. 첫 기록이 있는 달부터 내년 12월까지
+      const firstMonth = jobs.map((job) => job.startDate).filter(Boolean).sort()[0]?.slice(0, 7) || currentMonth;
+      const lastMonth = `${Number(getToday().slice(0, 4)) + 1}-12`;
+      document.getElementById("month-title").textContent = monthName(currentMonth);
+      document.getElementById("month-before").disabled = currentMonth <= firstMonth;
+      document.getElementById("month-after").disabled = currentMonth >= lastMonth;
+      document.getElementById("last-year-legend").hidden = !periods.some((period) => period.lastYear);
+      showSeasonMonths(word, includeGraduate ? found : found.filter((job) => !isGraduateOnly(job)));
+
+      calendar.replaceChildren();
+      for (let sunday = from; sunday <= to; sunday += 7) {
+        showWeek(sunday, periods.filter((period) => period.start <= sunday + 6 && period.end >= sunday));
       }
-      seasonTable.append(...names.map((name) => makeSeasonRows(name, organizations.get(name))));
-
-      const first = jobs.map((job) => job.startDate).filter(Boolean).sort()[0] || "";
-      document.getElementById("season-range").textContent =
-        first && `${first.slice(0, 4)}년 ${Number(first.slice(5, 7))}월부터의 기록이에요. 칸을 누르면 공고가 나와요.`;
-      season.hidden = visible.length === 0;
-      message.textContent = word ? "검색한 기관의 공고 기록이 없어요." : "해당하는 공고가 없어요.";
-      message.hidden = visible.length > 0;
+      season.hidden = false;
+      message.textContent = word ? "이 달에는 검색한 기관의 공고가 없어요." : "이 달에는 공고가 없어요.";
+      message.hidden = periods.length > 0;
     }
 
-    // 기관 하나의 이름, 12달 칸, 누르면 펼쳐지는 공고 자리 만들기
-    function makeSeasonRows(name, months) {
-      const body = document.createElement("tbody");
-
-      const heading = makeElement("th", name, "season-name");
-      heading.colSpan = 12;
-      heading.scope = "rowgroup";
-      body.insertRow().append(heading);
-
-      const cells = body.insertRow();
-      const detailRow = body.insertRow();
-      detailRow.hidden = true;
-      const detail = makeElement("td", "", "season-jobs");
-      detail.colSpan = 12;
-      detailRow.append(detail);
-
-      months.forEach((found, index) => {
-        const cell = makeElement("td", "", "season-cell");
-        cells.append(cell);
-        if (found.length === 0) {
-          return;
-        }
-
-        const button = makeElement("button", "");
+    // 기관명을 검색하면 그 기관이 접수를 시작한 달로 가는 버튼 보여주기
+    function showSeasonMonths(word, found) {
+      const box = document.getElementById("season-months");
+      const months = [...new Set(found.map((job) => job.startDate.slice(0, 7)))].sort();
+      box.replaceChildren();
+      box.hidden = word === "" || months.length === 0;
+      if (box.hidden) {
+        return;
+      }
+      box.append(makeElement("span", "시작한 달:"));
+      for (const month of months) {
+        const button = makeElement("button", `${month.slice(2, 4)}년 ${Number(month.slice(5))}월`);
         button.type = "button";
-        button.setAttribute("aria-expanded", "false");
-        const labels = [];
-        for (const kind of seasonKinds) {
-          const years = found.filter((job) => findKinds(job).includes(kind)).map((job) => job.startDate.slice(0, 4));
-          for (const year of [...new Set(years)].sort()) {
-            button.append(makeElement("span", year.slice(2), "year " + kind.className));
-            labels.push(`${year}년 ${kind.label}`);
-          }
-        }
-        button.setAttribute("aria-label", `${name} ${index + 1}월: ${labels.join(", ")}`);
-
         button.addEventListener("click", () => {
-          const open = button.getAttribute("aria-expanded") === "true";
-          for (const other of cells.querySelectorAll("button")) {
-            other.setAttribute("aria-expanded", "false");
-          }
-          button.setAttribute("aria-expanded", !open);
-          detailRow.hidden = open;
-          detail.replaceChildren();
-          if (!open) {
-            showSeasonJobs(detail, found);
-          }
+          currentMonth = month;
+          showJobs();
         });
-        cell.append(button);
-      });
-      return body;
-    }
-
-    // 누른 칸의 공고를 시작한 해와 달로 묶어서 보여주기
-    function showSeasonJobs(detail, found) {
-      let lastYear = "";
-      for (const job of found) {
-        const [year, month] = job.startDate.split("-");
-        if (year !== lastYear) {
-          const count = found.filter((other) => other.startDate.startsWith(year)).length;
-          detail.append(makeElement("h3", `${year}년 ${Number(month)}월 시작 (${count}개)`));
-          lastYear = year;
-        }
-        detail.append(makeCard(job));
+        box.append(button);
       }
     }
 
-    // 표의 1~12월 제목
-    for (let month = 1; month <= 12; month += 1) {
-      const heading = makeElement("th", month + "월");
-      heading.scope = "col";
-      seasonTable.tHead.rows[0].append(heading);
+    // 한 주를 그리기
+    function showWeek(sunday, periods) {
+      const week = makeElement("div", "", "week");
+      const detail = makeElement("div", "", "season-job");
+      const today = toDay(getToday());
+
+      for (let index = 0; index < 7; index += 1) {
+        const date = toDate(sunday + index);
+        const classes = ["date"];
+        if (index === 0) {
+          classes.push("sunday");
+        }
+        if (date.slice(0, 7) !== currentMonth) {
+          classes.push("outside");
+        }
+        if (sunday + index === today) {
+          classes.push("today");
+        }
+        week.append(makeElement("span", Number(date.slice(8)), classes.join(" ")));
+      }
+
+      // 이번 주에 시작한 공고를 위에, 그 안에서는 실제 공고를 작년 기록보다 위에
+      const startsNow = (period) => period.start >= sunday;
+      periods.sort((a, b) =>
+        startsNow(b) - startsNow(a) || a.lastYear - b.lastYear || a.start - b.start || a.job.id - b.job.id
+      );
+
+      // 겹치지 않는 가장 윗줄에 놓기
+      const lines = [];
+      for (const period of periods) {
+        const left = Math.max(period.start - sunday, 0);
+        const right = Math.min(period.end - sunday, 6);
+        let line = lines.findIndex((used) => used.every((other) => right < other.left || left > other.right));
+        if (line === -1) {
+          line = lines.push([]) - 1;
+        }
+        lines[line].push({ left, right });
+
+        const bar = makeBar(period, startsNow(period), detail, week);
+        bar.style.gridArea = `${line + 2} / ${left + 1} / auto / ${right + 2}`;
+        week.append(bar);
+      }
+      calendar.append(week, detail);
     }
+
+    // 공고 하나의 선. 누르면 그 주 아래에 공고가 펼쳐져요
+    function makeBar({ job, start, end, lastYear }, starts, detail, week) {
+      const kind = findKind(job);
+      const name = job.organization.replace(/\(주\)|\(재\)|주식회사|재단법인/g, "").trim();
+      const bar = makeElement("button", name, "bar " + kind.className);
+      bar.classList.toggle("starts", starts);
+      bar.classList.toggle("last-year", lastYear);
+      bar.type = "button";
+      bar.setAttribute("aria-expanded", "false");
+      const period = `${shortDate(toDate(start))} 시작, ${shortDate(toDate(end))} 마감`;
+      bar.setAttribute("aria-label", `${lastYear ? "작년 기록, " : ""}${name}, ${kind.label}, ${period}`);
+
+      bar.addEventListener("click", () => {
+        const open = bar.getAttribute("aria-expanded") === "true";
+        for (const other of week.querySelectorAll(".bar")) {
+          other.setAttribute("aria-expanded", "false");
+        }
+        bar.setAttribute("aria-expanded", !open);
+        detail.replaceChildren();
+        if (!open) {
+          const title = `${job.startDate.slice(0, 4)}년 ${shortDate(job.startDate)} 시작`;
+          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), makeCard(job));
+        }
+      });
+      return bar;
+    }
+
+    for (const [id, count] of [["month-before", -1], ["month-after", 1]]) {
+      document.getElementById(id).addEventListener("click", () => {
+        currentMonth = moveMonth(currentMonth, count);
+        showJobs();
+      });
+    }
+
+    frequentButton.addEventListener("click", () => {
+      includeFrequent = !includeFrequent;
+      showJobs();
+    });
 
     // 화면을 바꾸는 버튼. 열려 있는 화면의 버튼을 누르면 진행 중 공고로 돌아가기
     const screenButtons = {
