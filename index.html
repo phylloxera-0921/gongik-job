@@ -171,27 +171,49 @@
       font-weight: 700;
     }
 
-    /* 분야 탭은 5개라서, 좁은 화면에서는 글자를 줄이고 그래도 넘치면 옆으로 밀 수 있게 */
-    #fields {
-      overflow-x: auto;
-      scrollbar-width: none;
+    /* 지금 분야를 보여주는 버튼. 누르면 분야 목록이 펼쳐져요 */
+    #toggle-fields {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: calc(100% - 24px);
+      height: 48px;
+      margin: 2px 12px 0;
+      padding: 0 16px;
+      border-radius: 16px;
+      background: var(--tab-background);
+      color: var(--purple);
+      font-size: 16px;
+      font-weight: 700;
     }
 
-    #fields::-webkit-scrollbar {
-      display: none;
+    #toggle-fields span:last-child {
+      font-size: 14px;
+    }
+
+    #fields {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 6px 12px 4px;
+      padding: 12px;
+      border-radius: 16px;
+      background: #ffffff;
     }
 
     #fields button {
-      flex-shrink: 0;
-      white-space: nowrap;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 99px;
+      background: var(--background);
+      color: var(--text-soft);
+      font-size: 15px;
     }
 
-    @media (max-width: 430px) {
-      #fields button {
-        padding: 0 5px;
-        font-size: 14px;
-        letter-spacing: -0.4px;
-      }
+    #fields button[aria-pressed="true"] {
+      background: var(--purple);
+      color: #ffffff;
+      font-weight: 700;
     }
 
     /* 지방: 지역 버튼 */
@@ -923,12 +945,20 @@
     <button type="button" id="region-capital" aria-pressed="false">수도권</button>
     <button type="button" id="region-others" aria-pressed="false">그 외</button>
   </div>
-  <div class="tabs" id="fields" role="group" aria-label="직무 분야">
-    <button type="button" id="field-mechanical" aria-pressed="true">기계</button>
-    <button type="button" id="field-electrical" aria-pressed="false">전기·전자</button>
-    <button type="button" id="field-chemical" aria-pressed="false">화학</button>
-    <button type="button" id="field-construction" aria-pressed="false">건설(건축·토목)</button>
-    <button type="button" id="field-it" aria-pressed="false">전산·IT</button>
+  <div id="field-area">
+    <button type="button" id="toggle-fields" aria-expanded="false" aria-controls="fields">
+      <span id="field-name">기계</span><span id="field-hint">분야 바꾸기 ▾</span>
+    </button>
+    <div id="fields" role="group" aria-label="직무 분야" hidden>
+      <button type="button" id="field-mechanical" aria-pressed="true">기계</button>
+      <button type="button" id="field-electrical" aria-pressed="false">전기·전자</button>
+      <button type="button" id="field-chemical" aria-pressed="false">화학</button>
+      <button type="button" id="field-construction" aria-pressed="false">건설(건축·토목)</button>
+      <button type="button" id="field-it" aria-pressed="false">전산·IT</button>
+      <button type="button" id="field-office" aria-pressed="false">사무</button>
+      <button type="button" id="field-environment" aria-pressed="false">환경·안전</button>
+      <button type="button" id="field-research" aria-pressed="false">연구</button>
+    </div>
   </div>
   <div class="tools">
     <div class="views" role="group" aria-label="고용형태 보기">
@@ -998,6 +1028,10 @@
       "field-construction": { name: "건설", topic: "건설은", pattern: /건설|건축|토목/, file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
       // 전산과 통신을 구분할 수 있게, 맞는 이름이 없으면 채용분야를 모두 보여줘요 (showAll)
       "field-it": { name: "전산·IT", topic: "전산·IT는", pattern: /전산|통신|정보|데이터|디지털|컴퓨터|소프트웨어|네트워크|사이버|(?<![A-Za-z])(?:ICT|IT|SW|AI|IoT)(?![A-Za-z])/, file: "data/jobs-it.json", seenKey: "firstSeen-it", showAll: true },
+      "field-office": { name: "사무", topic: "사무는", pattern: /사무|행정|경영|경제|회계|법|재무|인사|총무|기획|홍보/, file: "data/jobs-office.json", seenKey: "firstSeen-office", showAll: true },
+      // 환경·안전과 연구는 이름만으로 어느 분야인지 애매한 것이 많아서 "고졸만" 표시를 하지 않아요 (topic 없음)
+      "field-environment": { name: "환경·안전", topic: "", pattern: /환경|안전|에너지|보건/, file: "data/jobs-environment.json", seenKey: "firstSeen-environment", showAll: true },
+      "field-research": { name: "연구", topic: "", pattern: /연구/, file: "data/jobs-research.json", seenKey: "firstSeen-research", showAll: true },
     };
 
     // 중앙의 무기계약직·비정규직 공고 파일. 모든 분야가 함께 들어 있어요
@@ -1124,7 +1158,7 @@
       if (matched.length === 0) {
         return null;
       }
-      if (matched !== positions && isFieldHighSchoolOnly(positions, matched)) {
+      if (topic && matched !== positions && isFieldHighSchoolOnly(positions, matched)) {
         line.append(makeElement("strong", `${topic} 고졸만`), " ");
       }
       const more = matched.length - MAX_POSITIONS;
@@ -1416,6 +1450,9 @@
         isFirst = false;
       }
       message.textContent = word ? "검색한 기관의 지난 공고가 없어요." : "아직 지난 공고가 없어요.";
+      if (scope === "central" && isNewField()) {
+        message.textContent = NEW_FIELD_NOTE;
+      }
       message.hidden = visible.length > 0;
     }
 
@@ -1648,8 +1685,22 @@
       calendar.append(week, detail);
     }
 
-    // 기록이 시작되는 해. 이보다 앞선 공고는 받지 않았어요
-    const FIRST_YEAR = 2024;
+    const NEW_FIELD_NOTE = "이 분야는 이제 모으기 시작해서 지난 기록이 아직 없어요.";
+
+    // 고른 분야의 기록이 언제부터 있는지. 기록이 없으면 오늘
+    function firstRecordDate() {
+      const { name } = fields[currentField];
+      return jobs
+        .filter((job) => job.startDate && !isContract(job) && !isPermanent(job) && job.fields.includes(name))
+        .map((job) => job.startDate)
+        .sort()[0] || getToday();
+    }
+
+    // 새로 더해서 지난 공고를 아직 받지 않은 분야인지. 받은 분야는 모두 2024년 1월부터 기록이 있어요
+    function isNewField() {
+      return firstRecordDate() >= "2025-01-01";
+    }
+
     // 한 해에 보여줄 최대 개수. 공고가 아주 많은 기관 때문에 화면이 너무 길어지지 않게
     const MAX_RECORDS = 10;
 
@@ -1663,7 +1714,7 @@
       );
       const count = found.filter((other) => other.id !== job.id).length;
       if (count === 0) {
-        return [makeElement("p", "이 기관의 다른 모집 기록이 없어요.", "no-records")];
+        return [makeElement("p", isNewField() ? NEW_FIELD_NOTE : "이 기관의 다른 모집 기록이 없어요.", "no-records")];
       }
 
       const button = makeElement("button", `지난 모집 보기 (${count}개)`, "show-records");
@@ -1671,17 +1722,18 @@
       button.setAttribute("aria-expanded", "false");
       const box = makeElement("div", "", "records");
       box.hidden = true;
-      // 첫해는 몇 월부터 기록이 있는지. 1월부터 있으면 1
-      const firstDate = jobs.map((other) => other.startDate).filter((date) => date >= `${FIRST_YEAR}-01-01`).sort()[0];
+      // 기록이 있는 첫해와 첫 달. 이보다 앞선 공고는 받지 않았어요
+      const firstDate = firstRecordDate();
+      const firstYear = Number(firstDate.slice(0, 4));
       const firstMonth = Number(firstDate.slice(5, 7));
       // 최근 해부터, 한 해 안에서는 시작일 순서로
       const lastYear = Math.max(Number(getToday().slice(0, 4)), ...found.map((other) => Number(other.startDate.slice(0, 4))));
-      for (let year = lastYear; year >= FIRST_YEAR; year -= 1) {
+      for (let year = lastYear; year >= firstYear; year -= 1) {
         const records = found
           .filter((other) => other.startDate.startsWith(`${year}-`))
           .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.id - b.id);
         const heading = makeElement("h4", `${year}년`);
-        if (year === FIRST_YEAR && firstMonth > 1) {
+        if (year === firstYear && firstMonth > 1) {
           heading.append(makeElement("span", `${firstMonth}월부터 기록이 있어요`));
         }
         box.append(heading);
@@ -1834,7 +1886,7 @@
         const isLocal = scope === "local";
         document.getElementById("scope-central").setAttribute("aria-pressed", !isLocal);
         document.getElementById("scope-local").setAttribute("aria-pressed", isLocal);
-        document.getElementById("fields").hidden = isLocal;
+        document.getElementById("field-area").hidden = isLocal;
         document.getElementById("regions").hidden = !isLocal;
         document.getElementById("local-note").hidden = !isLocal;
         openMonths.clear();
@@ -1888,14 +1940,42 @@
       showJobs();
     });
 
+    // 분야 목록을 접거나 펼치고, 버튼에 지금 분야 보여주기
+    function openFields(open) {
+      document.getElementById("fields").hidden = !open;
+      document.getElementById("toggle-fields").setAttribute("aria-expanded", open);
+      document.getElementById("field-name").textContent = document.getElementById(currentField).textContent;
+      document.getElementById("field-hint").textContent = open ? "접기 ▴" : "분야 바꾸기 ▾";
+    }
+
+    document.getElementById("toggle-fields").addEventListener("click", () => {
+      openFields(document.getElementById("fields").hidden);
+    });
+
+    // 분야를 하나 고르면 그 분야로 바꾸고 목록 접기
     for (const id of Object.keys(fields)) {
       document.getElementById(id).addEventListener("click", () => {
         currentField = id;
-        // 화면이 좁아서 탭이 일부 가려졌으면 고른 탭이 보이게 옆으로 밀기
-        document.getElementById(id).scrollIntoView({ block: "nearest", inline: "nearest" });
+        try {
+          localStorage.setItem("field", id);
+        } catch (error) {
+          console.error(error);
+        }
+        openFields(false);
         loadJobs();
       });
     }
+
+    // 마지막에 고른 분야로 열기. 처음에는 기계
+    try {
+      const saved = localStorage.getItem("field");
+      if (saved in fields) {
+        currentField = saved;
+      }
+    } catch (error) {
+      console.error(error);
+    }
+    openFields(false);
 
     for (const id of Object.keys(views)) {
       document.getElementById(id).addEventListener("click", () => {

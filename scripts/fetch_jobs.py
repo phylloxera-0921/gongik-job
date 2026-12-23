@@ -52,6 +52,9 @@ FIELD_FILES = {
     "화학": (("화학",), "data/jobs-chemical.json"),
     "건설": (("건설",), "data/jobs-construction.json"),
     "전산·IT": (("정보통신",), "data/jobs-it.json"),
+    "사무": (("사무",), "data/jobs-office.json"),
+    "환경·안전": (("환경",), "data/jobs-environment.json"),
+    "연구": (("연구",), "data/jobs-research.json"),
 }
 ENTRY_CODES = {"R2010": "신입", "R2030": "신입+경력"}
 REGULAR_CODE = "R1010"
