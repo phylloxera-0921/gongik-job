@@ -1,7 +1,7 @@
 """한국동서발전의 최근 2년 공고를 조건 없이 조회해서, 왜 기록에 없는지 보여준다. 파일은 저장하지 않는다.
 
-1. 이미 기록에 있는 동서발전 공고를 하루치 조회로 찾아, 실제 응답에서 기관 코드를 읽는다.
-2. 그 기관 코드로 2년치를 한 번에 조회한다. (진행 중인 공고와 지난 공고 모두)
+1. 이미 기록에 있는 동서발전 공고를 찾아, 실제 응답에서 기관 코드를 읽는다.
+2. 그 기관 코드로 2년치를 한 번에 조회한다. (지난 공고와 진행 중인 공고를 따로)
 3. 다른 기관 이름으로 올라온 것이 있는지 제목으로도 한 번 찾아본다.
 
 빠진 이유는 기록을 만들 때 쓴 조건(reasons_to_skip)을 그대로 써서 확인한다.
@@ -24,7 +24,8 @@ NAME = "동서발전"
 START = "2024-12-01"
 # 기록에 있는 동서발전 공고. 기관 코드를 읽고, 2년치 조회가 제대로 됐는지 확인하는 데 쓴다
 KNOWN_ID = "285726"
-KNOWN_DAY = "2025-05-09"
+# 하루치로 먼저 찾고, 없으면 2년치 채우기 때 성공한 한 달치 조회로 찾는다
+KNOWN_RANGES = [("2025-05-09", "2025-05-09"), ("2025-05-01", "2025-05-31")]
 
 DAILY_LIMIT = 500
 RESERVED = 60  # 자동 갱신이 쓸 몫
@@ -86,6 +87,8 @@ def search(client, start, end, conditions, matches):
         # 오류 답이면 read_items가 API가 보낸 이유를 알려준다
         base.read_items(first, 1)
         raise base.FetchError("응답에서 전체 공고 수(totalCount)를 읽지 못했어요.") from None
+    shown = ", ".join(f"{name}={value}" for name, value in conditions.items())
+    print(base.hide_key(f"조회: {start}~{end}, {shown} → 전체 {total}개", client.key), flush=True)
     if total == 0:
         return [], 0
 
@@ -100,16 +103,28 @@ def search(client, start, end, conditions, matches):
     return list({text(item, "recrutPblntSn"): item for item in items}.values()), total
 
 
+def search_both(client, end, conditions, matches, warnings):
+    """지난 공고(N)와 진행 중인 공고(Y)를 따로 조회해서 합친다. ongoingYn을 빼면 어떻게 되는지 확인되지 않았다."""
+    items, total = search(client, START, end, {"ongoingYn": "N", **conditions}, matches)
+    try:
+        more, count = search(client, START, end, {"ongoingYn": "Y", **conditions}, matches)
+    except base.FetchError as error:
+        warnings.append(f"진행 중인 공고는 조회하지 못했어요. {error}")
+        return items, total
+    return items + more, total + count
+
+
 def find_code(client):
     """기록에 있는 공고를 실제 응답에서 찾아 기관 코드를 읽는다."""
-    items, _ = search(client, KNOWN_DAY, KNOWN_DAY, {}, lambda item: True)
-    for item in items:
-        if text(item, "recrutPblntSn") == KNOWN_ID and NAME in text(item, "instNm"):
-            code = text(item, "pblntInstCd")
-            if code:
-                return code
-            raise base.FetchError("동서발전 공고에 기관 코드(pblntInstCd)가 비어 있어요.")
-    raise base.FetchError(f"{KNOWN_DAY} 공고에서 동서발전 공고({KNOWN_ID}번)를 찾지 못했어요.")
+    for start, end in KNOWN_RANGES:
+        items, _ = search(client, start, end, {"ongoingYn": "N"}, lambda item: True)
+        for item in items:
+            if text(item, "recrutPblntSn") == KNOWN_ID and NAME in text(item, "instNm"):
+                code = text(item, "pblntInstCd")
+                if code:
+                    return code
+                raise base.FetchError("동서발전 공고에 기관 코드(pblntInstCd)가 비어 있어요.")
+    raise base.FetchError(f"기록에 있는 동서발전 공고({KNOWN_ID}번)를 API에서 찾지 못했어요.")
 
 
 def explain(item, history):
@@ -182,19 +197,19 @@ def main():
         client = SearchClient(key, max(0, min(MAX_REQUESTS, DAILY_LIMIT - RESERVED - used)))
 
         code = find_code(client)
-        items, total = search(
-            client, START, today, {"pblntInstCd": code}, lambda item: text(item, "pblntInstCd") == code
+        warnings = []
+        items, total = search_both(
+            client, today, {"pblntInstCd": code}, lambda item: text(item, "pblntInstCd") == code, warnings
         )
         if KNOWN_ID not in {text(item, "recrutPblntSn") for item in items}:
             raise base.FetchError(f"2년치 조회 결과에 있어야 할 공고({KNOWN_ID}번)가 없어서 믿을 수 없어요.")
 
-        warnings = []
         if len(items) != total:
             warnings.append(f"전체 {total}개 중 {len(items)}개만 받았어요.")
         others = None
         try:
-            found, _ = search(
-                client, START, today, {"recrutPbancTtl": NAME}, lambda item: NAME in text(item, "recrutPbancTtl")
+            found, _ = search_both(
+                client, today, {"recrutPbancTtl": NAME}, lambda item: NAME in text(item, "recrutPbancTtl"), warnings
             )
             others = [item for item in found if text(item, "pblntInstCd") != code]
         except base.FetchError as error:
