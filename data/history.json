@@ -10413,6 +10413,41 @@
     ]
   },
   {
+    "id": 294207,
+    "organization": "한국수력원자력(주)",
+    "title": "2025년도 제8차 경력사원(연구원, 전문원, 경력직원) 선발",
+    "startDate": "2025-12-22",
+    "deadline": "2026-01-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://khnp.co.kr/recruit",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 294167,
+    "organization": "한국고용노동교육원",
+    "title": "2025년 한국고용노동교육원 4차 정규직(공무직(시설관리-전기))·7차 계약직(교육행정) 채용공고",
+    "startDate": "2025-12-18",
+    "deadline": "2026-01-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keli.kr/cmmn/cmmnNtt/post/selectDetailOpen.do?cmmnNttIdOpn=t5HuHlhA4fNiaKuwgFmOtBSfpIxoa3gM&_paramMenuNo=910414",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
     "id": 294078,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
@@ -10429,6 +10464,29 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 294077,
+    "organization": "한국해양과학기술원",
+    "title": "[제25-01-03호 및 제25-02-02호]한국해양과학기술원 2025년 하반기 직원 공개채용",
+    "startDate": "2025-12-17",
+    "deadline": "2026-01-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kiost.ac.kr/cop/bbs/BBSMSTR_000000000073/selectBoardList.do",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
     ]
   },
   {
@@ -10739,6 +10797,121 @@
     ]
   },
   {
+    "id": 293460,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-11-28",
+    "deadline": "2025-12-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 293459,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-11-28",
+    "deadline": "2025-12-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 293285,
+    "organization": "한국소방산업기술원",
+    "title": "2026년 제1차 한국소방산업기술원 체험형 청년인턴 채용",
+    "startDate": "2025-11-25",
+    "deadline": "2025-12-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kfi.or.kr/portal/bbs/B0000037/view.do?nttId=55169&menuNo=500065&pageIndex=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 293237,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
+    "startDate": "2025-11-24",
+    "deadline": "2025-12-01",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 293235,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
+    "startDate": "2025-11-24",
+    "deadline": "2025-12-01",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 293232,
+    "organization": "한국마사회",
+    "title": "2026년도 한국마사회 일반직(5급, 6급) 신입사원 채용 공고",
+    "startDate": "2025-11-24",
+    "deadline": "2025-12-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kra.careerlink.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 293210,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
@@ -10774,6 +10947,122 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 293183,
+    "organization": "대한적십자사",
+    "title": "대한적십자사 서울남부혈액원 정규직 기술직(기술원) 모집 공고",
+    "startDate": "2025-11-20",
+    "deadline": "2025-12-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 293083,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기(2차) 체험형 인턴(자립준비청년) 채용공고",
+    "startDate": "2025-11-18",
+    "deadline": "2025-12-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 293079,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기(2차) 체험형 인턴(사회형평) 채용공고",
+    "startDate": "2025-11-18",
+    "deadline": "2025-12-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 293078,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기(2차) 체험형 인턴 채용공고",
+    "startDate": "2025-11-18",
+    "deadline": "2025-12-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 293015,
+    "organization": "한국소비자원",
+    "title": "2025년 신입직원(보훈, 고졸) 및 공무직 채용 공고",
+    "startDate": "2025-11-17",
+    "deadline": "2025-12-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kca.go.kr/kca/sub.do?menukey=5113&mode=view&no=1003956924",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 292998,
+    "organization": "한국가스공사",
+    "title": "2025년 한국가스공사 하반기 일반직 및 연구직 채용공고",
+    "startDate": "2025-08-28",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kogas.or.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
     ]
   },
   {
@@ -11193,6 +11482,25 @@
     ]
   },
   {
+    "id": 292618,
+    "organization": "한국어촌어항공단",
+    "title": "2025년 하반기 한국어촌어항공단 직원 공개채용(일반직, 일반직(보훈), 공무직, 기간제계약직)",
+    "startDate": "2025-09-23",
+    "deadline": "2025-10-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://fipa.careerlink.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
     "id": 292603,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 제주지사)",
@@ -11367,6 +11675,161 @@
     ]
   },
   {
+    "id": 292438,
+    "organization": "한전MCS(주)",
+    "title": "한전MCS(주) 2025년 하반기 신규채용 공고",
+    "startDate": "2025-09-29",
+    "deadline": "2025-10-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.incruit.com/kepcomcs",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 292312,
+    "organization": "한국수목원정원관리원",
+    "title": "한국수목원정원관리원 2025년 제3차 신규직원 채용 공고",
+    "startDate": "2025-10-27",
+    "deadline": "2025-11-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koagi.or.kr/contents/dynamicDetail?menuId=M0008&upMenuId=M0007&s0=3187&postNo=4486",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 292303,
+    "organization": "제주국제자유도시개발센터",
+    "title": "2025년 하반기 정규직 직원 모집",
+    "startDate": "2025-10-27",
+    "deadline": "2025-11-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://jdc.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 292297,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단  경기남부지사)",
+    "startDate": "2025-10-27",
+    "deadline": "2025-11-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 292275,
+    "organization": "한국동서발전(주)",
+    "title": "한국동서발전(주) 2026년 상반기 신입사원(대졸 수준(일반/보훈/장애) 및 별정직) 채용공고",
+    "startDate": "2025-10-24",
+    "deadline": "2025-11-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ewp.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 292221,
+    "organization": "한국세라믹기술원",
+    "title": "한국세라믹기술원 2025년도 제4분기 채용 공고(체험형 인턴)",
+    "startDate": "2025-10-24",
+    "deadline": "2025-11-07",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kicet.re.kr/00020/00117/00253.web?gcode=1024&idx=11753&amode=view&",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 292161,
+    "organization": "한국로봇산업진흥원",
+    "title": "2025년 제4차 한국로봇산업진흥원 신규직원 채용",
+    "startDate": "2025-09-16",
+    "deadline": "2025-10-01",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kiria.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 292160,
+    "organization": "국방기술진흥연구소",
+    "title": "국방기술진흥연구소 2025년 상반기 정기 채용 모집 공고(채용형 인턴)",
+    "startDate": "2025-03-31",
+    "deadline": "2025-04-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.krit.re.kr/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
     "id": 292145,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
@@ -11383,6 +11846,88 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 292107,
+    "organization": "한국해양조사협회",
+    "title": "한국해양조사협회 2025년 제4차 직원 공개 채용 공고(일반직)",
+    "startDate": "2025-10-21",
+    "deadline": "2025-11-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khra.kr/site/ko/ex/bbs/View.do?cbIdx=16&bcIdx=39329",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 292082,
+    "organization": "한국의약품안전관리원",
+    "title": "한국의약품안전관리원 2025년 5차 직원 채용 공고 (정규직, 전문/일반계약직, 체험형 청년인턴(장애) 채용)",
+    "startDate": "2025-10-20",
+    "deadline": "2025-11-03",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "http://recruit.incruit.com/drugsafe",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 292065,
+    "organization": "한국보훈복지의료공단",
+    "title": "[중앙보훈병원] 2025년 하반기 정규직 직원 공개채용",
+    "startDate": "2025-10-20",
+    "deadline": "2025-11-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://seoul.bohun.or.kr/010intro/05_body_view.php?left=1&postidx=65565&boardid=cbid2&page=1&opt=&keyword=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 292054,
+    "organization": "한국중부발전(주)",
+    "title": "2026년도 1차 체험형 인턴 채용공고",
+    "startDate": "2025-10-22",
+    "deadline": "2025-11-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.komipo.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
     ]
   },
   {
@@ -11586,6 +12131,26 @@
     ]
   },
   {
+    "id": 291652,
+    "organization": "한국농수산식품유통공사",
+    "title": "2025년 신입 및 경력직 채용 (변경_행정(유공)분야 공고 취소)",
+    "startDate": "2025-09-25",
+    "deadline": "2025-10-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.at.or.kr/article/apko364000/view.action?articleId=50738",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
     "id": 291602,
     "organization": "한국보훈복지의료공단",
     "title": "[김해보훈요양원] 2026년 정규직 사회복지직(간호사, 사회복지사), 복지기능직(시설관리), 요양보호직 공개채용",
@@ -11600,6 +12165,106 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 291531,
+    "organization": "한국농어촌공사",
+    "title": "2025년도 직무중심 신입사원(5급, 6급) 채용 공고",
+    "startDate": "2025-09-30",
+    "deadline": "2025-10-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ekr.or.kr/planweb/board/view.krc?dataUid=8a8bb3529665d714019998fe0cd727a0&page=1&boardUid=402880317cc0644a017cc5e8000f06b7&contentUid=8a8bb3529665d7140199501cd3ef6280&searchType=&keyword=&categoryUid1=&categoryUid2=8a8bb3529665d714019951996437",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 291504,
+    "organization": "국가유산진흥원",
+    "title": "2025년 국가유산진흥원 하반기 직원 채용",
+    "startDate": "2025-09-29",
+    "deadline": "2025-10-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kh.or.kr/brd/board/721/L/CATEGORY/719/menu/377?brdType=R&thisPage=1&bbIdx=118391&searchField=&searchText=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 291495,
+    "organization": "한국해양교통안전공단",
+    "title": "2025년도 제6차 신규직원(정규직, 계약직) 채용",
+    "startDate": "2025-09-30",
+    "deadline": "2025-10-16",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://komsa.plusrecruit.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 291445,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 제주지사)",
+    "startDate": "2025-09-29",
+    "deadline": "2025-10-10",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 291330,
+    "organization": "한국남부발전(주)",
+    "title": "한국남부발전(주) 2025년 하반기 체험형인턴 채용공고",
+    "startDate": "2025-09-29",
+    "deadline": "2025-10-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kospo.machuda.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
     ]
   },
   {
@@ -11637,6 +12302,48 @@
       "대졸(2~3년)",
       "대졸(4년)",
       "석사"
+    ]
+  },
+  {
+    "id": 291268,
+    "organization": "한국전력공사",
+    "title": "2025년도 2차 연구직 채용공고",
+    "startDate": "2025-09-24",
+    "deadline": "2025-10-13",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "http://recruit.kepco.co.kr/",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 291259,
+    "organization": "한국마사회",
+    "title": "2025년도 한국마사회 일반직(5급, 6급) 신입사원 채용 공고",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kra.recruitlab.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "화학",
+      "건설"
     ]
   },
   {
@@ -11682,6 +12389,46 @@
     ]
   },
   {
+    "id": 291191,
+    "organization": "수도권매립지관리공사",
+    "title": "수도권매립지관리공사 기간제근로자 및 체험형 청년인턴 채용 공고",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.slc.or.kr/slc/ni/bbs/notice.do?tabNo=4&#/eyJwYWdlIjoxLCJ3ZWJQYWdlTm8iOiIzMDAiLCJ0YWJObyI6NH0=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 291189,
+    "organization": "한국탄소산업진흥원",
+    "title": "2025-03호 채용공고",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kcarbon.or.kr/bbs/board.php?bo_id=employ",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계",
+      "화학"
+    ]
+  },
+  {
     "id": 291176,
     "organization": "민주화운동기념사업회",
     "title": "민주화운동기념사업회 2025년 제2차 직원 (기간제근로자), 체험형 청년인턴 채용 공고",
@@ -11721,6 +12468,175 @@
     ]
   },
   {
+    "id": 291143,
+    "organization": "국방과학연구소",
+    "title": "국방과학연구소 '25년 하반기 임용 공개채용",
+    "startDate": "2025-05-26",
+    "deadline": "2025-06-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://add.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 291141,
+    "organization": "한국조폐공사",
+    "title": "2025년도 2차 한국조폐공사 사회형평적 체험형인턴(장애인·자립준비청년) 채용 공고",
+    "startDate": "2025-09-26",
+    "deadline": "2025-10-13",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.komsco.com/kor/88/recruitment",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 291137,
+    "organization": "인천국제공항공사",
+    "title": "2025년 신입직원(일반직, 안전보안직, 계약직) 채용 공고",
+    "startDate": "2025-09-23",
+    "deadline": "2025-10-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.airport.kr/co_ko/849/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGY29fa28lMkYxMTMlMkYxMzg5NDYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciU",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 291103,
+    "organization": "부산항만공사",
+    "title": "부산항만공사 체험형 청년인턴 채용 공고",
+    "startDate": "2025-09-22",
+    "deadline": "2025-10-13",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.busanpa.com/kor/Board.do?mode=view&mCode=MN1628&idx=34192",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 291102,
+    "organization": "한국농어촌공사",
+    "title": "2025년도 7급 신입사원(채용형 인턴) 채용 공고",
+    "startDate": "2025-05-22",
+    "deadline": "2025-06-09",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://krc.cairos.co.kr/krc/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 291048,
+    "organization": "한국국방연구원",
+    "title": "한국국방연구원 2025년도 수시 2차 채용공고",
+    "startDate": "2025-07-30",
+    "deadline": "2025-08-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/kida/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290956,
+    "organization": "한국전력공사",
+    "title": "2025년 하반기 보훈 채용공고",
+    "startDate": "2025-09-17",
+    "deadline": "2025-10-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://recruit.kepco.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 290954,
+    "organization": "한국전력공사",
+    "title": "2025년도 하반기 체험형 청년인턴 채용공고",
+    "startDate": "2025-09-17",
+    "deadline": "2025-10-01",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://recruit.kepco.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290877,
+    "organization": "무역안보관리원",
+    "title": "2025년도 하반기 무역안보관리원 정규직 신입직원 채용 공고",
+    "startDate": "2025-09-15",
+    "deadline": "2025-10-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kosti.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
     "id": 290876,
     "organization": "한국해외인프라도시개발지원공사",
     "title": "2025년 하반기 한국해외인프라도시개발지원공사(KIND) 직원(정규직/계약직) 채용공고",
@@ -11737,6 +12653,27 @@
       "학력무관",
       "대졸(4년)",
       "석사"
+    ]
+  },
+  {
+    "id": 290873,
+    "organization": "한국수력원자력(주)",
+    "title": "2025년도 제4차 신입사원(대졸수준 해외사업 개발·관리 전형) 선발",
+    "startDate": "2025-09-16",
+    "deadline": "2025-10-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khnp.co.kr/recruit",
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전기·전자"
     ]
   },
   {
@@ -11775,6 +12712,27 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 290835,
+    "organization": "한국토지주택공사",
+    "title": "2025년 한국토지주택공사 신입사원(5·6급) 공채",
+    "startDate": "2025-05-08",
+    "deadline": "2025-06-19",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.lh.or.kr/board.es?mid=a10602060000&bid=0053&act=view&list_no=724738&tag=&nPage=1",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
     ]
   },
   {
@@ -12239,6 +13197,492 @@
     ]
   },
   {
+    "id": 290206,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2025-08-29",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290142,
+    "organization": "한국교통안전공단",
+    "title": "2025년 한국교통안전공단 하반기 정규직 직원 채용",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "http://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290141,
+    "organization": "한국국방연구원",
+    "title": "한국국방연구원 2025년도 정기 3차 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kida.plusrecruit.co.kr",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290117,
+    "organization": "코레일유통(주)",
+    "title": "코레일유통(주) 2025년 일반직, 기능직, 현장관리직 사원 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://www.korailretail.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 290112,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290077,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 전북본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290065,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 부산본부 기간제근로자(청년인턴) 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290064,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 제주본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290041,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 자율주행본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290040,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 인천본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290034,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 안전연구처 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290030,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 대구경북본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290028,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 대전세종충남본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 290018,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 하반기 정규직(석·박사) 채용공고",
+    "startDate": "2025-08-25",
+    "deadline": "2025-09-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kepco-enc.scout.co.kr",
+    "education": [
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 290016,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 하반기 정규직(보훈) 채용공고",
+    "startDate": "2025-08-25",
+    "deadline": "2025-09-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kepco-enc.scout.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290014,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 하반기 정규직(고졸) 채용공고",
+    "startDate": "2025-08-25",
+    "deadline": "2025-09-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kepco-enc.scout.co.kr",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 290013,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 하반기 정규직(대졸수준) 채용공고",
+    "startDate": "2025-08-25",
+    "deadline": "2025-09-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kepco-enc.scout.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 289998,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 경기남부본부 기간제근로차 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 289989,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제4차 한국교통안전공단 서울본부 기간제근로자 채용공고",
+    "startDate": "2025-08-27",
+    "deadline": "2025-09-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 289964,
+    "organization": "한국산업기술시험원",
+    "title": "2025년 한국산업기술시험원 정규직 채용 공고",
+    "startDate": "2025-08-22",
+    "deadline": "2025-09-08",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://ktl.careerlink.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 289950,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 시설운영직 고졸 신입사원 사회형평 공채",
+    "startDate": "2025-08-22",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 289949,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 시설운영직 고졸 신입사원 보훈 공채",
+    "startDate": "2025-08-22",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 289948,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 일반직 신입사원 장애인 공채",
+    "startDate": "2025-08-22",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 289947,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 일반직 신입사원 보훈 공채",
+    "startDate": "2025-08-22",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 289946,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 일반직 신입사원 일반 공채",
+    "startDate": "2025-08-22",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 289915,
+    "organization": "한전원자력연료주식회사",
+    "title": "2025년 하반기 한전원자력연료 체험형 청년인턴 채용 공고",
+    "startDate": "2025-08-21",
+    "deadline": "2025-09-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.incruit.com/knfcinsa/job/2508200001",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 289845,
     "organization": "대구경북첨단의료산업진흥재단",
     "title": "대구경북첨단의료산업진흥재단 2025년 2차 정원외 계약직원 채용 공고",
@@ -12260,6 +13704,41 @@
     ]
   },
   {
+    "id": 289780,
+    "organization": "한국수출입은행",
+    "title": "한국수출입은행 2025년도 하반기 전문직행원(신입) 채용",
+    "startDate": "2025-08-19",
+    "deadline": "2025-09-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://koreaexim.incruit.com/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "건설"
+    ]
+  },
+  {
+    "id": 289754,
+    "organization": "한국농업기술진흥원",
+    "title": "2025년 한국농업기술진흥원 하반기 체험형 청년인턴 채용 공고",
+    "startDate": "2025-08-20",
+    "deadline": "2025-09-01",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.koat.or.kr/board/recruit_info/list.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
     "id": 289721,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
@@ -12276,6 +13755,43 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 289671,
+    "organization": "재단법인 대한건설기계안전관리원",
+    "title": "대한건설기계안전관리원 제2025-04호 채용 공고",
+    "startDate": "2025-08-14",
+    "deadline": "2025-09-01",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 289670,
+    "organization": "재단법인 대한건설기계안전관리원",
+    "title": "대한건설기계안전관리원 제2025-03호 채용 공고",
+    "startDate": "2025-08-14",
+    "deadline": "2025-09-01",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://kcesi.hrdms.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계",
+      "건설"
     ]
   },
   {
@@ -12523,6 +14039,182 @@
     ]
   },
   {
+    "id": 289038,
+    "organization": "한국소비자원",
+    "title": "2025년 신입직원(고졸), 공무직(시설관리) 및 청년인턴(장애인, 사회형평) 채용 공고",
+    "startDate": "2025-07-31",
+    "deadline": "2025-08-14",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.kca.go.kr/kca/sub.do?menukey=5113&mode=view&no=1003903375",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 289003,
+    "organization": "한국의약품안전관리원",
+    "title": "한국의약품안전관리원 2025년 3차 직원 채용 공고 (전문/일반계약직, 청년인턴 채용)",
+    "startDate": "2025-07-30",
+    "deadline": "2025-08-13",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://recruit.incruit.com/drugsafe",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 288999,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 경기남부지사)",
+    "startDate": "2025-07-30",
+    "deadline": "2025-08-06",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 288964,
+    "organization": "재단법인 대한건설기계안전관리원",
+    "title": "대한건설기계안전관리원 제2025-02호 채용 공고",
+    "startDate": "2025-07-30",
+    "deadline": "2025-08-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kcesi.hrdms.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 288874,
+    "organization": "국가유산진흥원",
+    "title": "2025년 국가유산진흥원 7월 수시 채용",
+    "startDate": "2025-07-28",
+    "deadline": "2025-08-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kh.or.kr/brd/board/721/L/CATEGORY/719/menu/377?brdType=R&thisPage=1&bbIdx=118167&searchField=&searchText=",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 288854,
+    "organization": "한국지능정보사회진흥원",
+    "title": "2025년 한국지능정보사회진흥원 하반기 1차 정규직 채용공고",
+    "startDate": "2025-07-28",
+    "deadline": "2025-08-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nia.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=223530",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 288808,
+    "organization": "한국보훈복지의료공단",
+    "title": "[김해보훈요양원] 2025년 2차 계약직 복지기능직, 청년인턴(장애인) 공개채용",
+    "startDate": "2025-07-28",
+    "deadline": "2025-08-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ghcare.bohun.or.kr/bbs/bbs_dataroom.asp",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 288804,
+    "organization": "한국수력원자력(주)",
+    "title": "2025년도 제5차 경력사원(연구원, 경력직원) 선발",
+    "startDate": "2025-07-29",
+    "deadline": "2025-08-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://khnp.co.kr/recruit",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 288786,
+    "organization": "한국세라믹기술원",
+    "title": "한국세라믹기술원 2025년도 제3분기 채용 공고(체험형 인턴)",
+    "startDate": "2025-07-25",
+    "deadline": "2025-08-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kicet.re.kr/00020/00117/00253.web?gcode=1024&idx=11609&amode=view&",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 288773,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
@@ -12561,6 +14253,139 @@
     ]
   },
   {
+    "id": 288752,
+    "organization": "코레일테크(주)",
+    "title": "2025년 제4차 본사(지사) 기간제사원 채용 공고",
+    "startDate": "2025-07-25",
+    "deadline": "2025-08-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.korailtech.com",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 288690,
+    "organization": "한국동서발전(주)",
+    "title": "2025년도 하반기 신입사원(대졸 일반/고졸) 및 별정직(6직급) 선발",
+    "startDate": "2025-07-22",
+    "deadline": "2025-08-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ewp.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 288681,
+    "organization": "한국수력원자력(주)",
+    "title": "2025년도 제3차 신입사원(대졸수준) 선발",
+    "startDate": "2025-07-23",
+    "deadline": "2025-08-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khnp.co.kr/recruit",
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 288668,
+    "organization": "한국수자원조사기술원",
+    "title": "2025년 제4차 공개채용(계약직 및 체험형 청년인턴) 공고",
+    "startDate": "2025-07-22",
+    "deadline": "2025-08-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kihs.recruiter.co.kr/",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 288648,
+    "organization": "한식진흥원",
+    "title": "2025년 제3차 한식진흥원 공개채용 공고",
+    "startDate": "2025-07-21",
+    "deadline": "2025-08-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://hansik.jobnlab.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 288647,
+    "organization": "한국체육산업개발(주)",
+    "title": "2025년도 NCS기반 신규직원 블라인드 채용 공고",
+    "startDate": "2025-07-21",
+    "deadline": "2025-08-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ksponco.kpcice.kr/Include/",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 288639,
+    "organization": "한국공항공사",
+    "title": "2025년도 제2차 체험형 인턴 채용 공고",
+    "startDate": "2025-07-21",
+    "deadline": "2025-08-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://airport.cairos.co.kr/airport",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
     "id": 288624,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
@@ -12577,6 +14402,65 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 288606,
+    "organization": "한국원자력통제기술원",
+    "title": "2025년도 제2차 한국원자력통제기술원 정규직 채용",
+    "startDate": "2025-07-21",
+    "deadline": "2025-08-18",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kinac.recruiter.co.kr",
+    "education": [
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 288501,
+    "organization": "대구경북첨단의료산업진흥재단",
+    "title": "대구경북첨단의료산업진흥재단 2025년 4차 정원외 계약직원 채용 공고",
+    "startDate": "2025-07-21",
+    "deadline": "2025-08-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://www.kmedihub.re.kr",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 288490,
+    "organization": "국립대구과학관",
+    "title": "2025년 제2차 국립대구과학관 직원 채용 공고",
+    "startDate": "2025-07-17",
+    "deadline": "2025-08-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.dnsm.or.kr/board103/bbsDetailView.do?data_id=4828&bbs_id=103&pageIndex=1&recordCountPerPage=10",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
     ]
   },
   {
@@ -12747,6 +14631,26 @@
     ]
   },
   {
+    "id": 287937,
+    "organization": "(재)우체국금융개발원",
+    "title": "우체국금융개발원 2025년 제7차 공개채용",
+    "startDate": "2025-06-24",
+    "deadline": "2025-07-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.posid.or.kr/",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
     "id": 287917,
     "organization": "한국보훈복지의료공단",
     "title": "[김해보훈요양원] 계약직 복지기능직(안전관리실), 청년인턴(장애인) 공개채용",
@@ -12861,6 +14765,23 @@
     ]
   },
   {
+    "id": 287862,
+    "organization": "한국전력거래소",
+    "title": "2025년도 하반기 전력거래소 공개채용(일반직_신입직)",
+    "startDate": "2025-06-27",
+    "deadline": "2025-07-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kpx.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
     "id": 287858,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
@@ -12899,6 +14820,88 @@
     ]
   },
   {
+    "id": 287759,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-06-30",
+    "deadline": "2025-07-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287757,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 인천지사)",
+    "startDate": "2025-06-30",
+    "deadline": "2025-07-08",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287733,
+    "organization": "한국수출입은행",
+    "title": "한국수출입은행 2025년도 하반기 경력직원 채용",
+    "startDate": "2025-06-27",
+    "deadline": "2025-07-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koreaexim.applyin.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287730,
+    "organization": "한국한의약진흥원",
+    "title": "한국한의약진흥원 2025년도 제4차 정규직, 무기계약직, 계약직, 청년인턴 채용 공고",
+    "startDate": "2025-06-27",
+    "deadline": "2025-07-11",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://nikom.recruitment.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=15",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
     "id": 287728,
     "organization": "한국에너지공단",
     "title": "한국에너지공단 신입직원(채용형 인턴) 채용 공고",
@@ -12916,6 +14919,458 @@
     "education": [
       "학력무관",
       "고졸"
+    ]
+  },
+  {
+    "id": 287727,
+    "organization": "한국원자력환경공단",
+    "title": "한국원자력환경공단 2025년도 정기채용 - 일반직(경력-4급, 신입-5급(가, 나))",
+    "startDate": "2025-06-30",
+    "deadline": "2025-07-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://korad.scout.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 287708,
+    "organization": "주택관리공단(주)",
+    "title": "체험형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2025-06-30",
+    "deadline": "2025-07-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287707,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2025-06-27",
+    "deadline": "2025-07-04",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287696,
+    "organization": "국토안전관리원",
+    "title": "2025년도 국토안전관리원 제1차 직무 중심 직원 채용 공고",
+    "startDate": "2025-05-29",
+    "deadline": "2025-06-12",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=300&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287692,
+    "organization": "대한장애인체육회",
+    "title": "2025년 대한장애인체육회 제3차 채용",
+    "startDate": "2025-06-26",
+    "deadline": "2025-07-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koreanpc.kr/bbs/data/view.do?menu_idx=94&bbs_mst_idx=BM0000000024&data_idx=BD0000012998&per_menu_idx=&tabCnt=0",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 287672,
+    "organization": "한국수력원자력(주)",
+    "title": "2025년도 제2차 체험형 청년인턴 선발",
+    "startDate": "2025-06-27",
+    "deadline": "2025-07-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.khnp.co.kr/recruit",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 287666,
+    "organization": "주택관리공단(주)",
+    "title": "체험형 인턴 채용공고(주택관리공단 서울지사)",
+    "startDate": "2025-06-26",
+    "deadline": "2025-07-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287619,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
+    "startDate": "2025-06-25",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287591,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 경기남부지사)",
+    "startDate": "2025-06-24",
+    "deadline": "2025-07-01",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287579,
+    "organization": "한국에너지공단",
+    "title": "한국에너지공단 전문경력직 채용 공고",
+    "startDate": "2025-06-25",
+    "deadline": "2025-07-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.energy.or.kr/front/board/etc/jobList.do",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 287564,
+    "organization": "국립항공박물관",
+    "title": "2025년 제1차 국립항공박물관 정규직 및 기간제근로자(육아휴직자 대체) 채용 공고",
+    "startDate": "2025-03-24",
+    "deadline": "2025-04-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.aviation.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 287562,
+    "organization": "한국식품산업클러스터진흥원",
+    "title": "한국식품산업클러스터진흥원 2025년 제1차 직원 채용 공고",
+    "startDate": "2025-01-23",
+    "deadline": "2025-02-06",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.foodpolis.kr/web/Board/3623/detailView.do?pageIndex=1&menu=2307",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287550,
+    "organization": "한국도로공사",
+    "title": "2025년 한국도로공사 정비직(8급) 인재영입 공고 [일반전형]",
+    "startDate": "2025-06-24",
+    "deadline": "2025-07-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.ex.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287519,
+    "organization": "한국특허전략개발원",
+    "title": "[제2025-05호] 한국특허전략개발원 정규직 및 무기계약직 직원 채용 공고(일반직6급 및 전문직“가”급)",
+    "startDate": "2025-06-23",
+    "deadline": "2025-07-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kista.recruiter.co.kr/career/jobs/72371",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 287518,
+    "organization": "그랜드코리아레저(주)",
+    "title": "25년도 GKL 신규채용_신입 일반전형 및 장애인제한경쟁",
+    "startDate": "2025-06-24",
+    "deadline": "2025-07-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 287495,
+    "organization": "주택관리공단(주)",
+    "title": "체험형 인턴 채용공고(주택관리공단 광주전남지사)",
+    "startDate": "2025-06-23",
+    "deadline": "2025-07-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287439,
+    "organization": "동남권원자력의학원",
+    "title": "[직원채용] 정규직 기술직(시설장비팀(기계)) 공개채용(재공고)",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.dirams.re.kr/kor/Recruit/list.do?mCode=MN0157",
+    "education": [
+      "대졸(2~3년)"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287422,
+    "organization": "한국도로공사",
+    "title": "2025년 한국도로공사 신입(인턴)사원 인재영입 공고",
+    "startDate": "2025-06-19",
+    "deadline": "2025-07-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.ex.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 287415,
+    "organization": "한국소방산업기술원",
+    "title": "2025년 제2차 한국소방산업기술원 체험형 청년인턴 채용 공고",
+    "startDate": "2025-06-19",
+    "deadline": "2025-07-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kfi.or.kr/portal/bbs/B0000037/view.do?nttId=53924&menuNo=500065&pageIndex=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 287398,
+    "organization": "한국식품산업클러스터진흥원",
+    "title": "한국식품산업클러스터진흥원 2025년 제4차 직원 채용 공고",
+    "startDate": "2025-06-19",
+    "deadline": "2025-07-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.foodpolis.kr/web/Board/3766/detailView.do?pageIndex=1&menu=2307",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287343,
+    "organization": "새만금개발공사",
+    "title": "2025년 새만금개발공사 수시채용",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://sdco.applyin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 287322,
+    "organization": "한국전력공사",
+    "title": "2025년도 NDIS데이터관리원 채용공고",
+    "startDate": "2025-06-18",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://recruit.kepco.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 287288,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제3차 한국교통안전공단 서울본부 기간제근로자 채용공고",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 287282,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제3차 한국교통안전공단 경기북부본부 기간제근로자 채용공고",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
     ]
   },
   {
@@ -12976,6 +15431,173 @@
     ]
   },
   {
+    "id": 287242,
+    "organization": "한국과학기술기획평가원",
+    "title": "제2025-2회 한국과학기술기획평가원 정규직 공개채용",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kistep.re.kr/board.es?mid=a10405020000&bid=0026&list_no=94249&act=view",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 287240,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제3차 한국교통안전공단 인천본부 기간제근로자 채용공고(통합 3차)",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287238,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 광주전남본부 2025년 제3차 기간제근로자 채용(통합)",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287235,
+    "organization": "한국중부발전(주)",
+    "title": "2025년도 제2차 4직급 신입직원 채용공고",
+    "startDate": "2025-06-18",
+    "deadline": "2025-07-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.komipo.co.kr/",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 287225,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 전북본부 3차 기간제근로차 통합채용 공고",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287204,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 경기남부본부 2025년 제3차 기간제근로차 통합채용 공고",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287198,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 자율주행본부 2025년 제3차 기간제근로자 채용",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287177,
+    "organization": "한국해양조사협회",
+    "title": "한국해양조사협회 2025년 제2차 직원 공개 채용 공고(일반직)",
+    "startDate": "2025-06-16",
+    "deadline": "2025-07-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khra.kr/site/ko/ex/bbs/View.do?cbIdx=16&bcIdx=39164",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 287174,
+    "organization": "한국교통안전공단",
+    "title": "2025년 제3차 한국교통안전공단 대구경북본부 기간제근로자 채용공고",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa1.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
     "id": 287163,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 경남지사)",
@@ -12992,6 +15614,40 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 287152,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 대전세종충남본부 2025년 제3차 기간제 근로자 채용(통합3차)",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 287136,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 울산본부 2025년 제3차 기간제 근로자 채용(통합3차)",
+    "startDate": "2025-06-17",
+    "deadline": "2025-07-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://kotsa1.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
     ]
   },
   {
@@ -13182,6 +15838,255 @@
     ]
   },
   {
+    "id": 286671,
+    "organization": "항공안전기술원",
+    "title": "2025년 2차 항공안전기술원 직원 채용 공고(기간제근로자, 체험형 청년인턴)",
+    "startDate": "2025-05-30",
+    "deadline": "2025-06-15",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://bit.ly/451B5nU",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 286670,
+    "organization": "항공안전기술원",
+    "title": "2025년 2차 항공안전기술원 직원 채용 공고(정규직, 무기계약직)",
+    "startDate": "2025-05-30",
+    "deadline": "2025-06-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://bit.ly/451B5nU",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 286621,
+    "organization": "한국지역난방공사",
+    "title": "2025년 한국지역난방공사 신입직원 채용 공고",
+    "startDate": "2025-05-30",
+    "deadline": "2025-06-14",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://kdhc.kirbs.re.kr/recruit",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 286598,
+    "organization": "해양환경공단",
+    "title": "2025년 상반기 해양환경공단 기술직 채용 공고",
+    "startDate": "2025-05-29",
+    "deadline": "2025-06-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koem.or.kr/site/insa/ex/board/View.do?cbIdx=478&bcIdx=34414",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 286597,
+    "organization": "해양환경공단",
+    "title": "2025년 상반기 해양환경공단 채용형 청년인턴(일반직) 채용공고",
+    "startDate": "2025-05-29",
+    "deadline": "2025-06-13",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://www.koem.or.kr/site/insa/ex/board/View.do?cbIdx=478&bcIdx=34413",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 286581,
+    "organization": "한국장애인고용공단",
+    "title": "2025년 상반기 한국장애인고용공단 직원 채용",
+    "startDate": "2025-05-29",
+    "deadline": "2025-06-13",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://kead.careerlink.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 286522,
+    "organization": "한국의료기기안전정보원",
+    "title": "2025년 상반기 정보원 정규직 및 기간제 근로자 채용공고",
+    "startDate": "2025-05-28",
+    "deadline": "2025-06-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nids25.recruiton.kr/recruit/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 286487,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2025-05-28",
+    "deadline": "2025-06-04",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 286436,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-05-27",
+    "deadline": "2025-06-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 286432,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 서울지사)",
+    "startDate": "2025-05-27",
+    "deadline": "2025-06-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 286429,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
+    "startDate": "2025-05-27",
+    "deadline": "2025-06-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 286403,
+    "organization": "동남권원자력의학원",
+    "title": "[직원채용] 정규직 기술직(건축) 공개채용",
+    "startDate": "2025-05-27",
+    "deadline": "2025-06-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.dirams.re.kr/kor/Recruit/list.do?mCode=MN0157",
+    "education": [
+      "대졸(2~3년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 286368,
+    "organization": "한국서부발전(주)",
+    "title": "2025년도 상반기 4직급 신입사원 모집공고",
+    "startDate": "2025-04-22",
+    "deadline": "2025-05-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://iwest.machuda.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 286212,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
@@ -13198,6 +16103,24 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 286148,
+    "organization": "한국보훈복지의료공단",
+    "title": "[중앙보훈병원] 2025년 상반기 정규직 직원 공개채용",
+    "startDate": "2025-05-20",
+    "deadline": "2025-06-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://seoul.bohun.or.kr/010intro/05_body_view.php?left=1&postidx=64047&boardid=cbid2&page=1&opt=&keyword=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
     ]
   },
   {
@@ -13220,6 +16143,179 @@
     ]
   },
   {
+    "id": 286135,
+    "organization": "한전KDN",
+    "title": "2025년 한전KDN 국가보훈대상자 채용공고",
+    "startDate": "2025-05-20",
+    "deadline": "2025-06-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.kdn.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 286132,
+    "organization": "한전KDN",
+    "title": "2025년 한전KDN 신입사원 채용공고",
+    "startDate": "2025-05-20",
+    "deadline": "2025-06-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.kdn.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 286119,
+    "organization": "국립생태원",
+    "title": "2025년 국립생태원 멸종위기종복원센터 제1차 공무직(운영직) 신규직원 채용 공고",
+    "startDate": "2025-05-21",
+    "deadline": "2025-06-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nie.fairy.im/announcement/detail/2",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 286082,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 사회형평 체험형 인턴(자립준비청년) 채용공고",
+    "startDate": "2025-05-19",
+    "deadline": "2025-06-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 286081,
+    "organization": "한국수자원공사",
+    "title": "2025년 하반기 체험형 인턴 채용공고",
+    "startDate": "2025-05-19",
+    "deadline": "2025-06-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 286066,
+    "organization": "한국환경보전원",
+    "title": "2025년 한국환경보전원 상반기 정규직 채용 공고",
+    "startDate": "2025-05-19",
+    "deadline": "2025-06-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keci.or.kr/common/bbs/selectBbs.do?bbs_code=A1003&bbs_seq=7676&sch_sort_col=&sch_sort=&sch_type=&row_per_page=&sch_text=&currentPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 286054,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 부산울산지사)",
+    "startDate": "2025-05-19",
+    "deadline": "2025-06-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 286021,
+    "organization": "국립낙동강생물자원관",
+    "title": "국립낙동강생물자원관 2025년 제2차 기간제근로자(청년인턴 등) 채용 공고",
+    "startDate": "2025-05-19",
+    "deadline": "2025-06-02",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nnibr.ai-recruit.kr/",
+    "education": [
+      "학력무관",
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 286009,
+    "organization": "한국교통안전공단",
+    "title": "2025년 한국교통안전공단 상반기 정규직 직원 채용",
+    "startDate": "2025-03-24",
+    "deadline": "2025-04-08",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "http://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
     "id": 285931,
     "organization": "인천국제공항공사",
     "title": "인천국제공항공사 2025년 체험형 인턴 채용 공고",
@@ -13236,6 +16332,23 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 285929,
+    "organization": "한국해양교통안전공단",
+    "title": "2025년 제1차 청년인턴(체험형) 채용",
+    "startDate": "2025-04-23",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://komsa.plusrecruit.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
     ]
   },
   {
@@ -13682,6 +16795,481 @@
       "대졸(4년)",
       "석사",
       "박사"
+    ]
+  },
+  {
+    "id": 285510,
+    "organization": "인천항만공사",
+    "title": "2025년 인천항만공사 체험형 청년인턴 채용공고",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ipa.incruit.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 285426,
+    "organization": "한국수자원조사기술원",
+    "title": "2025년 제3차 공개채용(계약직 및 체험형 청년인턴) 공고",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kihs.recruiter.co.kr/",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 285398,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 285397,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 인천지사)",
+    "startDate": "2025-04-30",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.kohom.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 285149,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 경남지사)",
+    "startDate": "2025-04-28",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 285104,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
+    "startDate": "2025-04-28",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 285103,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대전충남지사)",
+    "startDate": "2025-04-28",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 285085,
+    "organization": "한국자산관리공사",
+    "title": "2025년도 한국자산관리공사 신입직원 채용공고",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kamco.saramin.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 285083,
+    "organization": "한국도로교통공단",
+    "title": "2025년도 도로교통공단 NCS기반 신규직원 공개채용 공고",
+    "startDate": "2025-04-28",
+    "deadline": "2025-05-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koroad.or.kr/main/recruit/recruitment_list.do",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 285045,
+    "organization": "한국상하수도협회",
+    "title": "2025년 한국상하수도협회 체험형 청년인턴 채용공고",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwwa.or.kr/kr/board/notify_27/boardView.do?bbsIdx=15510",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 285031,
+    "organization": "코레일테크(주)",
+    "title": "2025년 제1차 일반직(경력직 및 채용형인턴) 채용공고",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "https://korailtech.machuda.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "건설"
+    ]
+  },
+  {
+    "id": 285028,
+    "organization": "한국석유공사",
+    "title": "2025년 한국석유공사 정규직(8급 고졸수준) 채용 공고",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://knoc.recruitlab.co.kr/",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 285027,
+    "organization": "한국석유공사",
+    "title": "2025년 한국석유공사 정규직(6급 대졸수준) 채용 공고",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://knoc.recruitlab.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 285014,
+    "organization": "한국과학기술기획평가원",
+    "title": "2025년 한국과학기술기획평가원 체험형 청년인턴 공개채용",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kistep2025.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 285012,
+    "organization": "국가유산진흥원",
+    "title": "2025년 국가유산진흥원 상반기 직원 채용",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-08",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://www.kh.or.kr/brd/board/721/L/CATEGORY/719/menu/377?brdType=R&thisPage=1&bbIdx=117876&searchField=titlecontent&searchText=#none",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 285004,
+    "organization": "한국세라믹기술원",
+    "title": "한국세라믹기술원 2025년도 제2분기 채용 공고(체험형 인턴)",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-12",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kicet.re.kr/00020/00117/00253.web?gcode=1024&idx=11505&amode=view&",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 285000,
+    "organization": "한국세라믹기술원",
+    "title": "한국세라믹기술원 2025년도 제2분기 채용 공고(정규직)",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kicet.re.kr/00020/00117/00253.web?gcode=1024&idx=11502&amode=view&",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 284999,
+    "organization": "대구경북첨단의료산업진흥재단",
+    "title": "2025 제1차 대구경북첨단의료산업진흥재단 직원 채용공고(연구직, 일반직)",
+    "startDate": "2025-04-25",
+    "deadline": "2025-05-12",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kmedihub.recruiter.co.kr/career/home",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 284981,
+    "organization": "한전KDN",
+    "title": "2025년도 공개모집형 청년인턴 채용공고",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.kdn.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 284973,
+    "organization": "한전KPS(주)",
+    "title": "[한전KPS(주)]2025년도 상반기 별정직 채용공고",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kps.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 284971,
+    "organization": "한전KPS(주)",
+    "title": "[한전KPS(주)]2025년도 상반기 신입사원 채용공고",
+    "startDate": "2025-04-24",
+    "deadline": "2025-05-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kps.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 284942,
+    "organization": "부산항만공사",
+    "title": "부산항만공사 체험형 청년인턴 채용 공고",
+    "startDate": "2025-04-23",
+    "deadline": "2025-05-08",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.busanpa.com/kor/Board.do?mode=view&mCode=MN1628&idx=33590",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 284937,
+    "organization": "한국석유관리원",
+    "title": "2025년 한국석유관리원 체험형 청년인턴 채용 공고",
+    "startDate": "2025-04-28",
+    "deadline": "2025-05-13",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kpetro.or.kr/lay1/bbs/S1T91C685/F/72/view.do?article_seq=14422&cpage=1&rows=10&condition=&keyword=&show=&cat=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 284918,
+    "organization": "한국승강기안전공단",
+    "title": "한국승강기안전공단 2025년 채용형 인턴(기술·행정)채용 공고",
+    "startDate": "2025-04-23",
+    "deadline": "2025-05-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://home.koelsa.or.kr/portal/bbs/view.do?mId=0404020000&bIdx=14316&ptIdx=158",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 284916,
+    "organization": "한전원자력연료주식회사",
+    "title": "2025년도 상반기 한전원자력연료 체험형 청년인턴 채용 공고",
+    "startDate": "2025-02-27",
+    "deadline": "2025-03-14",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://recruit.incruit.com/knfcinsa",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "화학",
+      "건설"
     ]
   },
   {
@@ -14445,6 +18033,370 @@
     ]
   },
   {
+    "id": 283993,
+    "organization": "한국장애인개발원",
+    "title": "[제2025-09호] 한국장애인개발원 2025년 제1차 직원 정기채용 공고",
+    "startDate": "2025-02-19",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koddi.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283948,
+    "organization": "한국로봇산업진흥원",
+    "title": "2025년 제2차 한국로봇산업진흥원 신규직원 채용",
+    "startDate": "2025-03-31",
+    "deadline": "2025-04-15",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kiria2025.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 283914,
+    "organization": "한국보훈복지의료공단",
+    "title": "[대구보훈병원] 정규직(기술직_전기, 기능직_기계, 기능직_간호조무사) 공개채용",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://bohun.fairyhr.com/announcement",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 283909,
+    "organization": "한국자산관리공사",
+    "title": "2025년도 한국자산관리공사 장애인 단기계약직 채용",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kamco.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283907,
+    "organization": "한국자산관리공사",
+    "title": "2025년도 한국자산관리공사 체험형 인턴(1차) 채용공고",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kamco.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283891,
+    "organization": "국민연금공단",
+    "title": "2025년도 신입직원 공개채용 공고",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nps.or.kr/jsppage/news/hr_news/hr_news_01.jsp",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 283881,
+    "organization": "한국가스안전공사",
+    "title": "2025년 상반기 한국가스안전공사 정규직(채용형인턴) 채용 공고",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-14",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴"
+    ],
+    "url": "http://kgs.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "화학"
+    ]
+  },
+  {
+    "id": 283850,
+    "organization": "국토안전관리원",
+    "title": "2025년도 국토안전관리원 체험형 청년인턴 및 위촉직 채용 공고",
+    "startDate": "2025-02-24",
+    "deadline": "2025-03-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=296&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283796,
+    "organization": "한국남부발전(주)",
+    "title": "한국남부발전(주) 2025년 상반기 신입사원 및 전문경력직, 별정직 채용공고",
+    "startDate": "2025-03-28",
+    "deadline": "2025-04-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kospo1.saramin.co.kr",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 283730,
+    "organization": "한국보훈복지의료공단",
+    "title": "[남양주보훈요양원] 2025년 제1차 복지기능직(시설) 채용 공고",
+    "startDate": "2025-03-26",
+    "deadline": "2025-04-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.bohun.or.kr/060notice/notice03_view.php?postidx=63383&boardid=cbid2",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 283729,
+    "organization": "전쟁기념사업회",
+    "title": "전쟁기념사업회 2025-1차 직원 채용 공고",
+    "startDate": "2025-02-22",
+    "deadline": "2025-03-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.warmemo.or.kr/",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 283721,
+    "organization": "한국소비자원",
+    "title": "2025년 한국소비자원 제1차 신입 및 경력직원 채용 공고",
+    "startDate": "2025-03-25",
+    "deadline": "2025-04-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kca.go.kr/kca/sub.do?menukey=5113&mode=view&no=1003839728",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 283691,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-03-25",
+    "deadline": "2025-04-01",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 283690,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-03-25",
+    "deadline": "2025-04-01",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 283664,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 상반기 신입사원(장애인) 채용공고",
+    "startDate": "2025-03-24",
+    "deadline": "2025-04-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kepco-enc.scout.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 283663,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 상반기 신입사원(대졸수준) 채용공고",
+    "startDate": "2025-03-24",
+    "deadline": "2025-04-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kepco-enc.scout.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 283592,
+    "organization": "한국전력공사",
+    "title": "2025년도 상반기 전기원 채용형인턴 채용공고",
+    "startDate": "2025-03-21",
+    "deadline": "2025-04-04",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "http://recruit.kepco.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 283547,
+    "organization": "서울올림픽기념국민체육진흥공단",
+    "title": "2025년 체험형 청년인턴(사무, 전산, 건축, 식음) 채용 공고",
+    "startDate": "2025-03-20",
+    "deadline": "2025-04-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kspo.or.kr/kspo/singl/empmn/view.do?empmnId=672&menuNo=200186&pageIndex=1",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283524,
+    "organization": "한국중부발전(주)",
+    "title": "2025년도 2차 체험형 인턴 채용공고",
+    "startDate": "2025-03-25",
+    "deadline": "2025-04-09",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.komipo.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 283502,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
@@ -14480,6 +18432,78 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 283498,
+    "organization": "(재)우체국시설관리단",
+    "title": "(재)우체국시설관리단 (본사)일반계약직(육아휴직 대체), 청년인턴(체험형), 청년인턴(체험형-장애인) 채용 공고",
+    "startDate": "2025-03-19",
+    "deadline": "2025-04-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.poma.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283463,
+    "organization": "대구경북첨단의료산업진흥재단",
+    "title": "대구경북첨단의료산업진흥재단 2025년 2차 정원외 계약직원 채용 연장공고",
+    "startDate": "2025-03-19",
+    "deadline": "2025-04-03",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://www.kmedihub.re.kr",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 283457,
+    "organization": "한국연구재단",
+    "title": "2025년도 제1차 한국연구재단 직원 채용 공고(연구직)",
+    "startDate": "2025-03-18",
+    "deadline": "2025-04-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.nrf.re.kr/cms/board/general/view?menu_no=54&page=1&nts_no=238095&search_type=NTS_TITLE&search_keyword=%EC%A0%95%EA%B7%9C%EC%A7%81",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 283396,
+    "organization": "한국항로표지기술원",
+    "title": "한국항로표지기술원 연구직 6급 채용 공고",
+    "startDate": "2025-03-17",
+    "deadline": "2025-04-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://katon.fairyhr.com/",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "전기·전자"
     ]
   },
   {
@@ -14810,6 +18834,25 @@
     ]
   },
   {
+    "id": 282836,
+    "organization": "국가과학기술인력개발원",
+    "title": "[국가과학기술인력개발원] 2025년 제1회 정규직 및 위촉직 채용",
+    "startDate": "2025-01-23",
+    "deadline": "2025-02-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kird.recruiter.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
     "id": 282833,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
@@ -14907,6 +18950,47 @@
     ]
   },
   {
+    "id": 282709,
+    "organization": "한국해양조사협회",
+    "title": "한국해양조사협회 2025년 제1차 직원 공개 채용 공고(일반직)",
+    "startDate": "2025-02-28",
+    "deadline": "2025-03-15",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.khra.kr/site/ko/ex/bbs/View.do?cbIdx=16&bcIdx=39043",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282702,
+    "organization": "한국전력공사",
+    "title": "2025년도 상반기 대졸수준 채용공고",
+    "startDate": "2025-02-28",
+    "deadline": "2025-03-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://recruit.kepco.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
     "id": 282664,
     "organization": "한국수력원자력(주)",
     "title": "2025년도 제1차 경력사원(연구원, 전문원, 경력직원) 선발",
@@ -14953,6 +19037,279 @@
     ]
   },
   {
+    "id": 282596,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-02-27",
+    "deadline": "2025-03-06",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 282570,
+    "organization": "한국해양교통안전공단",
+    "title": "2025년도 제2차 신규직원(정규직 및 공무직, 계약직) 채용",
+    "startDate": "2025-02-27",
+    "deadline": "2025-03-14",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://komsa.plusrecruit.co.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 282524,
+    "organization": "한국수자원조사기술원",
+    "title": "2025년 제2차 공개채용(정규직) 공고",
+    "startDate": "2025-02-27",
+    "deadline": "2025-03-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kihs.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282513,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 경기남부지사)",
+    "startDate": "2025-02-26",
+    "deadline": "2025-03-06",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 282511,
+    "organization": "한국원자력통제기술원",
+    "title": "2025년 제1차 한국원자력통제기술원 연수직(인턴, 박사후연수생) 채용",
+    "startDate": "2025-02-26",
+    "deadline": "2025-03-12",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kinac.recruiter.co.kr/app/jobnotice/list",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 282494,
+    "organization": "(재)일제강제동원피해자지원재단",
+    "title": "(재)일제강제동원피해자지원재단 2025년 제1차 신규직원 채용 공고",
+    "startDate": "2025-02-26",
+    "deadline": "2025-03-19",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://fomo.or.kr/kor/article/ATCL6844faa99",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282492,
+    "organization": "대한적십자사",
+    "title": "서울적십자병원 직원(정규직 기술원, 정규직 간호조무사, 계약직 초단시간 간호사(내시경실, 병동)) 신규채용 공고",
+    "startDate": "2025-02-25",
+    "deadline": "2025-03-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.redcross.or.kr/recruit",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 282474,
+    "organization": "한국산림복지진흥원",
+    "title": "2025년도 상반기 한국산림복지진흥원 정규직(4급, 5급, 6급) 채용 공고",
+    "startDate": "2025-02-25",
+    "deadline": "2025-03-17",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.fowi.or.kr/user/bbs/bbsView.do?bbsManageId=22&bbsId=7680",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 282401,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2025-02-24",
+    "deadline": "2025-03-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 282400,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2025-02-24",
+    "deadline": "2025-03-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 282398,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 인천지사)",
+    "startDate": "2025-02-24",
+    "deadline": "2025-03-04",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 282392,
+    "organization": "한국지역난방공사",
+    "title": "2025년 한국지역난방공사 체험형 인턴 선발 공고",
+    "startDate": "2025-02-24",
+    "deadline": "2025-03-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kdhc.cairos.co.kr/kdhc/1321",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 282298,
+    "organization": "국민건강보험공단",
+    "title": "2025년도 제1차 국민건강보험공단 전문인력 채용 공고",
+    "startDate": "2025-02-20",
+    "deadline": "2025-03-06",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nhis.applyin.co.kr",
+    "education": [
+      "학력무관",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 282297,
+    "organization": "한국수자원공사",
+    "title": "2025년 상반기 체험형 인턴(단기형) 채용공고",
+    "startDate": "2025-02-20",
+    "deadline": "2025-03-06",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kwater.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 282272,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 충북지사)",
@@ -14969,6 +19326,43 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 282238,
+    "organization": "한국해외인프라도시개발지원공사",
+    "title": "2025년 한국해외인프라도시개발지원공사(KIND) 직원(정규직, 계약직, 청년인턴) 채용공고",
+    "startDate": "2025-02-19",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "https://kind.careerlink.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282237,
+    "organization": "대한장애인체육회",
+    "title": "2025년 대한장애인체육회 제1차 채용",
+    "startDate": "2025-02-19",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.koreanpc.kr/bbs/data/view.do?pageIndex=1&SC_KEY=&SC_KEYWORD=&bbs_mst_idx=BM0000000024&menu_idx=94&tabCnt=&per_menu_idx=&submenu_idx=&data_idx=BD0000012978&memberAuth=Y&search_cate_idx=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
     ]
   },
   {
@@ -15008,6 +19402,112 @@
     ]
   },
   {
+    "id": 282195,
+    "organization": "한국상하수도협회",
+    "title": "2025년 한국상하수도협회 제1차 신규직원(정규직/계약직) 채용공고",
+    "startDate": "2025-02-19",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.kwwa.or.kr/kr/board/notify_20/boardView.do?bbsIdx=15358",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282169,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 인천본부 기간제근로자(청년인턴) 통합1차 채용공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282166,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 모빌리티교통안전본부 모빌리티연구처 기간제근로자(청년인턴, 위촉연구원6급)채용(통합1차)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282162,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 자율주행본부 기간제근로자 채용 공고(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282145,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 미래차연구처 기간제근로자 채용 공고(2025-1)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282142,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 서울본부 기간제근로자(청년인턴 및 실무원) 채용 공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
     "id": 282139,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 경기북부지사)",
@@ -15024,6 +19524,453 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 282138,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 경기북부본부 기간제근로자(청년인턴,실무원) 통합1차 채용공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282131,
+    "organization": "한국장애인고용공단",
+    "title": "[한국장애인고용공단 보조공학센터] 체험형 청년인턴(기간제 근로자) 채용공고",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-07",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kead.or.kr/bbsDept/deptgongji/bbsDeptView.do?pageIndex=1&bbsCode=deptgongji&bbsCnId=205460&bbsNm=%EB%B6%80%EC%84%9C+%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD&menuId=MENU0820&searchBranchId=B06&searchStationId=E000&searchCondition=sjcn&searchKeyword",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282127,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 부산본부 기간제근로자(청년인턴) 채용 공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282126,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 대구경북본부 2025년 1차 기간제근로자(청년인턴) 통합채용 공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282123,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 부품연구처 기간제근로자 채용 공고(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282120,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 제주본부 기간제근로자 채용(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282117,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 모빌리티교통안전본부 자격교육처 기간제근로자(청년인턴, 위촉연구원6급) 채용(통합1차)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282115,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 충북본부 2025년 제1차 기간제근로자 채용 공고(통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282114,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 전북본부 기간제근로자 채용 공고(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282113,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 경기남부본부 기간제근로자 채용 공고(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282106,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 경남본부 기간제근로자 채용 공고(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282103,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 친환경자동차인증센터 기간제근로자 채용 공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282097,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 울산본부 기간제근로자 채용 공고(2025년 제1차 통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282096,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 모빌리티교통안전본부 모빌리티지원센터 기간제근로자(청년인턴, 위촉연구원6급)채용(통합 1차)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "건설"
+    ]
+  },
+  {
+    "id": 282094,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 자동차인증처 기간제근로자 채용(2025-1)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282086,
+    "organization": "한국의약품안전관리원",
+    "title": "한국의약품안전관리원 2025년 1차 직원 채용(정규직, 무기계약직, 기간제계약직, 청년인턴)",
+    "startDate": "2025-02-17",
+    "deadline": "2025-03-03",
+    "hireTypes": [
+      "정규직",
+      "체험형 인턴"
+    ],
+    "url": "http://recruit.incruit.com/drugsafe",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 282077,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 결함조사1처 청년인턴 채용 공고(통합 1차)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282074,
+    "organization": "한국보훈복지의료공단",
+    "title": "[보훈교육연구원] 2025년 보훈교육연구원 일반기능직(시설) 채용공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://bohunedu.or.kr:8443/service/main/initAction.action?url=/service/board/initAction.action&gate=site10&menuNo=site1030&params=cseq:41",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282048,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 자립준비청년 체험형 인턴 채용공고",
+    "startDate": "2025-02-17",
+    "deadline": "2025-03-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kepcoenc.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 282047,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 장애인 체험형 인턴 채용공고",
+    "startDate": "2025-02-17",
+    "deadline": "2025-03-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kepcoenc.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 282042,
+    "organization": "한국전력기술주식회사",
+    "title": "2025년도 체험형 청년 인턴 채용공고",
+    "startDate": "2025-02-17",
+    "deadline": "2025-03-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kepcoenc.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 282027,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 광주전남본부 2025년 제1차 기간제근로자 채용(통합)",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "http://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282024,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 대전세종충남본부 2025년 제 1차 기간제근로자 통합 채용공고",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 282013,
+    "organization": "한국수력원자력(주)",
+    "title": "2025년도 제1차 체험형 청년인턴 선발",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.khnp.co.kr/recruit",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 281980,
+    "organization": "한국교통안전공단",
+    "title": "한국교통안전공단 자동차안전연구원 안전연구처 기간제근로자(위촉6급, 청년인턴) 1차 채용",
+    "startDate": "2025-02-18",
+    "deadline": "2025-03-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotsa.career.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "기계"
     ]
   },
   {
@@ -15157,6 +20104,28 @@
     ]
   },
   {
+    "id": 281447,
+    "organization": "한국수목원정원관리원",
+    "title": "한국수목원정원관리원 2025년 제1차 신규직원 채용 공고",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.koagi.or.kr/contents/dynamicDetail?menuId=M0008&upMenuId=M0007&s0&postNo=4437",
+    "education": [
+      "학력무관",
+      "고졸",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
     "id": 281410,
     "organization": "부산항만공사",
     "title": "부산항만공사 정규직 신입사원 채용 공고",
@@ -15195,6 +20164,153 @@
     ]
   },
   {
+    "id": 281192,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 경기북부지사)",
+    "startDate": "2025-01-31",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 281166,
+    "organization": "한국세라믹기술원",
+    "title": "한국세라믹기술원 2025년도 제1분기 채용 공고(체험형 인턴)",
+    "startDate": "2025-01-25",
+    "deadline": "2025-02-12",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kicet.re.kr/00020/00117/00253.web?gcode=1024&idx=11351&amode=view&",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
+    "id": 281122,
+    "organization": "한국전력거래소",
+    "title": "2025년도 상반기 전력거래소 공개채용(일반직_전문경력직)",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kpx.saramin.co.kr",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 281120,
+    "organization": "한국전력거래소",
+    "title": "2025년도 상반기 전력거래소 공개채용(일반직_신입직)",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://kpx.saramin.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 281119,
+    "organization": "대한적십자사",
+    "title": "서울적십자병원 직원(정규직 기술원, 계약직 기능직(장애인제한경쟁), 휴직대체 내과전담간호사, 계약직 초단시간 간호사) 신규채용 공고",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.redcross.or.kr/recruit",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 281073,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 광주전남지사)",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 280985,
+    "organization": "한국환경보전원",
+    "title": "2024년 한국환경보전원 하반기 정규직 채용 공고",
+    "startDate": "2024-12-27",
+    "deadline": "2025-01-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keci.or.kr/common/bbs/selectBbs.do?bbs_code=A1003&bbs_seq=7448&sch_sort_col=&sch_sort=&sch_type=&row_per_page=&sch_text=&currentPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "화학"
+    ]
+  },
+  {
+    "id": 280977,
+    "organization": "한국남동발전(주)",
+    "title": "2025년 한국남동발전(주) 상반기 신입 및 경력사원 채용 공고",
+    "startDate": "2025-01-23",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://koenergy.saramin.co.kr/service/koenergy/3349/applicant/apply/recruit_default.asp",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학"
+    ]
+  },
+  {
     "id": 280916,
     "organization": "한국보훈복지의료공단",
     "title": "[대구보훈병원] 정규직(기술직,업무지원직), 계약직(보건직,기능직,업무지원직)  공개채용 공고",
@@ -15209,6 +20325,44 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 280875,
+    "organization": "한국에너지공단",
+    "title": "한국에너지공단 청년인턴(체험형) 채용 공고",
+    "startDate": "2025-01-24",
+    "deadline": "2025-02-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.energy.or.kr/front/board/etc/jobList.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 280792,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2025-01-21",
+    "deadline": "2025-02-05",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
     ]
   },
   {
@@ -15245,6 +20399,63 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 280721,
+    "organization": "한국조폐공사",
+    "title": "2025년도 한국조폐공사 신입직원(채용형인턴) 채용공고",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "https://www.komsco.com/kor/88/recruitment/183?pageIndex=1&searchCondition=&searchKeyword=",
+    "education": [
+      "학력무관",
+      "고졸"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 280718,
+    "organization": "(재)우체국금융개발원",
+    "title": "우체국금융개발원 2025년 제1차 공개채용",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "http://www.posid.or.kr",
+    "education": [
+      "학력무관",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 280714,
+    "organization": "근로복지공단",
+    "title": "[근로복지공단] 기술기능직(기술_전기) 채용공고",
+    "startDate": "2025-01-20",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.comwel.or.kr/recruit/hp/main.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
     ]
   },
   {
@@ -15632,6 +20843,180 @@
     ]
   },
   {
+    "id": 279982,
+    "organization": "한국원자력통제기술원",
+    "title": "2025년도 한국원자력통제기술원 정규직 채용",
+    "startDate": "2025-01-02",
+    "deadline": "2025-02-03",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kinac.recruiter.co.kr",
+    "education": [
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 279947,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2024-12-31",
+    "deadline": "2025-01-15",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 279946,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2024-12-31",
+    "deadline": "2025-01-15",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 279941,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
+    "startDate": "2024-12-31",
+    "deadline": "2025-01-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 279940,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 광주전남지사)",
+    "startDate": "2024-12-31",
+    "deadline": "2025-01-07",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 279896,
+    "organization": "주택관리공단(주)",
+    "title": "채용형 인턴 채용공고(주택관리공단 대구경북지사)",
+    "startDate": "2024-12-30",
+    "deadline": "2025-01-06",
+    "hireTypes": [
+      "채용형 인턴"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설"
+    ]
+  },
+  {
+    "id": 279836,
+    "organization": "국립해양생물자원관",
+    "title": "국립해양생물자원관 2024년 제3차 신규직원(일반직, 공무직, 기간제) 제한경쟁 채용",
+    "startDate": "2024-12-27",
+    "deadline": "2025-01-13",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://dware.intojob.co.kr/main/mabik.jsp",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 279829,
+    "organization": "한국고용노동교육원",
+    "title": "2024년 한국고용노동교육원 3차 정규직(공무직(시설관리(기계), 미화)) 채용 공고",
+    "startDate": "2024-12-18",
+    "deadline": "2025-01-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.keli.kr/cmmn/cmmnNtt/post/selectDetailOpen.do?cmmnNttIdOpn=t5HuHlhA4fNiaKuwgFmOtPl9PVrffKXM&_paramMenuNo=910414",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 279814,
+    "organization": "한국토지주택공사",
+    "title": "2025년 한국토지주택공사(LH) 체험형 청년인턴 신규채용 공고",
+    "startDate": "2024-12-27",
+    "deadline": "2025-01-10",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036&act=view&list_no=722617&tag=&nPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
     "id": 279776,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 서울지사)",
@@ -15648,6 +21033,65 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 279724,
+    "organization": "한국국방연구원",
+    "title": "한국국방연구원 2025년도 정기 채용공고",
+    "startDate": "2024-12-23",
+    "deadline": "2025-01-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kida.plusrecruit.co.kr/",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 279663,
+    "organization": "재단법인 대한건설기계안전관리원",
+    "title": "대한건설기계안전관리원 제2024-05호 채용 공고",
+    "startDate": "2024-12-20",
+    "deadline": "2025-01-06",
+    "hireTypes": [
+      "정규직",
+      "채용형 인턴",
+      "체험형 인턴"
+    ],
+    "url": "https://www.kcesi.or.kr/user/bbs/BD_selectBbs.do?q_bbsCode=1023&q_bbscttSn=20241220093029792&q_estnColumn1=&q_estnColumn2=&q_estnColumn5=&q_searchVal=&q_currPage=1&q_sortName=&q_sortOrder=&",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 279597,
+    "organization": "선박해양플랜트연구소",
+    "title": "2024년 하반기 선박해양플랜트연구소 정규직 공개채용",
+    "startDate": "2024-12-18",
+    "deadline": "2025-01-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kriso.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "전기·전자",
+      "화학"
     ]
   },
   {
@@ -15687,6 +21131,61 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 279540,
+    "organization": "한국중부발전(주)",
+    "title": "2025년도 제1차 4직급 신입직원 채용공고",
+    "startDate": "2024-12-18",
+    "deadline": "2025-01-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.komipo.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "화학",
+      "건설"
+    ]
+  },
+  {
+    "id": 279536,
+    "organization": "대한적십자사",
+    "title": "서울적십자병원 정규직 직원(조리원, 기술원, 약사) 신규채용 공고",
+    "startDate": "2024-12-17",
+    "deadline": "2025-01-01",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.redcross.or.kr/recruit",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ]
+  },
+  {
+    "id": 279512,
+    "organization": "한국교육개발원",
+    "title": "2024년도 제4차 직원 채용 공고",
+    "startDate": "2024-12-17",
+    "deadline": "2025-01-02",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kedi.recruitment.kr",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "건설"
     ]
   },
   {
