@@ -1648,9 +1648,8 @@
       calendar.append(week, detail);
     }
 
-    // 기록이 시작되는 해와 달. 이보다 앞선 공고는 받지 않았어요
+    // 기록이 시작되는 해. 이보다 앞선 공고는 받지 않았어요
     const FIRST_YEAR = 2024;
-    const FIRST_YEAR_NOTE = "12월 기록만 있어요";
     // 한 해에 보여줄 최대 개수. 공고가 아주 많은 기관 때문에 화면이 너무 길어지지 않게
     const MAX_RECORDS = 10;
 
@@ -1672,6 +1671,9 @@
       button.setAttribute("aria-expanded", "false");
       const box = makeElement("div", "", "records");
       box.hidden = true;
+      // 첫해는 몇 월부터 기록이 있는지. 1월부터 있으면 1
+      const firstDate = jobs.map((other) => other.startDate).filter((date) => date >= `${FIRST_YEAR}-01-01`).sort()[0];
+      const firstMonth = Number(firstDate.slice(5, 7));
       // 최근 해부터, 한 해 안에서는 시작일 순서로
       const lastYear = Math.max(Number(getToday().slice(0, 4)), ...found.map((other) => Number(other.startDate.slice(0, 4))));
       for (let year = lastYear; year >= FIRST_YEAR; year -= 1) {
@@ -1679,8 +1681,8 @@
           .filter((other) => other.startDate.startsWith(`${year}-`))
           .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.id - b.id);
         const heading = makeElement("h4", `${year}년`);
-        if (year === FIRST_YEAR) {
-          heading.append(makeElement("span", FIRST_YEAR_NOTE));
+        if (year === FIRST_YEAR && firstMonth > 1) {
+          heading.append(makeElement("span", `${firstMonth}월부터 기록이 있어요`));
         }
         box.append(heading);
         if (records.length === 0) {
