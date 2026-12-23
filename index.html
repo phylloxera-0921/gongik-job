@@ -56,10 +56,10 @@
     /* 제목과 마지막 확인 시각 */
     header {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      padding: 10px 16px 2px;
+      gap: 6px;
+      padding: 10px 12px 2px 16px;
     }
 
     h1 {
@@ -71,10 +71,16 @@
       color: var(--text-soft);
     }
 
-    /* 진행 중 공고와 지난 공고를 바꾸는 버튼 */
-    #toggle-past {
+    /* 지난 공고와 채용 시기 화면을 여는 버튼 */
+    .screens {
+      display: flex;
+      flex: none;
+      gap: 6px;
+    }
+
+    .screens button {
       height: 44px;
-      padding: 0 14px;
+      padding: 0 9px;
       border-radius: 14px;
       background: var(--tab-background);
       color: var(--purple);
@@ -174,7 +180,7 @@
       font-weight: 700;
     }
 
-    /* 지난 공고의 기관명 검색 */
+    /* 지난 공고와 채용 시기의 기관명 검색 */
     #search {
       display: block;
       width: calc(100% - 24px);
@@ -326,6 +332,94 @@
       background: #ffe6cd;
       color: #7c2d12;
     }
+
+    /* 채용 시기: 색과 숫자 설명 */
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin: 0 16px 8px;
+    }
+
+    .legend p {
+      width: 100%;
+      color: var(--text-soft);
+    }
+
+    /* 채용 시기 표: 기관 이름 아래에 1~12월 칸 */
+    #season-table {
+      width: calc(100% - 24px);
+      margin: 0 12px;
+      border-spacing: 0;
+      table-layout: fixed;
+    }
+
+    #season-table thead th {
+      position: sticky;
+      top: 0;
+      height: 28px;
+      background: var(--background);
+      color: var(--text-soft);
+      font-size: 12px;
+      letter-spacing: -0.8px;
+      white-space: nowrap;
+    }
+
+    .season-name {
+      padding: 10px 4px 4px;
+      font-size: 15px;
+      text-align: left;
+    }
+
+    .season-cell {
+      height: 44px;
+      border: 1px solid var(--background);
+      border-radius: 8px;
+      background: #ffffff;
+      vertical-align: top;
+    }
+
+    .season-cell button {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      width: 100%;
+      min-height: 42px;
+      padding: 2px 1px;
+      border-radius: 7px;
+    }
+
+    .season-cell button[aria-expanded="true"] {
+      outline: 2px solid var(--purple);
+    }
+
+    /* 연도 표시 (고용형태 배지와 같은 색) */
+    .year {
+      display: block;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 18px;
+      text-align: center;
+    }
+
+    .legend .year {
+      padding: 0 8px;
+    }
+
+    .year-career {
+      background: #ddd8ea;
+      color: #453d5c;
+    }
+
+    .season-jobs {
+      padding: 4px 0;
+    }
+
+    .season-jobs h3 {
+      padding: 6px 4px;
+      font-size: 14px;
+    }
   </style>
 </head>
 <body>
@@ -334,7 +428,10 @@
       <h1>공기업 채용 공고</h1>
       <p id="checked"></p>
     </div>
-    <button type="button" id="toggle-past">지난 공고</button>
+    <div class="screens">
+      <button type="button" id="toggle-past">지난 공고</button>
+      <button type="button" id="toggle-season">채용 시기</button>
+    </div>
   </header>
   <p id="stale-notice" class="notice" hidden>갱신이 멈춘 것 같아요</p>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
@@ -356,9 +453,21 @@
     </select>
   </div>
   <button type="button" id="toggle-graduate" aria-pressed="false" hidden><span></span></button>
-  <input type="search" id="search" placeholder="기관명 검색" aria-label="지난 공고 기관명 검색" autocomplete="off" hidden>
+  <input type="search" id="search" placeholder="기관명 검색" aria-label="기관명 검색" autocomplete="off" hidden>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
+  <section id="season" aria-label="채용 시기" hidden>
+    <p class="notice"><strong>과거 기록이며 매년 달라질 수 있어요.</strong> 실제 일정은 꼭 채용 공고에서 확인하세요.</p>
+    <div class="legend">
+      <span class="year type-regular">신입(정규직·채용형)</span>
+      <span class="year type-trial">체험형</span>
+      <span class="year year-career">제목에 "경력직"</span>
+      <p>접수를 시작한 달이에요. 숫자는 연도예요. (25 = 2025년)<br><span id="season-range"></span></p>
+    </div>
+    <table id="season-table">
+      <thead><tr></tr></thead>
+    </table>
+  </section>
 
   <script>
     const list = document.getElementById("job-list");
@@ -394,7 +503,10 @@
 
     const search = document.getElementById("search");
     const graduateButton = document.getElementById("toggle-graduate");
-    let showingPast = false;
+    const season = document.getElementById("season");
+    const seasonTable = document.getElementById("season-table");
+    // 지금 화면: "now"(진행 중 공고), "past"(지난 공고), "season"(채용 시기)
+    let screen = "now";
     let includeGraduate = false;
     let loadCount = 0;
     let jobs = [];
@@ -486,8 +598,8 @@
       return Date.now() - firstSeen[job.id] < DAY;
     }
 
-    // 공고 하나를 화면에 넣는 함수
-    function showJob(job) {
+    // 공고 카드 하나를 만드는 함수
+    function makeCard(job) {
       // 카드 전체가 링크예요. 링크가 없는 공고는 눌리지 않는 카드로 만들기
       const card = makeElement(job.url ? "a" : "div", "", "card");
       if (job.url) {
@@ -496,7 +608,7 @@
 
       const top = makeElement("div", "", "top");
       top.append(makeElement("span", job.organization, "organization"));
-      if (!showingPast && isNew(job)) {
+      if (screen === "now" && isNew(job)) {
         top.append(makeElement("span", "NEW", "new"));
       }
       if (job.deadline) {
@@ -518,9 +630,13 @@
       if (!job.url) {
         card.append(makeElement("p", "공고 링크 없음", "no-link"));
       }
+      return card;
+    }
 
+    // 공고 하나를 목록에 넣는 함수
+    function showJob(job) {
       const item = makeElement("li", "", "job");
-      item.append(card);
+      item.append(makeCard(job));
       list.append(item);
     }
 
@@ -546,8 +662,12 @@
         return;
       }
 
-      if (showingPast) {
+      if (screen === "past") {
         showPastJobs();
+        return;
+      }
+      if (screen === "season") {
+        showSeason();
         return;
       }
 
@@ -595,13 +715,149 @@
       message.hidden = visible.length > 0;
     }
 
-    document.getElementById("toggle-past").addEventListener("click", (event) => {
-      showingPast = !showingPast;
-      event.target.textContent = showingPast ? "진행 중 공고" : "지난 공고";
-      search.hidden = !showingPast;
-      document.getElementById("sort").hidden = showingPast;
-      loadJobs();
-    });
+    // 채용 시기 표에서 색을 나누는 기준
+    const seasonKinds = [
+      { label: "신입(정규직·채용형)", className: "type-regular", types: views["view-regular"] },
+      { label: "체험형", className: "type-trial", types: views["view-trial"] },
+      { label: "제목에 경력직", className: "year-career", types: [] },
+    ];
+
+    // 공고가 어느 색에 들어가는지. 제목에 "경력직"이 있으면 따로 표시하기
+    function findKinds(job) {
+      if (job.title.includes("경력직")) {
+        return [seasonKinds[2]];
+      }
+      return seasonKinds.filter((kind) =>
+        job.hireTypes.some((name) => kind.types.includes(name) && views[currentView].includes(name))
+      );
+    }
+
+    // 기관별로 접수를 시작한 달을 1~12월 표로 보여주기
+    function showSeason() {
+      const word = simplify(search.value);
+      const visible = applyGraduate(jobs.filter((job) =>
+        job.startDate &&
+        job.fields.includes(fields[currentField].name) &&
+        job.hireTypes.some((name) => views[currentView].includes(name)) &&
+        simplify(job.organization).includes(word)
+      ));
+      visible.sort(compareNewest);
+
+      // 기관마다 12달 칸에 공고를 나눠 담기
+      const organizations = new Map();
+      for (const job of visible) {
+        if (!organizations.has(job.organization)) {
+          organizations.set(job.organization, Array.from({ length: 12 }, () => []));
+        }
+        organizations.get(job.organization)[Number(job.startDate.slice(5, 7)) - 1].push(job);
+      }
+      const names = [...organizations.keys()].sort((a, b) => a.localeCompare(b, "ko"));
+
+      for (const body of [...seasonTable.tBodies]) {
+        body.remove();
+      }
+      seasonTable.append(...names.map((name) => makeSeasonRows(name, organizations.get(name))));
+
+      const first = jobs.map((job) => job.startDate).filter(Boolean).sort()[0] || "";
+      document.getElementById("season-range").textContent =
+        first && `${first.slice(0, 4)}년 ${Number(first.slice(5, 7))}월부터의 기록이에요. 칸을 누르면 공고가 나와요.`;
+      season.hidden = visible.length === 0;
+      message.textContent = word ? "검색한 기관의 공고 기록이 없어요." : "해당하는 공고가 없어요.";
+      message.hidden = visible.length > 0;
+    }
+
+    // 기관 하나의 이름, 12달 칸, 누르면 펼쳐지는 공고 자리 만들기
+    function makeSeasonRows(name, months) {
+      const body = document.createElement("tbody");
+
+      const heading = makeElement("th", name, "season-name");
+      heading.colSpan = 12;
+      heading.scope = "rowgroup";
+      body.insertRow().append(heading);
+
+      const cells = body.insertRow();
+      const detailRow = body.insertRow();
+      detailRow.hidden = true;
+      const detail = makeElement("td", "", "season-jobs");
+      detail.colSpan = 12;
+      detailRow.append(detail);
+
+      months.forEach((found, index) => {
+        const cell = makeElement("td", "", "season-cell");
+        cells.append(cell);
+        if (found.length === 0) {
+          return;
+        }
+
+        const button = makeElement("button", "");
+        button.type = "button";
+        button.setAttribute("aria-expanded", "false");
+        const labels = [];
+        for (const kind of seasonKinds) {
+          const years = found.filter((job) => findKinds(job).includes(kind)).map((job) => job.startDate.slice(0, 4));
+          for (const year of [...new Set(years)].sort()) {
+            button.append(makeElement("span", year.slice(2), "year " + kind.className));
+            labels.push(`${year}년 ${kind.label}`);
+          }
+        }
+        button.setAttribute("aria-label", `${name} ${index + 1}월: ${labels.join(", ")}`);
+
+        button.addEventListener("click", () => {
+          const open = button.getAttribute("aria-expanded") === "true";
+          for (const other of cells.querySelectorAll("button")) {
+            other.setAttribute("aria-expanded", "false");
+          }
+          button.setAttribute("aria-expanded", !open);
+          detailRow.hidden = open;
+          detail.replaceChildren();
+          if (!open) {
+            showSeasonJobs(detail, found);
+          }
+        });
+        cell.append(button);
+      });
+      return body;
+    }
+
+    // 누른 칸의 공고를 시작한 해와 달로 묶어서 보여주기
+    function showSeasonJobs(detail, found) {
+      let lastYear = "";
+      for (const job of found) {
+        const [year, month] = job.startDate.split("-");
+        if (year !== lastYear) {
+          const count = found.filter((other) => other.startDate.startsWith(year)).length;
+          detail.append(makeElement("h3", `${year}년 ${Number(month)}월 시작 (${count}개)`));
+          lastYear = year;
+        }
+        detail.append(makeCard(job));
+      }
+    }
+
+    // 표의 1~12월 제목
+    for (let month = 1; month <= 12; month += 1) {
+      const heading = makeElement("th", month + "월");
+      heading.scope = "col";
+      seasonTable.tHead.rows[0].append(heading);
+    }
+
+    // 화면을 바꾸는 버튼. 열려 있는 화면의 버튼을 누르면 진행 중 공고로 돌아가기
+    const screenButtons = {
+      "toggle-past": { screen: "past", label: "지난 공고" },
+      "toggle-season": { screen: "season", label: "채용 시기" },
+    };
+
+    for (const id of Object.keys(screenButtons)) {
+      document.getElementById(id).addEventListener("click", () => {
+        const target = screenButtons[id].screen;
+        screen = screen === target ? "now" : target;
+        for (const [other, button] of Object.entries(screenButtons)) {
+          document.getElementById(other).textContent = button.screen === screen ? "진행 중 공고" : button.label;
+        }
+        search.hidden = screen === "now";
+        document.getElementById("sort").hidden = screen !== "now";
+        loadJobs();
+      });
+    }
 
     search.addEventListener("input", showJobs);
 
@@ -635,13 +891,14 @@
       const count = loadCount;
       loaded = false;
       graduateButton.hidden = true;
+      season.hidden = true;
       list.replaceChildren();
       message.textContent = "공고를 불러오는 중이에요.";
       message.hidden = false;
       showJobs();
 
       try {
-        const response = await fetch(showingPast ? "data/history.json" : fields[currentField].file, { cache: "no-cache" });
+        const response = await fetch(screen === "now" ? fields[currentField].file : "data/history.json", { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
@@ -652,7 +909,7 @@
         }
         jobs = data;
         loaded = true;
-        if (!showingPast) {
+        if (screen === "now") {
           rememberJobs();
         }
         showJobs();
