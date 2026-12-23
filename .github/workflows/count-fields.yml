@@ -1,0 +1,25 @@
+name: 분야별 개수 세기
+
+# 버튼을 눌렀을 때만 실행돼요. 결과를 보여주기만 하고 저장하지 않아요
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: count-fields
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30 # 재시도하며 기다리는 시간 포함
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: 분야별 개수 세기 (저장 안 함)
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+        run: python3 scripts/count_fields.py
