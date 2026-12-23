@@ -19,7 +19,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 30 # 재시도하며 기다리는 시간 포함
+    timeout-minutes: 40 # 재시도하며 기다리는 시간 포함
     steps:
       - uses: actions/checkout@v5
         with:
@@ -37,6 +37,14 @@ jobs:
         env:
           DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
         run: python3 scripts/fetch_positions.py
+
+      # 지방공기업 공고는 별도 파일에 저장해요. 실패하거나 오래 걸려도 위에서 받은 중앙 공고는 그대로 저장돼요
+      - name: 지방공기업 공고 받기
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+        run: python3 scripts/fetch_local_jobs.py
 
       # 공고 불러오기가 실패하면 여기부터는 실행되지 않아서 기존 파일이 그대로 남아요
       - name: 저장하고 웹사이트에 반영하기

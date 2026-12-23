@@ -56,24 +56,48 @@
     /* 모바일과 PC 중에 고르는 작은 버튼 */
     .devices {
       display: flex;
+      align-items: center;
       justify-content: flex-end;
       padding: 4px 12px 0;
     }
 
-    .devices button {
+    /* 맨 위: 중앙 공기업과 지방공기업 중에 고르는 버튼 */
+    .scopes {
+      display: flex;
+      margin-right: auto;
+      padding: 3px;
+      border-radius: 14px;
+      background: var(--tab-background);
+    }
+
+    .scopes button {
+      height: 38px;
+      padding: 0 18px;
+      border-radius: 11px;
+      color: var(--text-soft);
+      font-size: 15px;
+    }
+
+    .scopes button[aria-pressed="true"] {
+      background: var(--purple);
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    .device {
       height: 32px;
       padding: 0 2px;
       color: var(--text-soft);
       font-size: 13px;
     }
 
-    .devices span {
+    .device span {
       display: block;
       padding: 2px 10px;
       border-radius: 99px;
     }
 
-    .devices button[aria-pressed="true"] span {
+    .device[aria-pressed="true"] span {
       background: var(--tab-background);
       color: var(--purple);
       font-weight: 700;
@@ -144,6 +168,41 @@
       background: #ffffff;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
       color: var(--purple);
+      font-weight: 700;
+    }
+
+    /* 지방: 지역 버튼 */
+    .regions button {
+      padding: 0 8px;
+      font-size: 14px;
+    }
+
+    /* 지방: 안내 글과 "기계직 확인 필요" 제목 */
+    #local-note {
+      margin: 0 16px 8px;
+      color: var(--text-soft);
+      font-size: 13px;
+    }
+
+    .section {
+      margin: 10px 4px 8px;
+    }
+
+    .section h2 {
+      font-size: 16px;
+    }
+
+    .region {
+      padding: 0 8px;
+      border-radius: 7px;
+      background: var(--tab-background);
+      font-weight: 700;
+      line-height: 22px;
+    }
+
+    .residence {
+      margin-top: 5px;
+      color: var(--red);
       font-weight: 700;
     }
 
@@ -304,7 +363,8 @@
         gap: 0 8px;
       }
 
-      .pc .month {
+      .pc .month,
+      .pc .section {
         grid-column: 1 / -1;
       }
 
@@ -481,6 +541,11 @@
       border-radius: 99px;
       font-weight: 600;
       line-height: 24px;
+    }
+
+    .type-soon {
+      background: var(--tab-background);
+      color: var(--purple);
     }
 
     .type-regular {
@@ -728,9 +793,13 @@
   </style>
 </head>
 <body>
-  <div class="devices" role="group" aria-label="화면 종류">
-    <button type="button" id="device-mobile" aria-pressed="false"><span>모바일</span></button>
-    <button type="button" id="device-pc" aria-pressed="false"><span>PC</span></button>
+  <div class="devices">
+    <div class="scopes" role="group" aria-label="공고 종류">
+      <button type="button" id="scope-central" aria-pressed="true">중앙</button>
+      <button type="button" id="scope-local" aria-pressed="false">지방</button>
+    </div>
+    <button type="button" class="device" id="device-mobile" aria-pressed="false"><span>모바일</span></button>
+    <button type="button" class="device" id="device-pc" aria-pressed="false"><span>PC</span></button>
   </div>
   <header>
     <div>
@@ -745,7 +814,13 @@
   </header>
   <p id="stale-notice" class="notice" hidden>갱신이 멈춘 것 같아요</p>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
-  <div class="tabs" role="group" aria-label="직무 분야">
+  <div class="tabs regions" id="regions" role="group" aria-label="지역" hidden>
+    <button type="button" id="region-all" aria-pressed="true">전체</button>
+    <button type="button" id="region-southeast" aria-pressed="false">경남·울산·부산</button>
+    <button type="button" id="region-capital" aria-pressed="false">수도권</button>
+    <button type="button" id="region-others" aria-pressed="false">그 외</button>
+  </div>
+  <div class="tabs" id="fields" role="group" aria-label="직무 분야">
     <button type="button" id="field-mechanical" aria-pressed="true">기계</button>
     <button type="button" id="field-electrical" aria-pressed="false">전기·전자</button>
     <button type="button" id="field-chemical" aria-pressed="false">화학</button>
@@ -767,6 +842,7 @@
     <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
   </div>
   <input type="search" id="search" placeholder="기관명 검색" aria-label="기관명 검색" autocomplete="off" hidden>
+  <p id="local-note" hidden>거주지 제한 표시가 없어도 공고문에 조건이 있을 수 있어요. 지원 전에 꼭 확인해 주세요.</p>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
   <section id="season" aria-label="채용 시기" hidden>
@@ -800,6 +876,7 @@
       "정규직": "type-regular",
       "채용형 인턴": "type-intern",
       "체험형 인턴": "type-trial",
+      "인턴(유형 확인 필요)": "type-trial",
     };
 
     // 분야 버튼마다 기록에 적힌 이름, 읽을 파일, 본 공고를 브라우저에 저장하는 이름
@@ -808,6 +885,17 @@
       "field-electrical": { name: "전기·전자", topic: "전기·전자는", pattern: /전기|전자/, file: "data/jobs-electrical.json", seenKey: "firstSeen-electrical" },
       "field-chemical": { name: "화학", topic: "화학은", pattern: /화학|화공/, file: "data/jobs-chemical.json", seenKey: "firstSeen-chemical" },
       "field-construction": { name: "건설", topic: "건설은", pattern: /건설|건축|토목/, file: "data/jobs-construction.json", seenKey: "firstSeen-construction" },
+    };
+
+    // 지방공기업 공고 파일. 우선 기계직만 보여줘요
+    const local = { file: "data/local-jobs.json", history: "data/local-history.json", status: "data/local-status.json", seenKey: "firstSeen-local" };
+
+    // 지역 버튼마다 보여줄 지역. "그 외"는 위의 두 버튼에 없는 모든 지역
+    const regions = {
+      "region-all": null,
+      "region-southeast": ["경남", "울산", "부산"],
+      "region-capital": ["서울", "인천", "경기"],
+      "region-others": null,
     };
 
     // 보기 버튼마다 보여줄 고용형태
@@ -830,6 +918,9 @@
     const frequentButton = document.getElementById("toggle-frequent");
     // 지금 화면: "now"(진행 중 공고), "past"(지난 공고), "season"(채용 시기)
     let screen = "now";
+    // 중앙 공기업("central")과 지방공기업("local"). 열 때는 항상 중앙
+    let scope = "central";
+    let currentRegion = "region-all";
     let includeGraduate = false;
     let includeFrequent = false;
     let loadCount = 0;
@@ -900,6 +991,9 @@
 
     // 선택한 분야의 채용분야 이름을 보여주는 줄. 보여줄 이름이 없으면 null
     function makePositions(job) {
+      if (scope === "local") {
+        return null;
+      }
       const { topic, pattern } = fields[currentField];
       const positions = job.positions || [];
       const matched = positions.filter((name) => pattern.test(name));
@@ -942,7 +1036,7 @@
 
     // 공고마다 처음 본 시각을 분야별로 브라우저에 저장하기
     function rememberJobs() {
-      const { seenKey } = fields[currentField];
+      const { seenKey } = scope === "local" ? local : fields[currentField];
       let saved = null;
       try {
         saved = JSON.parse(localStorage.getItem(seenKey));
@@ -976,6 +1070,9 @@
       const card = makeElement("div", "", "card");
 
       const top = makeElement("div", "", "top");
+      if (job.region) {
+        top.append(makeElement("span", job.region, "region"));
+      }
       top.append(makeElement("span", job.organization, "organization"));
       if (screen === "now" && isNew(job)) {
         top.append(makeElement("span", "NEW", "new"));
@@ -990,12 +1087,22 @@
       for (const name of job.hireTypes) {
         details.append(makeElement("span", name, "type " + typeClasses[name]));
       }
-      details.append(makeElement("span", educationText(job), "education"));
+      if (scope === "central") {
+        details.append(makeElement("span", educationText(job), "education"));
+      } else if (job.startDate > getToday()) {
+        details.append(makeElement("span", "모집 예정", "type type-soon"));
+      }
+      if (scope === "local" && screen === "past" && job.mechanical === "check") {
+        details.append(makeElement("span", "기계직 확인 필요", "education"));
+      }
       if (job.startDate) {
         details.append(makeElement("span", shortDate(job.startDate) + " 시작", "start"));
       }
 
       card.append(top, makeElement("h2", job.title), details);
+      if (job.residence) {
+        card.append(makeElement("p", `거주지 제한: ${job.residence}`, "residence"));
+      }
       const positions = makePositions(job);
       if (positions) {
         card.append(positions);
@@ -1013,6 +1120,14 @@
     function makeItem(job, tag) {
       const item = makeElement(tag, "", "job");
       const links = makeElement("div", "", "links");
+      if (scope === "local") {
+        // 지방 공고는 주소가 하나뿐이에요
+        if (job.url) {
+          links.append(makeLink("공고 보기", job.url));
+        }
+        item.append(makeCard(job), links);
+        return item;
+      }
       // 채용 사이트 주소가 없는 공고는 공고문 버튼만 보여주기
       if (job.url) {
         links.append(makeLink("채용 사이트", job.url));
@@ -1032,10 +1147,50 @@
       return (a.deadline || "9999").localeCompare(b.deadline || "9999") || compareNewest(a, b);
     }
 
+    // 지금 고른 고용형태 보기에 맞는 공고인지. 유형을 모르는 인턴은 놓치지 않게 항상 보여주기
+    function matchesView(job) {
+      return job.hireTypes.some((name) => views[currentView].includes(name) || name === "인턴(유형 확인 필요)");
+    }
+
+    // 고른 지역의 공고인지
+    function matchesRegion(job) {
+      if (currentRegion === "region-others") {
+        return !Object.values(regions).some((names) => names && names.includes(job.region));
+      }
+      return !regions[currentRegion] || regions[currentRegion].includes(job.region);
+    }
+
+    // 지방에서 보여줄 공고: 기계직이거나 확인이 필요한 것. 내용이 똑같은 공고는 하나만
+    function pickLocal(found) {
+      const seen = new Set();
+      return found.filter((job) => {
+        const key = JSON.stringify([job.organization, job.title, job.startDate, job.deadline, job.hireTypes, job.mechanical]);
+        if (job.mechanical === "no" || !matchesRegion(job) || seen.has(key)) {
+          return false;
+        }
+        seen.add(key);
+        return true;
+      });
+    }
+
+    // 지방 공고: 기계직이 확실한 것을 먼저, 그 아래에 확인이 필요한 것
+    function showLocalJobs(visible) {
+      const sure = visible.filter((job) => job.mechanical === "yes");
+      const unsure = visible.filter((job) => job.mechanical === "check");
+      list.append(...sure.map((job) => makeItem(job, "li")));
+      if (unsure.length > 0) {
+        const title = makeElement("li", "", "section");
+        title.append(makeElement("h2", `기계직 확인 필요 (${unsure.length}개)`));
+        list.append(title, ...unsure.map((job) => makeItem(job, "li")));
+      }
+      message.textContent = unsure.length > 0 ? "기계직이 확실한 공고는 아직 없어요." : "해당하는 공고가 없어요.";
+      message.hidden = sure.length > 0;
+    }
+
     // 지금 선택된 분야, 보기, 정렬로 목록을 다시 그리기
     function showJobs() {
-      for (const id of [...Object.keys(fields), ...Object.keys(views)]) {
-        const selected = [currentField, currentView].includes(id);
+      for (const id of [...Object.keys(fields), ...Object.keys(views), ...Object.keys(regions)]) {
+        const selected = [currentField, currentView, currentRegion].includes(id);
         document.getElementById(id).setAttribute("aria-pressed", selected);
       }
 
@@ -1055,10 +1210,13 @@
 
       // 마감일이 지난 공고는 숨기기
       const visible = applyGraduate(jobs.filter((job) =>
-        job.hireTypes.some((name) => views[currentView].includes(name)) &&
-        (!job.deadline || daysLeft(job.deadline) >= 0)
+        matchesView(job) && (!job.deadline || daysLeft(job.deadline) >= 0)
       ));
       list.replaceChildren();
+      if (scope === "local") {
+        showLocalJobs(pickLocal(visible.sort(sorts[currentSort])));
+        return;
+      }
       list.append(...visible.sort(sorts[currentSort]).map((job) => makeItem(job, "li")));
       message.textContent = "해당하는 공고가 없어요.";
       message.hidden = visible.length > 0;
@@ -1075,10 +1233,9 @@
     // 지난 공고를 마감일이 최근인 것부터, 마감한 달로 묶어서 보여주기
     function showPastJobs() {
       const word = simplify(search.value);
-      const visible = applyGraduate(jobs.filter((job) =>
-        job.deadline && daysLeft(job.deadline) < 0 &&
-        job.fields.includes(fields[currentField].name) &&
-        job.hireTypes.some((name) => views[currentView].includes(name)) &&
+      const found = scope === "local" ? pickLocal(jobs) : jobs.filter((job) => job.fields.includes(fields[currentField].name));
+      const visible = applyGraduate(found.filter((job) =>
+        job.deadline && daysLeft(job.deadline) < 0 && matchesView(job) &&
         simplify(job.organization).includes(word)
       ));
       visible.sort((a, b) => b.deadline.localeCompare(a.deadline) || b.id - a.id);
@@ -1392,6 +1549,8 @@
     function showScreenButtons() {
       const pc = currentDevice === "device-pc";
       document.getElementById("show-now").hidden = !pc;
+      // 채용 시기 달력은 중앙만
+      document.getElementById("toggle-season").hidden = scope === "local";
       for (const [id, button] of Object.entries(screenButtons)) {
         const element = document.getElementById(id);
         const selected = button.screen === screen;
@@ -1410,12 +1569,57 @@
         if (screen === target && currentDevice === "device-pc") {
           return;
         }
-        screen = screen === target ? "now" : target;
-        showScreenButtons();
-        document.body.style.minHeight = "";
-        search.hidden = screen === "now";
-        document.getElementById("sort").hidden = screen !== "now";
-        loadJobs();
+        openScreen(screen === target ? "now" : target);
+      });
+    }
+
+    function openScreen(name) {
+      screen = name;
+      showScreenButtons();
+      document.body.style.minHeight = "";
+      search.hidden = screen === "now";
+      document.getElementById("sort").hidden = screen !== "now";
+      loadJobs();
+    }
+
+    // 중앙과 지방 바꾸기
+    for (const [id, name] of [["scope-central", "central"], ["scope-local", "local"]]) {
+      document.getElementById(id).addEventListener("click", () => {
+        if (scope === name) {
+          return;
+        }
+        scope = name;
+        const isLocal = scope === "local";
+        document.getElementById("scope-central").setAttribute("aria-pressed", !isLocal);
+        document.getElementById("scope-local").setAttribute("aria-pressed", isLocal);
+        document.getElementById("fields").hidden = isLocal;
+        document.getElementById("regions").hidden = !isLocal;
+        document.getElementById("local-note").hidden = !isLocal;
+        openMonths.clear();
+        openScreen(isLocal && screen === "season" ? "now" : screen);
+        loadStatus();
+      });
+    }
+
+    // 마지막에 고른 지역을 기억하기
+    try {
+      const saved = localStorage.getItem("local-region");
+      if (saved in regions) {
+        currentRegion = saved;
+      }
+    } catch (error) {
+      console.error(error);
+    }
+
+    for (const id of Object.keys(regions)) {
+      document.getElementById(id).addEventListener("click", () => {
+        currentRegion = id;
+        try {
+          localStorage.setItem("local-region", id);
+        } catch (error) {
+          console.error(error);
+        }
+        showJobs();
       });
     }
 
@@ -1462,7 +1666,8 @@
       showJobs();
 
       try {
-        const response = await fetch(screen === "now" ? fields[currentField].file : "data/history.json", { cache: "no-cache" });
+        const files = scope === "local" ? local : { file: fields[currentField].file, history: "data/history.json" };
+        const response = await fetch(screen === "now" ? files.file : files.history, { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
@@ -1488,15 +1693,21 @@
       }
     }
 
-    // data/status.json 파일을 읽어서 마지막 확인 시각 보여주기
+    // 중앙이나 지방의 확인 기록 파일을 읽어서 마지막 확인 시각 보여주기
     async function loadStatus() {
       const checked = document.getElementById("checked");
+      const asked = scope;
+      document.getElementById("stale-notice").hidden = true;
       try {
-        const response = await fetch("data/status.json", { cache: "no-cache" });
+        const response = await fetch(scope === "local" ? local.status : "data/status.json", { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
         }
         const status = await response.json();
+        // 불러오는 동안 중앙과 지방을 바꿨으면 이 결과는 버리기
+        if (asked !== scope) {
+          return;
+        }
         const time = new Date(status.checkedAt);
 
         // 어디서 보든 한국 시간으로 보여주기
@@ -1519,7 +1730,9 @@
         document.getElementById("stale-notice").hidden = Date.now() - time.getTime() <= DAY;
       } catch (error) {
         console.error(error);
-        checked.textContent = "마지막 확인: 알 수 없음";
+        if (asked === scope) {
+          checked.textContent = "마지막 확인: 알 수 없음";
+        }
       }
     }
 
