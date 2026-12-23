@@ -1,7 +1,7 @@
 """접수 중인 공고 중 채용분야 이름(positions)이 없는 것만 상세 조회해서 채운다.
 
 - fetch_jobs.py가 공고를 저장한 다음에 실행한다. 실패해도 저장된 공고는 그대로이고, 다음 갱신 때 다시 시도한다.
-- jobs*.json과 history.json에 positions 항목만 더한다. 다른 항목은 바꾸지 않는다.
+- jobs*.json(계약직 파일 포함)과 history.json에 positions 항목만 더한다. 다른 항목은 바꾸지 않는다.
 """
 
 import json
@@ -75,11 +75,14 @@ def position_names(steps):
 
 
 def load_files():
-    """{파일: 공고 목록}. 접수 중인 공고 파일 네 개를 읽는다."""
+    """{파일: 공고 목록}. 접수 중인 공고 파일을 읽는다. 아직 만들어지지 않은 파일은 건너뛴다."""
     files = {}
-    for _, path in base.FIELD_FILES.values():
-        with open(path, encoding="utf-8") as file:
-            files[path] = json.load(file)
+    for path in [*(path for _, path in base.FIELD_FILES.values()), base.CONTRACT]:
+        try:
+            with open(path, encoding="utf-8") as file:
+                files[path] = json.load(file)
+        except FileNotFoundError:
+            continue
     return files
 
 
@@ -95,10 +98,12 @@ def main():
         titles = {
             job["id"]: job["title"] for jobs in files.values() for job in jobs if not job.get("positions")
         }
+        # 요청 수가 모자라면 계약직 공고는 다음 갱신 때 받게 뒤로 미룬다
+        contract = {job["id"] for job in files.get(base.CONTRACT, [])}
         client = DetailClient(key, MAX_REQUESTS, SHORT_WAITS)
         started = time.monotonic()
         failures = 0
-        for number in sorted(titles, reverse=True):
+        for number in sorted(titles, key=lambda number: (number in contract, -number)):
             if failures >= MAX_FAILURES or time.monotonic() - started > MAX_SECONDS:
                 warnings.append("채용분야 이름을 다 받지 못했어요. 다음 갱신 때 다시 시도해요.")
                 break

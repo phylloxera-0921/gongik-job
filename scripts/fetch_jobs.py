@@ -3,6 +3,7 @@
 기계 분야는 data/jobs.json이고, 이 파일은 메일 스크립트도 읽는다.
 확인한 시각은 data/status.json에 저장한다.
 저장한 공고는 data/history.json에 계속 쌓고, 마감돼도 지우지 않는다.
+무기계약직·비정규직 공고는 data/jobs-contract.json에 따로 저장한다. 메일이 읽는 파일과 기록에는 넣지 않는다.
 
 문제가 하나라도 있으면 저장하지 않고 이유를 알려준 뒤 끝난다.
 인증키가 들어 있는 요청 주소는 절대 출력하지 않는다.
@@ -23,6 +24,7 @@ from datetime import datetime, timezone
 API_URL = "https://apis.data.go.kr/1051000/recruitment/list"
 STATUS = "data/status.json"
 HISTORY = "data/history.json"
+CONTRACT = "data/jobs-contract.json"
 ROWS = 100
 MAX_PAGES = 100
 RETRY_WAITS = [60, 180, 300]  # 다시 시도하기 전에 기다리는 시간(초): 1분, 3분, 5분
@@ -49,6 +51,7 @@ FIELD_FILES = {
     "전기·전자": (("전기", "전자"), "data/jobs-electrical.json"),
     "화학": (("화학",), "data/jobs-chemical.json"),
     "건설": (("건설",), "data/jobs-construction.json"),
+    "전산·IT": (("정보통신",), "data/jobs-it.json"),
 }
 ENTRY_CODES = {"R2010": "신입", "R2030": "신입+경력"}
 REGULAR_CODE = "R1010"
@@ -56,6 +59,8 @@ INTERN_CODE = "R1070"  # 청년인턴(채용형)
 TRIAL_CODE = "R1060"  # 청년인턴(체험형)
 # 카드에 보여줄 이름
 HIRE_LABELS = {REGULAR_CODE: "정규직", INTERN_CODE: "채용형 인턴", TRIAL_CODE: "체험형 인턴"}
+# data/jobs-contract.json에 넣을 고용형태. API는 기간제·계약직을 "비정규직"이라고 부른다
+CONTRACT_LABELS = {"R1030": "무기계약직", "R1040": "비정규직"}
 
 # "단기계약", "무기계약직"의 "기계"는 기계직이 아니라서 뺀다
 TITLE_PATTERN = re.compile(r"기계(?!약)")
@@ -485,6 +490,49 @@ def update_history(history, kept):
     return sorted(merged.values(), key=lambda record: record["id"], reverse=True)
 
 
+def save_contract(items, incomplete):
+    """정규직·인턴 없이 무기계약직이나 비정규직만 뽑는 공고를 별도 파일에 저장하고, 보고서를 돌려준다."""
+    for item in items:
+        codes = split_list(item, "hireTypeLst")
+        names = split_list(item, "hireTypeNmLst")
+        for code, label in CONTRACT_LABELS.items():
+            if codes and names and (code in codes) != (label in names):
+                raise FetchError(f"고용형태 코드의 뜻이 예상과 달라요: {','.join(codes)}={','.join(names)}")
+
+    # 전에 받아 둔 채용분야 이름은 이어서 쓴다. (채우는 일은 fetch_positions.py)
+    try:
+        with open(CONTRACT, encoding="utf-8") as file:
+            saved = {job["id"]: job for job in json.load(file)}
+    except FileNotFoundError:
+        saved = {}
+
+    jobs = []
+    for item in items:
+        fields = [field for field in FIELD_FILES if is_field(item, field)]
+        if not fields or not is_entry(item) or has_hire_type(item, HIRE_LABELS) or not has_hire_type(item, CONTRACT_LABELS):
+            continue
+        codes = split_list(item, "hireTypeLst")
+        job = {**make_job(item), "hireTypes": [label for code, label in CONTRACT_LABELS.items() if code in codes]}
+        jobs.append({**keep_positions(job, saved), "fields": fields})
+    if incomplete and not jobs:
+        raise FetchError("전체 공고를 다 받지 못했는데 0개라서 믿을 수 없어요.")
+    save(CONTRACT, jobs)
+
+    lines = [
+        f"## 무기계약직·비정규직 (신입 가능): {len(jobs)}개",
+        "",
+        "메일과 지난 공고 기록에는 넣지 않고 따로 저장했어요.",
+        "",
+        "| 분야 | 무기계약직 (기본으로 보임) | 비정규직 (\"계약직 포함\"을 켜면 보임) |",
+        "|---|---|---|",
+    ]
+    for field in FIELD_FILES:
+        group = [job for job in jobs if field in job["fields"]]
+        permanent = sum("무기계약직" in job["hireTypes"] for job in group)
+        lines.append(f"| {field} | {permanent}개 | {len(group) - permanent}개 |")
+    return "\n".join(lines) + "\n"
+
+
 def save(path, data):
     temporary = path + ".tmp"
     with open(temporary, "w", encoding="utf-8") as file:
@@ -530,6 +578,14 @@ def main():
             save(FIELD_FILES[field][1], [keep_positions(make_job(item), saved) for item in group])
         save(HISTORY, history)
         save(STATUS, {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+        try:
+            contract_report = save_contract(items, incomplete)
+        except (FetchError, OSError, ValueError, KeyError, TypeError) as error:
+            # 위에서 저장한 공고와 메일에는 영향이 없게 알리기만 한다
+            contract_report = f"⚠️ 무기계약직·비정규직 파일은 바꾸지 않았어요. ({shorten(error)})"
+            print("::warning::" + contract_report.replace("%", "%25"))
+        print(contract_report)
+        add_summary(contract_report)
     except FetchError as error:
         reason = hide_key(str(error), key)
         print("::error::" + reason.replace("%", "%25") + " (기존 공고 파일은 그대로예요)")

@@ -1,8 +1,9 @@
-"""2024년 12월 1일부터 시작해 2026년 12월 22일까지 마감한 공고 중, 빠진 것만 data/history.json에 더한다.
+"""2024년 12월 1일부터 시작해 2026년 12월 23일까지 마감한 공고 중, 빠진 것만 data/history.json에 더한다.
 
 - API의 날짜 조건은 시작일과 마감일을 함께 본다. 한 달씩 조회하면 다음 달에 마감하는 공고가 빠진다.
   그래서 전체를 한 기간으로 잡고 쪽을 끝까지 넘긴다.
-- 조건은 자동 갱신(fetch_jobs.py)과 똑같다. 이미 있는 공고 번호는 건드리지 않는다.
+- 조건은 자동 갱신(fetch_jobs.py)과 똑같다. 이미 있는 공고는 새 분야 이름만 더한다.
+- 분야가 새로 생기면(전산·IT) 처음부터 다시 받는다.
 - 한 쪽을 끝낼 때마다 저장하고, 끝낸 위치를 data/history-progress.json에 적어서 다음에 이어서 한다.
 - 다 받으면 검증까지 통과해야 끝났다고 한다.
 """
@@ -18,10 +19,10 @@ from try_past_jobs import LimitError, escape, in_month, reasons_to_skip
 
 START = "2024-12-01"
 # 이날 뒤에 마감하는 공고는 자동 갱신이 기록하고 있다. 날짜를 고정해야 며칠에 나눠 받아도 쪽이 밀리지 않는다
-END = "2026-12-22"
+END = "2026-12-23"
 PAGE_SIZES = [500, base.ROWS]  # 큰 쪽부터 해 보고, 안 되면 원래 크기로
 DAILY_LIMIT = 1000  # API의 하루 호출 한도
-RESERVED = 60  # 자동 갱신이 쓸 몫
+RESERVED = 400  # 자동 갱신과 채용분야 채우기(fill_positions.py)가 쓸 몫
 PROGRESS = "data/history-progress.json"
 
 # 검증: 기관별로 따로 조회해서 기록과 비교할 기관
@@ -40,11 +41,11 @@ EWP_DAYS = [
 
 def load_progress():
     """pageSize: 한 쪽 크기, nextPage: 다음에 받을 쪽, total: 전체 개수, seenIds: 받은 공고 번호,
-    codes: 검증할 기관의 코드, finished: 다 받았는지, requests: 날짜별 요청 수"""
+    codes: 검증할 기관의 코드, finished: 다 받았는지, requests: 날짜별 요청 수, fields: 받은 분야"""
     try:
         with open(PROGRESS, encoding="utf-8") as file:
             data = json.load(file)
-        return {
+        progress = {
             "pageSize": int(data["pageSize"]),
             "nextPage": int(data["nextPage"]),
             "total": int(data["total"]),
@@ -52,7 +53,11 @@ def load_progress():
             "requests": {day: int(count) for day, count in data["requests"].items()},
             "codes": {name: list(codes) for name, codes in data["codes"].items()},
             "seenIds": list(data["seenIds"]),
+            "fields": list(data.get("fields", ["기계", "전기·전자", "화학", "건설"])),
         }
+        if set(base.FIELD_FILES) - set(progress["fields"]):
+            progress.update(nextPage=1, total=0, finished=False, seenIds=[], fields=list(base.FIELD_FILES))
+        return progress
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         raise base.FetchError(f"진행 기록({PROGRESS})을 읽지 못해서 멈췄어요.") from None
 
@@ -96,7 +101,7 @@ def get_first_page(client, warnings):
 
 
 def add_missing(items, history, warnings):
-    """조건에 맞고 기록에 없는 공고만 더하고, 더한 개수를 돌려준다."""
+    """조건에 맞고 기록에 없는 공고를 더한다. 이미 있으면 빠진 분야 이름만 더한다. (더한 공고, 분야만 더한 공고) 개수를 돌려준다."""
     try:
         base.check_codes(items)
     except base.FetchError:
@@ -118,11 +123,17 @@ def add_missing(items, history, warnings):
     kept = {field: [item for item in good if base.is_field(item, field)] for field in base.FIELD_FILES}
 
     added = 0
+    marked = 0
     for record in base.update_history({}, kept):
         if record["id"] not in history:
             history[record["id"]] = record
             added += 1
-    return added
+        elif set(record["fields"]) - set(history[record["id"]]["fields"]):
+            old = history[record["id"]]
+            names = {*old["fields"], *record["fields"]}
+            old["fields"] = [field for field in base.FIELD_FILES if field in names]
+            marked += 1
+    return added, marked
 
 
 def receive(client, progress, history, warnings, save_all):
@@ -137,7 +148,7 @@ def receive(client, progress, history, warnings, save_all):
             if total != progress["total"]:
                 warn(warnings, f"받는 동안 전체 개수가 {progress['total']}개에서 {total}개로 바뀌었어요.")
 
-        added = add_missing(items, history, warnings)
+        added, marked = add_missing(items, history, warnings)
         for item in items:
             seen.add(text(item, "recrutPblntSn"))
             for name in CHECK_NAMES:
@@ -146,7 +157,7 @@ def receive(client, progress, history, warnings, save_all):
                     progress["codes"].setdefault(name, []).append(code)
 
         pages = math.ceil(total / progress["pageSize"])
-        print(f"{page}/{pages}쪽: {len(items)}개 받음, {added}개 새로 더함", flush=True)
+        print(f"{page}/{pages}쪽: {len(items)}개 받음, {added}개 새로 더함, {marked}개에 분야 이름 더함", flush=True)
         progress.update(total=total, nextPage=page + 1, seenIds=sorted(seen))
         if page >= pages:
             if len(seen) < total:
@@ -158,6 +169,10 @@ def receive(client, progress, history, warnings, save_all):
                 )
             progress.update(finished=True, seenIds=[])
         save_all()
+
+
+def count_field(history, field):
+    return sum(field in record["fields"] for record in history.values())
 
 
 def crossing(history):
@@ -233,6 +248,7 @@ def main():
     used = progress["requests"].get(today, 0)
     client = SearchClient(key, max(0, DAILY_LIMIT - RESERVED - used))
     before = len(history)
+    before_fields = {field: count_field(history, field) for field in base.FIELD_FILES}
     warnings = []
     checks = []
     failed = False
@@ -270,6 +286,7 @@ def main():
         "|---|---|",
         f"| 이번에 새로 더한 공고 | {len(history) - before}개 |",
         f"| 기록 전체 | {len(history)}개 |",
+        *(f"| {field} 기록 | {before_fields[field]}개 → {count_field(history, field)}개 |" for field in base.FIELD_FILES),
         f"| 기간 안의 전체 공고 (조건 상관없이) | {progress['total']}개 |",
         f"| 받은 위치 | {place} |",
         f"| 시작한 달과 마감한 달이 다른 공고 | {len(crossing(history))}개 |",
