@@ -467,12 +467,18 @@ def load_history():
         raise FetchError(f"지난 공고 기록({HISTORY})을 읽지 못했어요. 기록을 지키려고 멈췄어요.") from None
 
 
+def keep_positions(job, history):
+    """전에 상세 조회로 받아 둔 채용분야 이름이 있으면 그대로 이어서 쓴다. (채우는 일은 fetch_positions.py)"""
+    positions = history.get(job["id"], {}).get("positions")
+    return {**job, "positions": positions} if positions else job
+
+
 def update_history(history, kept):
     """이번 공고를 기록에 더한다. 같은 공고 번호는 최신 내용으로 바꾼다."""
     records = {}
     for field, group in kept.items():
         for item in group:
-            job = make_job(item)
+            job = keep_positions(make_job(item), history)
             record = records.setdefault(job["id"], {**job, "fields": []})
             record["fields"].append(field)
     merged = {**history, **records}
@@ -512,7 +518,8 @@ def main():
             raise FetchError(
                 f"조건에 맞는 기계 공고가 0개인데, 전체 {total}개 중 {len(items)}개만 받아서 믿을 수 없어요."
             )
-        history = update_history(load_history(), kept)
+        saved = load_history()
+        history = update_history(saved, kept)
         for field, group in kept.items():
             if incomplete and not group:
                 # 다른 분야 때문에 기계 공고 저장까지 막히지 않게 이 파일만 건너뛴다
@@ -520,7 +527,7 @@ def main():
                 print("::warning::" + warning)
                 add_summary(f"⚠️ **{warning}**\n")
                 continue
-            save(FIELD_FILES[field][1], [make_job(item) for item in group])
+            save(FIELD_FILES[field][1], [keep_positions(make_job(item), saved) for item in group])
         save(HISTORY, history)
         save(STATUS, {"checkedAt": datetime.now(timezone.utc).isoformat(timespec="seconds")})
     except FetchError as error:
