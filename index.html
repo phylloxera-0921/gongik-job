@@ -53,6 +53,32 @@
       outline-offset: 2px;
     }
 
+    /* 모바일과 PC 중에 고르는 작은 버튼 */
+    .devices {
+      display: flex;
+      justify-content: flex-end;
+      padding: 4px 12px 0;
+    }
+
+    .devices button {
+      height: 32px;
+      padding: 0 2px;
+      color: var(--text-soft);
+      font-size: 13px;
+    }
+
+    .devices span {
+      display: block;
+      padding: 2px 10px;
+      border-radius: 99px;
+    }
+
+    .devices button[aria-pressed="true"] span {
+      background: var(--tab-background);
+      color: var(--purple);
+      font-weight: 700;
+    }
+
     /* 제목과 마지막 확인 시각 */
     header {
       display: flex;
@@ -258,6 +284,30 @@
       margin-bottom: 8px;
       border-radius: 18px;
       background: #ffffff;
+    }
+
+    /* PC: 화면이 넓으면 카드를 한 줄에 두 개씩 */
+    @media (min-width: 720px) {
+      .pc {
+        max-width: 1040px;
+      }
+
+      .pc #job-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 8px;
+      }
+
+      .pc .month {
+        grid-column: 1 / -1;
+      }
+
+      /* 옆 카드와 높이가 달라도 버튼은 맨 아래에 맞추기 */
+      .pc .job {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
     }
 
     .job .card {
@@ -606,6 +656,10 @@
   </style>
 </head>
 <body>
+  <div class="devices" role="group" aria-label="화면 종류">
+    <button type="button" id="device-mobile" aria-pressed="false"><span>모바일</span></button>
+    <button type="button" id="device-pc" aria-pressed="false"><span>PC</span></button>
+  </div>
   <header>
     <div>
       <h1>공기업 채용 공고</h1>
@@ -708,7 +762,13 @@
     let jobs = [];
     let loaded = false;
     let firstSeen = {};
-    const NOTICE_URL = "https://job.alio.go.kr/recruitview.do?idx=";
+    // 잡알리오 공고 주소. 휴대폰에서 PC 주소를 열면 공고가 아니라 검색 화면으로 가서 따로 써요
+    const noticeUrls = {
+      "device-mobile": "https://job.alio.go.kr/mobile2021/recruit/recruitView.do?idx=",
+      "device-pc": "https://job.alio.go.kr/recruitview.do?idx=",
+    };
+    // 처음에는 기기에 맞춰 고르고, 직접 고르면 브라우저에 저장하기
+    let currentDevice = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "device-mobile" : "device-pc";
     const DAY = 24 * 60 * 60 * 1000;
     let currentField = "field-mechanical";
     let currentView = "view-all";
@@ -893,7 +953,7 @@
       if (job.url) {
         links.append(makeLink("채용 사이트", job.url));
       }
-      links.append(makeLink("공고문 보기", NOTICE_URL + job.id));
+      links.append(makeLink("공고문 보기", noticeUrls[currentDevice] + job.id));
       item.append(makeCard(job), links);
       return item;
     }
@@ -1357,6 +1417,37 @@
       }
     }
 
+    // 고른 화면 종류에 맞게 버튼 표시와 카드 배치를 바꾸기
+    function showDevice() {
+      for (const id of Object.keys(noticeUrls)) {
+        document.getElementById(id).setAttribute("aria-pressed", id === currentDevice);
+      }
+      document.body.classList.toggle("pc", currentDevice === "device-pc");
+    }
+
+    try {
+      const saved = localStorage.getItem("device");
+      if (saved in noticeUrls) {
+        currentDevice = saved;
+      }
+    } catch (error) {
+      console.error(error);
+    }
+
+    for (const id of Object.keys(noticeUrls)) {
+      document.getElementById(id).addEventListener("click", () => {
+        currentDevice = id;
+        try {
+          localStorage.setItem("device", id);
+        } catch (error) {
+          console.error(error);
+        }
+        showDevice();
+        showJobs();
+      });
+    }
+
+    showDevice();
     loadJobs();
     loadStatus();
   </script>
