@@ -1,5 +1,47 @@
 [
   {
+    "id": 82795,
+    "organization": "재단법인 예천문화관광재단",
+    "title": "2027년 꿈의 예술단 운영진 채용공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82795",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 꿈의 예술단 운영진 채용공고",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82794,
+    "organization": "재단법인 예천문화관광재단",
+    "title": "재단법인 예천문화관광재단 2027년도 제1회 기간제근로자 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82794",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
     "id": 82792,
     "organization": "경기도의료원",
     "title": "경기도의료원 이천병원 공무직 조리원 신규채용 공고",
@@ -11,12 +53,60 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82792",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 공무직 조리원 신규채용 공고",
     "recruit": "보건·의료",
     "position": "조리원",
     "duty": "구내식당 조리,배식,퇴식 및 세척 등 조리원의 업무",
     "licenses": []
+  },
+  {
+    "id": 82791,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 이천병원 보건직 의료사회복지사(휴직대체) 신규채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82791",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 보건직 의료사회복지사(휴직대체) 신규채용 공고",
+    "recruit": "보건·의료",
+    "position": "의료사회복지사",
+    "duty": "의료사회사업, 공공의료사업",
+    "licenses": [
+      "의료사회복지사 자격증"
+    ]
+  },
+  {
+    "id": 82790,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 이천병원 순환기내과 간호사 혹은 임상병리사(휴직대체) 신규채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82790",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 순환기내과 간호사 혹은 임상병리사(휴직대체",
+    "recruit": "보건·의료",
+    "position": "간호사 혹은 임상병리사",
+    "duty": "순환기내과 외래 업무 및 심장기능검사실 업무",
+    "licenses": [
+      "간호사 혹은 임상병리사 면허증"
+    ]
   },
   {
     "id": 82789,
@@ -30,6 +120,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82789",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 가정전문간호사(정규직) 채용 공고",
     "recruit": "보건·의료",
@@ -38,6 +130,142 @@
     "licenses": [
       "간호사면허증 및 가정전문간호사 자격증"
     ]
+  },
+  {
+    "id": 82787,
+    "organization": "김해문화관광재단",
+    "title": "(재)김해문화관광재단 김해가야테마파크 관광지원팀 기간제 노동자(수표대,기념품점) 채용 2차공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82787",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: (재) 김해가야테마파크 관광지원팀 기간제 노동자(수표대",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82785,
+    "organization": "임실치즈앤식품연구소",
+    "title": "2026년 (재)임실치즈앤식품연구소 단시간근로자 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82785",
+    "region": "전북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 임실치즈역사문화관 미화 관리(관사 및 화장",
+    "recruit": "경비·청소",
+    "position": "",
+    "duty": "임실치즈역사문화관 미화 관리(관사 및 화장실 등 청소)",
+    "licenses": []
+  },
+  {
+    "id": 82783,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 가정의학과 전문의 채용",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82783",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 가정의학과 전문의 채용",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "가정의학과 전문의 업무전반",
+    "licenses": [
+      "의사 면허증",
+      "가정의학과 전문의"
+    ]
+  },
+  {
+    "id": 82782,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 산부인과 전문의 채용",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82782",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 산부인과 전문의 채용",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "산부인과장 업무 전반",
+    "licenses": [
+      "의사 면허증",
+      "산부인과 전문의"
+    ]
+  },
+  {
+    "id": 82781,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 신경외과 전문의 채용",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82781",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 신경외과 전문의 채용",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "신경외과장 업무 전반",
+    "licenses": [
+      "의사면허증",
+      "신경외과 전문의 자격증",
+      "척추(내시경)수술 전문의(유경험자)"
+    ]
+  },
+  {
+    "id": 82780,
+    "organization": "(재)밀양문화관광재단",
+    "title": "(재)밀양문화관광재단 기간제근로자(소통협력공간 코디네이터) 모집 공고",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82780",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제근로자",
+    "duty": "소통협력공간 운영, 해천스토어 운영, 밀양문화관광재단 업무 보조",
+    "licenses": []
   },
   {
     "id": 82778,
@@ -51,11 +279,55 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82778",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "직급: 경영전략실장, 주임",
     "recruit": "경영·회계·사무",
     "position": "경영전략실장, 주임",
     "duty": "경영전략실 총괄 및 회계,예산,인사,기획 등",
+    "licenses": []
+  },
+  {
+    "id": 82776,
+    "organization": "경주스마트미디어센터",
+    "title": "(재)경주AI·미디어센터 기간제 채용 공고(사업관리, 3개분야)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82776",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "실무직",
+    "duty": "사업 운영지원",
+    "licenses": []
+  },
+  {
+    "id": 82773,
+    "organization": "춘천바이오산업진흥원",
+    "title": "2027년 제1차 공개채용(기계설비운영_원급,복합문화혁신센터 운영 관리/실무_계약직)",
+    "startDate": "2027-01-04",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82773",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "yes",
+    "reason": "제목: 2027년 제1차 공개채용(기계설비운영_원급,복합문화혁신센",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
     "licenses": []
   },
   {
@@ -70,11 +342,55 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82772",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "업무 내용: 정책기획ㆍ운영, 기업지원 운영, 경",
     "recruit": "경영·회계·사무",
     "position": "6급",
     "duty": "정책기획ㆍ운영, 기업지원 운영, 경영지원사무 등",
+    "licenses": []
+  },
+  {
+    "id": 82766,
+    "organization": "성남시의료원",
+    "title": "2026년 제16회 성남시의료원 직원채용 모집 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82766",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82764,
+    "organization": "재단법인 울산경제일자리진흥원",
+    "title": "2026년도 제9차 계약직 공개경쟁 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82764",
+    "region": "울산",
+    "residence": "울산광역시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "recruit": "경영·회계·사무",
+    "position": "선임",
+    "duty": "지원사업 운영(기회발전특구, 울주 청년창업아카데미, 울주 꿈꾸는 청년대장간 등)",
     "licenses": []
   },
   {
@@ -89,6 +405,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82763",
     "region": "부산",
     "residence": "",
+    "contractPeriod": "",
+    "career": "경력 3년 이상",
     "mechanical": "check",
     "reason": "제목에 시설·설비 관련 말: 직원 채용(일반행정 3명, 청사관리 1명)",
     "recruit": "경영·회계·사무",
@@ -111,10 +429,148 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82761",
     "region": "서울",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
     "recruit": "기타",
     "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82760,
+    "organization": "대구공공시설관리공단",
+    "title": "대구공공시설관리공단 두류수영장 위탁강사 공개모집 재공고",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82760",
+    "region": "대구",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 두류수영장 위탁강사 공개모집 재공고",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82759,
+    "organization": "금천일자리 주식회사",
+    "title": "「금천일자리주식회사」 사업관리팀 기간제 사무직원 채용 재공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82759",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 식회사」 사업관리팀 기간제 사무직원 채용 재공고",
+    "recruit": "사업관리",
+    "position": "주임",
+    "duty": "용역관리",
+    "licenses": [
+      "운전면허증"
+    ]
+  },
+  {
+    "id": 82758,
+    "organization": "담양군노인복지관",
+    "title": "2026년 노인맞춤돌봄서비스 수행인력(생활지원사) 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82758",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2026년 노인맞춤돌봄서비스 수행인력(생활지원사)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "노인맞춤돌봄 생활지원사",
+    "licenses": [
+      "운전면허"
+    ]
+  },
+  {
+    "id": 82757,
+    "organization": "서울특별시농수산식품공사",
+    "title": "서울특별시농수산식품공사 기간제근로자(안전성검사) 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82757",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "관련 학사 학위 이상 소지자"
+    ]
+  },
+  {
+    "id": 82755,
+    "organization": "인천광역시부평구시설관리공단",
+    "title": "2027년 제2회 초단시간근로자 공개경쟁채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82755",
+    "region": "인천",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "직급: 초단시간근로자(강사)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "초단시간근로자(강사)",
+    "duty": "북부교육문화센터 수영 강습 및 안전근무, GX, 문화강좌, 다목적체육관(탁구, 배드민턴, 농구) 강좌 등",
+    "licenses": [
+      "관련분야 자격증 (수상인명구조원 등)"
+    ]
+  },
+  {
+    "id": 82754,
+    "organization": "용인문화재단",
+    "title": "2027년 (재)용인문화재단 문화도시팀 사업기간제 근로자 채용 공고",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82754",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 (재) 문화도시팀 사업기간제 근로자 채",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "주임",
     "duty": "",
     "licenses": []
   },
@@ -130,6 +586,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82753",
     "region": "전남·광주",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "업무 내용: · 고위기청소년 집중 심리클리닉 운영 ·",
     "recruit": "사회복지·종교",
@@ -153,6 +611,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82750",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
     "recruit": "기타",
@@ -172,6 +632,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82749",
     "region": "서울",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
     "recruit": "문화·예술·디자인·방송",
@@ -180,6 +642,48 @@
     "licenses": [
       "공고문 참조"
     ]
+  },
+  {
+    "id": 82745,
+    "organization": "중랑구시설관리공단",
+    "title": "중랑구시설관리공단 임원 공개모집 재공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82745",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 임원 공개모집 재공고",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82744,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원(환경미화) 모집 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82744",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 구리구간 일용직 계약직원(환경미화) 모집 공고",
+    "recruit": "경비·청소",
+    "position": "",
+    "duty": "",
+    "licenses": []
   },
   {
     "id": 82742,
@@ -193,11 +697,78 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82742",
     "region": "대구",
     "residence": "대구광역시",
-    "mechanical": "no",
-    "reason": "업무 내용: 업무보조 등",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
     "recruit": "기타",
     "position": "장애인 청년 체험형 인턴",
     "duty": "업무보조 등",
+    "licenses": []
+  },
+  {
+    "id": 82741,
+    "organization": "경상북도안동의료원",
+    "title": "계약직 방사선사(육아휴직 대체) 채용 재공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-02",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82741",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 계약직 방사선사(육아휴직 대체) 채용 재",
+    "recruit": "보건·의료",
+    "position": "계약직 방사선사",
+    "duty": "· 방사선사 업무",
+    "licenses": [
+      "방사선사 면허증"
+    ]
+  },
+  {
+    "id": 82740,
+    "organization": "목포시의료원",
+    "title": "제2026-89호 직원 채용 공고(조리원)",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82740",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 6-89호 직원 채용 공고(조리원)",
+    "recruit": "음식서비스",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82739,
+    "organization": "목포시의료원",
+    "title": "제2026-89호 직원 채용 공고(미화원",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82739",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 6-89호 직원 채용 공고(미화원",
+    "recruit": "경비·청소",
+    "position": "",
+    "duty": "공고문 참조",
     "licenses": []
   },
   {
@@ -212,6 +783,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82738",
     "region": "전남·광주",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "yes",
     "reason": "직무 분야: 기계",
     "recruit": "기계",
@@ -221,6 +794,287 @@
       "정보통신기사",
       "산업안전기사",
       "기계설비기사"
+    ]
+  },
+  {
+    "id": 82737,
+    "organization": "고양국제박람회재단",
+    "title": "(재)고양국제박람회재단 2027년도 단시간근로자 채용",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-02",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82737",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 고양꽃전시관 주말·공휴일 대관 운영",
+    "recruit": "기타",
+    "position": "사원",
+    "duty": "고양꽃전시관 주말·공휴일 대관 운영 지원",
+    "licenses": []
+  },
+  {
+    "id": 82736,
+    "organization": "경상북도 농식품유통교육진흥원",
+    "title": "경북농업마이스터대학 과정장 공개경쟁 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82736",
+    "region": "경북",
+    "residence": "경상북도, 대구광역시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82733,
+    "organization": "재단법인 경기도미래세대재단",
+    "title": "2027년 제1차 경기도 청년미래센터 직원 채용공고-기간제 가족돌봄청년지원 팀원_수원",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82733",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 직원 채용공고-기간제 가족돌봄청년지원 팀원_수원",
+    "recruit": "경영·회계·사무",
+    "position": "팀원",
+    "duty": "가족돌봄 청년지원 팀원 업무",
+    "licenses": []
+  },
+  {
+    "id": 82732,
+    "organization": "재단법인 경기도미래세대재단",
+    "title": "2027년 제1차 경기도 청년미래센터 직원 채용공고-기간제 가족돌봄청년지원 팀원_의정부",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82732",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 직원 채용공고-기간제 가족돌봄청년지원 팀원_의정부",
+    "recruit": "경영·회계·사무",
+    "position": "팀원",
+    "duty": "가족돌봄 청년지원 팀원 업무",
+    "licenses": []
+  },
+  {
+    "id": 82731,
+    "organization": "재단법인 경기도미래세대재단",
+    "title": "2027년 제1차 경기도 청년미래센터 직원 채용공고-기간제 고립은둔청년지원 팀원_수원",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82731",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "recruit": "경영·회계·사무",
+    "position": "팀원",
+    "duty": "고립은둔 청년지원 팀원 업무",
+    "licenses": []
+  },
+  {
+    "id": 82730,
+    "organization": "재단법인 경기도미래세대재단",
+    "title": "2027년 제1차 경기도 청년미래센터 직원 채용공고-기간제 고립은둔청년지원 팀원_의정부",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82730",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "recruit": "경영·회계·사무",
+    "position": "팀원",
+    "duty": "고립은둔 청년지원 팀원 업무",
+    "licenses": []
+  },
+  {
+    "id": 82724,
+    "organization": "재단법인 화성에프씨",
+    "title": "(재)화성FC 육아휴직 대체인력 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82724",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 이용·숙박·여행·오락·스포츠)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "주임",
+    "duty": "공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82723,
+    "organization": "재단법인 칠곡문화관광재단",
+    "title": "(재)칠곡문화관광재단 기간제 근로자 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82723",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "붙임 공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82718,
+    "organization": "화성도시공사",
+    "title": "2026년 제4회 화성체력인증센터 기간제근로자(체력측정사) 공개채용 모집 공고",
+    "startDate": "2026-12-19",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82718",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "체력측정사",
+    "duty": "체력측정 및 화성체력인증센터 업무 지원 등",
+    "licenses": [
+      "국민체육진흥법에 따른 체육지도자 자격증 소지자",
+      "2년제 이상 대학 체력측정 과목 이수 체육과 졸업생"
+    ]
+  },
+  {
+    "id": 82717,
+    "organization": "화성도시공사",
+    "title": "산단입주지원부 기간제근로자 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82717",
+    "region": "경기",
+    "residence": "화성특례시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 민원응대 및 사무보조",
+    "recruit": "기타",
+    "position": "기간제근로자",
+    "duty": "민원응대 및 사무보조",
+    "licenses": []
+  },
+  {
+    "id": 82714,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 안성병원 돌봄의료센터 의사직(수탁사업) 채용 재공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82714",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 돌봄의료센터 의사직(수탁사업)",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "",
+    "licenses": [
+      "의사 면허증 소지자 또는 전문의 자격증 소지자"
+    ]
+  },
+  {
+    "id": 82713,
+    "organization": "재단법인 중랑문화재단",
+    "title": "(재)중랑문화재단 양원숲속도서관‧면목정보도서관 시간제근로자 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82713",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: (재) 양원숲속도서관‧면목정보도서관 시간제근로",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82710,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 안성병원 신경과 전문의 채용 재공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82710",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 신경과 전문의 채용 재공고",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "외래 및 입원환자 진료",
+    "licenses": [
+      "의사 면허증",
+      "신경과 전문의 자격증"
     ]
   },
   {
@@ -235,6 +1089,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82707",
     "region": "전남·광주",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 26-89호직원 채용 공고(간호사)",
     "recruit": "보건·의료",
@@ -243,6 +1099,134 @@
     "licenses": [
       "간호사 면허증"
     ]
+  },
+  {
+    "id": 82704,
+    "organization": "경북IT융합산업기술원",
+    "title": "2026년 제6회 장애인 제한경쟁 인력채용공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82704",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 연구)",
+    "recruit": "연구",
+    "position": "채용공고문 참고",
+    "duty": "직무설명서 참고",
+    "licenses": []
+  },
+  {
+    "id": 82703,
+    "organization": "경북IT융합산업기술원",
+    "title": "2026년 제6회 인력채용공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82703",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 연구)",
+    "recruit": "연구",
+    "position": "채용공고문 참고",
+    "duty": "직무설명서 참고",
+    "licenses": []
+  },
+  {
+    "id": 82702,
+    "organization": "전라남도청소년미래재단",
+    "title": "[공고 제2026-84호] 2026년 기간제 직원 채용 공고",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82702",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82701,
+    "organization": "서울특별시평생교육진흥원",
+    "title": "2026년 제7차 신규직원 채용 공고(계약직 9명)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82701",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 교육·자연·사회과학)",
+    "recruit": "교육·자연·사회과학",
+    "position": "",
+    "duty": "공고문 참고",
+    "licenses": [
+      "평생교육사"
+    ]
+  },
+  {
+    "id": 82700,
+    "organization": "익산문화관광재단",
+    "title": "2027년 익산문화관광재단 기간제근로자 채용공고(익산솜리문화의 숲)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82700",
+    "region": "전북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "업무 내용에 시설·설비 관련 말: 익산솜리문화의 숲 대관 및 시설관리, 공간 운영 지원, 행정업",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "익산솜리문화의 숲 대관 및 시설관리, 공간 운영 지원, 행정업무 등",
+    "licenses": []
+  },
+  {
+    "id": 82699,
+    "organization": "대전광역시시설관리공단",
+    "title": "공단 임원 수행비서(휴직 대체) 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82699",
+    "region": "대전",
+    "residence": "대전광역시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 임원 수행비서(휴직 대체) 채용",
+    "recruit": "운전·운송",
+    "position": "공고문 참조",
+    "duty": "공고문 참조",
+    "licenses": []
   },
   {
     "id": 82696,
@@ -256,6 +1240,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82696",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 지역필수의사제 내과 및 외과 전문의",
     "recruit": "보건·의료",
@@ -278,6 +1264,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82695",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 응급실 당직 의사 초빙",
     "recruit": "보건·의료",
@@ -300,8 +1288,31 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82694",
     "region": "충남",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82693,
+    "organization": "강화군시설관리공단",
+    "title": "강화군시설관리공단 관광사업부 기간제근로자 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82693",
+    "region": "인천",
+    "residence": "인천광역시 강화군",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 관광사업부 기간제근로자 채용 공",
     "recruit": "사업관리",
     "position": "",
     "duty": "",
@@ -319,9 +1330,340 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82692",
     "region": "인천",
     "residence": "인천광역시 강화군",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 문화복지부 기간제근로자 및 청년",
     "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82690,
+    "organization": "강원개발공사",
+    "title": "강원개발공사 임원(상임이사) 모집 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82690",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 임원(상임이사) 모집 공고",
+    "recruit": "사업관리",
+    "position": "본부장",
+    "duty": "첨부파일 참고",
+    "licenses": []
+  },
+  {
+    "id": 82689,
+    "organization": "경북행복재단",
+    "title": "경상북도청소년수련원 직원 채용 공개모집 공고(청소년지도사, 조리원)",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82689",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 직원 채용 공개모집 공고(청소년지도사, 조리원)",
+    "recruit": "교육·자연·사회과학",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "조리사 자격증",
+      "청소년지도사 3급 이상"
+    ]
+  },
+  {
+    "id": 82688,
+    "organization": "안양문화예술재단",
+    "title": "2027년 제1회 기간제근로자 공개채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82688",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제(주임)",
+    "duty": "첨부파일(공고문)참조",
+    "licenses": []
+  },
+  {
+    "id": 82687,
+    "organization": "재단법인 구리시상권활성화재단",
+    "title": "구리시상권활성화재단 2026년 제4차 기간제(소상공인 종합지원센터 행정 업무 지원) 직원 채용 재공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82687",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 제4차 기간제(소상공인 행정 업무 지원) 직원 채용 재",
+    "recruit": "경영·회계·사무",
+    "position": "공고문 참조",
+    "duty": "공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82686,
+    "organization": "재단법인 익산푸드통합지원센터",
+    "title": "2026년 9차 신규직원(기간제) 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82686",
+    "region": "전북",
+    "residence": "전북특별자치도 익산시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "붙임 참고"
+    ]
+  },
+  {
+    "id": 82685,
+    "organization": "재단법인 익산푸드통합지원센터",
+    "title": "2026년 9차 신규직원(기간제) 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82685",
+    "region": "전북",
+    "residence": "전북특별자치도 익산시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 영업판매)",
+    "recruit": "영업판매",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82684,
+    "organization": "재단법인 익산푸드통합지원센터",
+    "title": "2026년 9차 신규직원(기간제) 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82684",
+    "region": "전북",
+    "residence": "전북특별자치도 익산시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 운전·운송)",
+    "recruit": "운전·운송",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "운전면허증",
+      "지게차 운전 관련 자격증"
+    ]
+  },
+  {
+    "id": 82683,
+    "organization": "재단법인 익산푸드통합지원센터",
+    "title": "2026년 9차 신규직원(기간제) 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82683",
+    "region": "전북",
+    "residence": "전북특별자치도 익산시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82681,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 수원병원 원무과 영양사 (육아휴직대직자-비정규직) 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82681",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 원무과 영양사 (육아휴직대직자-",
+    "recruit": "보건·의료",
+    "position": "영양사",
+    "duty": "공고문 참조",
+    "licenses": [
+      "영양사 면허증"
+    ]
+  },
+  {
+    "id": 82680,
+    "organization": "재단법인 경상남도 관광재단",
+    "title": "(재)경남관광재단 2027년 공무직 및 기간제근로자 채용(1차) 재공고 - MICE지원팀(대체) -",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82680",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82679,
+    "organization": "경기연구원",
+    "title": "경기연구원 기획조정부 계약직 연구인력 모집",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82679",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 기획조정부 계약직 연구인력 모집",
+    "recruit": "연구",
+    "position": "초빙연구위원 나급",
+    "duty": "「2027년 경기연구원 지속가능경영 성과분석 및 개선방안」 과제 연구수행",
+    "licenses": []
+  },
+  {
+    "id": 82678,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 안성병원 신경외과 전문의 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82678",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 신경외과 전문의 채용 공고",
+    "recruit": "보건·의료",
+    "position": "의사",
+    "duty": "환자진료",
+    "licenses": [
+      "의사 면허증 및 신경외과 전문의 자격증 소지자"
+    ]
+  },
+  {
+    "id": 82677,
+    "organization": "재단법인 중랑문화재단",
+    "title": "(재)중랑문화재단 2027년 중화어린이도서관 및 작은도서관 시간제근로자(사서) 채용",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82677",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 재) 2027년 중화어린이도서관 및 작은도서관 시간제근로",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82676,
+    "organization": "목포문화재단",
+    "title": "(재)목포문화재단 기간제근로자 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82676",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82675,
+    "organization": "전남광주통합특별시서구시설관리공단",
+    "title": "2026년 기간제근로자 통합채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82675",
+    "region": "전남·광주",
+    "residence": "전남광주통합특별시 5개구(동구,서구,남구,북구,광산구)",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
     "position": "",
     "duty": "",
     "licenses": []
@@ -338,6 +1680,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82674",
     "region": "서울",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 채용공고] 정규직(일반8급_회원관리업무 외) 4명 채용 공고",
     "recruit": "경영·회계·사무",
@@ -359,6 +1703,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82673",
     "region": "서울",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "yes",
     "reason": "제목: 수영지도 1명, 기술8급_기계 3명) 채용 공고",
     "recruit": "이용·숙박·여행·오락·스포츠",
@@ -367,6 +1713,291 @@
     "licenses": [
       "공고문 참조"
     ]
+  },
+  {
+    "id": 82672,
+    "organization": "영양군영양축제관광재단",
+    "title": "영양작은영화관 육아휴직대체 기간제 근로자 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82672",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 영양작은영화관 육아휴직대체 기간",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82670,
+    "organization": "포항시장학회",
+    "title": "(재)포항시장학회(서울 포항학사) 기간제 근로자 채용",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82670",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "직급: 조리사",
+    "recruit": "음식서비스",
+    "position": "조리사",
+    "duty": "단체급식 조리, 위생·청소, 식단관리 포함",
+    "licenses": [
+      "조리 기능사 이상 자격"
+    ]
+  },
+  {
+    "id": 82669,
+    "organization": "송파구시설관리공단",
+    "title": "(송파구시설관리공단 공고 제2026-53호)기간제근로자 모집 공고(송파헬스센터 운영 및 관리)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82669",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 기간제근로자 모집 공고(송파헬스센터 운영 및 관리)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82667,
+    "organization": "재단법인 강원특별자치도경제진흥원",
+    "title": "강원특별자치도경제진흥원 2026년 제7차 공개채용 공고(기간제)",
+    "startDate": "2026-12-19",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82667",
+    "region": "강원",
+    "residence": "강원특별자치도",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82666,
+    "organization": "재단법인 강원특별자치도경제진흥원",
+    "title": "강원특별자치도경제진흥원 2026년 제7차 공개채용(경력경쟁) 공고(기간제)",
+    "startDate": "2026-12-19",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82666",
+    "region": "강원",
+    "residence": "강원특별자치도",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "공고문 참조",
+    "licenses": [
+      "공고문 참고"
+    ]
+  },
+  {
+    "id": 82664,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 안성병원 360도 통합돌봄도시 수탁사업 ( 작업치료사/ 물리치료사)채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82664",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 360도 통합돌봄도시 수탁사업 ( 작업치료사",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "작업치료사, 물리치료사 업무",
+    "licenses": [
+      "작업치료사 면허증",
+      "물리치료사면허증 소지자 및 BOBATH",
+      "또는 NDT또는PNF certification"
+    ]
+  },
+  {
+    "id": 82663,
+    "organization": "창원시설공단",
+    "title": "여좌국민체육센터 프로그램 도급강사 공개모집 공고문",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82663",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 여좌국민체육센터 프로그램 도급강사 공개",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "도급 강사",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82661,
+    "organization": "중구문화재단",
+    "title": "어울림도서관 개관시간연장 지원사업 근로자 채용 공고(~12.28.)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82661",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 어울림도서관 개관시간연장 지원사업 근",
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "준사서 이상 자격증 소지자"
+    ]
+  },
+  {
+    "id": 82660,
+    "organization": "창원시정연구원",
+    "title": "창원시정연구원 창원청년비전센터 운영직원 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82660",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "공고문 참조",
+    "duty": "공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82657,
+    "organization": "재단법인 경상북도호국보훈재단",
+    "title": "2027년도 경상북도호국보훈재단 기간제근로자 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82657",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경비·청소)",
+    "recruit": "경비·청소",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82656,
+    "organization": "성남시청소년청년재단",
+    "title": "2027년 제2회 기간제근로자(공무직 대체인력) 채용 재공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82656",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82655,
+    "organization": "김해문화관광재단",
+    "title": "(재)김해문화관광재단 문화도시팀 기간제노동자(다어울림생활문화센터) 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82655",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: (재) 문화도시팀 기간제노동자(다어울림",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82653,
+    "organization": "스크립스코리아항체연구원",
+    "title": "2026년 하반기 SKAI 연구직(과제계약직) 채용 연장 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82653",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2026년 하반기 SKAI 연구직(과제계약직) 채용 연장",
+    "recruit": "연구",
+    "position": "",
+    "duty": "",
+    "licenses": []
   },
   {
     "id": 82651,
@@ -380,6 +2011,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82651",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "경력 1년 이상",
     "mechanical": "check",
     "reason": "자격증: 환경 또는 전기, 기계 분야 기능사 이상의 자격증 (다른 분야도 가능)",
     "recruit": "보건·의료",
@@ -402,6 +2035,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82649",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 공공사업과 간호사(정규직) 채용 공고",
     "recruit": "보건·의료",
@@ -410,6 +2045,29 @@
     "licenses": [
       "간호사 면허증",
       "운전면허증"
+    ]
+  },
+  {
+    "id": 82647,
+    "organization": "안산도시개발(주)",
+    "title": "안산시_안산도시개발(주) 수소인프라시설운영센터 및 수소e로움충전소 기간제 근로자 채용공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82647",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 환경·에너지·안전)",
+    "recruit": "환경·에너지·안전",
+    "position": "촉탁직",
+    "duty": "채용공고문 참조",
+    "licenses": [
+      "채용공고문 참조"
     ]
   },
   {
@@ -424,9 +2082,76 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82646",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
     "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82645,
+    "organization": "안양시청소년재단",
+    "title": "2026년 제3회 초단시간근로자(주말 안내데스크) 공개경쟁채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82645",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 청소년문화의집 운영보조",
+    "recruit": "기타",
+    "position": "초단시간근로자(주말 안내데스크)",
+    "duty": "청소년문화의집 운영보조",
+    "licenses": []
+  },
+  {
+    "id": 82640,
+    "organization": "김해시복지재단",
+    "title": "(재)김해시복지재단 업무직 직원 공개경쟁 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82640",
+    "region": "경남",
+    "residence": "경상남도 김해시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "주임",
+    "duty": "공고문 참조",
+    "licenses": [
+      "조리기능사 자격증"
+    ]
+  },
+  {
+    "id": 82638,
+    "organization": "포항시시설관리공단",
+    "title": "다원복합센터 시간강사 모집 공고(긴급)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82638",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 다원복합센터 시간강사 모집 공고(긴급)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
     "position": "",
     "duty": "",
     "licenses": []
@@ -443,12 +2168,173 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82637",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 연구)",
     "recruit": "연구",
     "position": "채용공고 참고",
     "duty": "채용공고 참고",
     "licenses": []
+  },
+  {
+    "id": 82636,
+    "organization": "전북특별자치도 남원의료원",
+    "title": "전북특별자치도 남원의료원 간호조무사(기간제) 채용시험 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82636",
+    "region": "전북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 간호조무사(기간제) 채용시험 공",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "병동 지원",
+    "licenses": [
+      "간호조무사"
+    ]
+  },
+  {
+    "id": 82635,
+    "organization": "전북특별자치도 남원의료원",
+    "title": "전북특별자치도 남원의료원 미화운영(기간제) 채용시험 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82635",
+    "region": "전북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 미화운영(기간제) 채용시험 공고",
+    "recruit": "경비·청소",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82633,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 물리치료사 육아휴직 대체인력 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82633",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 물리치료사 육아휴직 대체인력 채용",
+    "recruit": "보건·의료",
+    "position": "물리치료사",
+    "duty": "물리치료사 업무 전반",
+    "licenses": [
+      "물리치료사 면허증"
+    ]
+  },
+  {
+    "id": 82632,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 [진단검사의학팀] 초단시간 근로자(단기간 아르바이트) 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82632",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "진단검사의학팀 보조원",
+    "licenses": [
+      "임상병리사 면허증 소지자"
+    ]
+  },
+  {
+    "id": 82631,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 [영상의학팀] 초단시간 근로자(단기간 아르바이트) 채용",
+    "startDate": "2026-12-17",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82631",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "영상의학팀 보조원",
+    "licenses": [
+      "방사선사, 간호사 中 1개 이상의 면허증 소지자"
+    ]
+  },
+  {
+    "id": 82630,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 사업계약직 공공의료 행복병원 간호사 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82630",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 사업계약직 공공의료 간호사 채용",
+    "recruit": "보건·의료",
+    "position": "간호사",
+    "duty": "간호사 업무 전반",
+    "licenses": [
+      "간호사 면허증"
+    ]
+  },
+  {
+    "id": 82629,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 영양팀 공무직 조리원(사) 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82629",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 영양팀 공무직 조리원(사) 채용",
+    "recruit": "보건·의료",
+    "position": "조리원(사)",
+    "duty": "조리원(사) 업무전반",
+    "licenses": [
+      "조리사 자격증 소지자 우대"
+    ]
   },
   {
     "id": 82628,
@@ -462,6 +2348,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82628",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목에 시설·설비 관련 말: 경상북도 정규직 시설관리사 채용",
     "recruit": "보건·의료",
@@ -483,6 +2371,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82627",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "yes",
     "reason": "제목: 북도 정규직 시설관리사(기계설비유지관리자) 채용",
     "recruit": "보건·의료",
@@ -490,6 +2380,29 @@
     "duty": "기계설비유지관리자 업무 전반",
     "licenses": [
       "기계설비유지관리자 중급 이상"
+    ]
+  },
+  {
+    "id": 82626,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 공무직 간호조무사 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82626",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 공무직 간호조무사 채용",
+    "recruit": "보건·의료",
+    "position": "간호조무사",
+    "duty": "간호조무사 업무 전반",
+    "licenses": [
+      "간호조무사 자격증"
     ]
   },
   {
@@ -504,6 +2417,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82625",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 경상북도 임상병리사 임금피크제 대체인력",
     "recruit": "보건·의료",
@@ -511,6 +2426,29 @@
     "duty": "임상병리사 업무 전반",
     "licenses": [
       "임상병리사 면허증"
+    ]
+  },
+  {
+    "id": 82624,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 방사선사 임금피크제 대체인력 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82624",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 방사선사 임금피크제 대체인력 채용",
+    "recruit": "보건·의료",
+    "position": "방사선사",
+    "duty": "방사선사 업무 전반",
+    "licenses": [
+      "방사선사 면허증"
     ]
   },
   {
@@ -525,6 +2463,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82623",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 경상북도 정규직 간호사 채용",
     "recruit": "보건·의료",
@@ -533,6 +2473,142 @@
     "licenses": [
       "간호사 면허증"
     ]
+  },
+  {
+    "id": 82622,
+    "organization": "경상북도김천의료원",
+    "title": "경상북도 김천의료원 난임·임산부 심리상담센터 팀원 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82622",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 상북도 난임·임산부 심리상담센터 팀원 채용",
+    "recruit": "보건·의료",
+    "position": "팀원",
+    "duty": "해당 직위 업무전반",
+    "licenses": [
+      "간호사 면허증",
+      "임상심리사 면허증",
+      "사회복지사 면허증"
+    ]
+  },
+  {
+    "id": 82619,
+    "organization": "양주도시공사",
+    "title": "2027년 양주체육복지센터 시간제 강사 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82619",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 양주체육복지센터 시간제 강사 채용",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "생활체육지도사 2급 수영",
+      "인명구조요원"
+    ]
+  },
+  {
+    "id": 82617,
+    "organization": "성동미래일자리(주)",
+    "title": "성동미래일자리(주) 현장근로자 채용 공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82617",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경비·청소)",
+    "recruit": "경비·청소",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82614,
+    "organization": "웅상종합사회복지관",
+    "title": "웅상종합사회복지관 2027년 기간제근로자(통합돌봄사업 전담인력) 공개경쟁 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82614",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 기간제근로자(통합돌봄사업 전담인력) 공개경쟁 채",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "통합돌봄사업 업무 전반",
+    "licenses": [
+      "사회복지사 자격증 소지자",
+      "운전면허증 소지 및 운전가능자"
+    ]
+  },
+  {
+    "id": 82613,
+    "organization": "경상북도경제진흥원",
+    "title": "(재)경상북도경제진흥원 기간제근로자(장애인) 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82613",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 부서업무 및 행정업무 지원 (중소기업 지원",
+    "recruit": "경영·회계·사무",
+    "position": "주임",
+    "duty": "부서업무 및 행정업무 지원 (중소기업 지원 및 육성업무, 일자리 및 창업관련 업무지원)",
+    "licenses": []
+  },
+  {
+    "id": 82612,
+    "organization": "포항시시설관리공단",
+    "title": "장량국민체육센터 수영장 파트강사 모집 공고(긴급)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82612",
+    "region": "경북",
+    "residence": "경상북도 포항시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 장량국민체육센터 수영장 파트강사 모집",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
   },
   {
     "id": 82610,
@@ -546,6 +2622,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82610",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 임원(사장) 공개모집 공고",
     "recruit": "경영·회계·사무",
@@ -565,11 +2643,57 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82609",
     "region": "인천",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
     "recruit": "사회복지·종교",
     "position": "채용 공고 참조",
     "duty": "채용 공고 참조",
+    "licenses": []
+  },
+  {
+    "id": 82608,
+    "organization": "성북구도시관리공단",
+    "title": "[채용공고] 성북구도시관리공단 육아종합지원센터 특수교사(기간직 국시비지원사업 인력) 채용공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82608",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: [채용공고] 특수교사(기간직 국시비지원사업 인력",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "채용공고문 참조"
+    ]
+  },
+  {
+    "id": 82605,
+    "organization": "신라문화유산연구원",
+    "title": "(재)신라문화유산연구원 계약직 직원 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82605",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 연구)",
+    "recruit": "연구",
+    "position": "",
+    "duty": "공고서 참조",
     "licenses": []
   },
   {
@@ -584,11 +2708,166 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82603",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
     "recruit": "경영·회계·사무",
     "position": "",
     "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82601,
+    "organization": "중구시설관리공단",
+    "title": "2026년 하반기 기간제근로자(주차관리, 환경관리) 채용공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82601",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 26년 하반기 기간제근로자(주차관리, 환경관리) 채용공고",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82600,
+    "organization": "중구시설관리공단",
+    "title": "2026년 하반기 기간제근로자(모노레일) 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82600",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82599,
+    "organization": "중구시설관리공단",
+    "title": "2026년 하반기 기간제근로자(시설안내) 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82599",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82598,
+    "organization": "대구광역시행복진흥사회서비스원",
+    "title": "대구광역시행복진흥사회서비스원 2026년 제10차 직원채용 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82598",
+    "region": "대구",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82592,
+    "organization": "안산환경재단",
+    "title": "(재)안산환경재단 직원(기간제근로자) 공개모집 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82592",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "2027. 2. 1. ~ 2027. 12. 31.",
+    "career": "",
+    "mechanical": "check",
+    "reason": "업무 내용에 시설·설비 관련 말: 안산갈대습지 시설물 현장관리, 안산갈대습지 생",
+    "recruit": "기타",
+    "position": "사원",
+    "duty": "안산갈대습지 시설물 현장관리, 안산갈대습지 생태누리관 및 해설사 운영 관리",
+    "licenses": [
+      "조경기술사, 산림기술사, 자연환경기술사",
+      "조경기사, 산림기사, 식물보호기사 등"
+    ]
+  },
+  {
+    "id": 82591,
+    "organization": "웅상종합사회복지관",
+    "title": "웅상종합사회복지관 2027년 기간제근로자(고독·고립예방 및 관리사업 전담인력) 공개경쟁 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82591",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "고독·고립예방 및 관리사업 전반",
+    "licenses": [
+      "사회복지사 자격증 소지자",
+      "운전면허증 소지 및 운전가능자"
+    ]
+  },
+  {
+    "id": 82590,
+    "organization": "재단법인 전주시정연구원",
+    "title": "2026년 제4회 전주시정연구원 직원(연구직)채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82590",
+    "region": "전북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2026년 제4회 직원(연구직)채용 공고",
+    "recruit": "연구",
+    "position": "초빙연구위원, 위촉연구원",
+    "duty": "지역 탄소중립 관련 연구 등",
     "licenses": []
   },
   {
@@ -603,11 +2882,34 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82588",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "직급: 경영전략실장, 주임",
     "recruit": "경영·회계·사무",
     "position": "경영전략실장, 주임",
     "duty": "경영전략실 총괄 및 회계,예산,인사,기획 등",
+    "licenses": []
+  },
+  {
+    "id": 82587,
+    "organization": "은평구시설관리공단",
+    "title": "2026년 제8차 직원 공개채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-25",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82587",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
     "licenses": []
   },
   {
@@ -622,10 +2924,33 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82586",
     "region": "서울",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
     "recruit": "경영·회계·사무",
     "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82581,
+    "organization": "광주광역시 관광공사",
+    "title": "2027년 광주관광공사 육아휴직대체-시설관리(기계) 기간제근로자 채용 재공고",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82581",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "yes",
+    "reason": "제목: 육아휴직대체-시설관리(기계) 기간제근로자 채용 재공고",
+    "recruit": "사업관리",
+    "position": "PM",
     "duty": "",
     "licenses": []
   },
@@ -641,12 +2966,38 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82578",
     "region": "충남",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
     "recruit": "경영·회계·사무",
     "position": "",
     "duty": "",
     "licenses": []
+  },
+  {
+    "id": 82577,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 안성병원 내과 및 가정의학과(내시경전담의) 전문의 채용 재공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82577",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 가정의학과(내시경전담의) 전문의 채용 재공고",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "의사 면허증",
+      "내과 또는 가정의학과 전문의 자격증"
+    ]
   },
   {
     "id": 82576,
@@ -660,6 +3011,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82576",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "check",
     "reason": "제목에 시설·설비 관련 말: 직원 채용 공고(시설관리)",
     "recruit": "보건·의료",
@@ -667,6 +3020,72 @@
     "duty": "시설관리 업무 등",
     "licenses": [
       "시설관리(채용공고 응시자격 및 조건 참조)"
+    ]
+  },
+  {
+    "id": 82575,
+    "organization": "재단법인 달성교육재단",
+    "title": "2026년 제5회 (재)달성교육재단 기간제 직원(육아휴직대체) 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82575",
+    "region": "대구",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 교육·자연·사회과학)",
+    "recruit": "교육·자연·사회과학",
+    "position": "공고문 참고",
+    "duty": "공고문 참고",
+    "licenses": []
+  },
+  {
+    "id": 82571,
+    "organization": "재단법인 화성시복지재단",
+    "title": "화성시복지재단 2026년 4차 직원 공개채용(블라인드) 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82571",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82569,
+    "organization": "광명시청소년재단",
+    "title": "(재)광명시청소년재단 2027년도 제1회 직원 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82569",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 청소년상담복지센터 총괄, 청소년",
+    "recruit": "기타",
+    "position": "임기제 소장 1명, 정규직 7급 1명",
+    "duty": "청소년상담복지센터 총괄, 청소년 활동 프로그램 기획 및 운영",
+    "licenses": [
+      "청소년상담사",
+      "청소년지도사"
     ]
   },
   {
@@ -681,11 +3100,34 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82565",
     "region": "경기",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: (재) 2026년 정규직(연구직( )) 블라인드 공개채용",
     "recruit": "연구",
     "position": "연구원",
     "duty": "연구행정 지원 / 연구과제 수행 및 지원",
+    "licenses": []
+  },
+  {
+    "id": 82563,
+    "organization": "서산의료원",
+    "title": "직원채용(기간제 업무보조 - 장애인제한경쟁)채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82563",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
     "licenses": []
   },
   {
@@ -700,12 +3142,552 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82562",
     "region": "충남",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 신규직원(정규직조리원)채용 공고",
     "recruit": "보건·의료",
     "position": "",
     "duty": "환자 및 내원객 급식조리 및 배식",
     "licenses": []
+  },
+  {
+    "id": 82561,
+    "organization": "서산의료원",
+    "title": "직원채용(계약직 사례관리자-응급실 기반 자살시도자 사후관리) 채용공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82561",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 직원채용(계약직 사례관리자-응급실 기반 자살시도자 사후관리",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "사회복지사1급"
+    ]
+  },
+  {
+    "id": 82560,
+    "organization": "서산의료원",
+    "title": "신규직원(계약직 간호사(근로시간면제자대체)채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82560",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 신규직원(계약직 간호사(근로시간면제자대체)채용",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "간호사면허증"
+    ]
+  },
+  {
+    "id": 82559,
+    "organization": "서산의료원",
+    "title": "신규직원(계약직 간호사(육아휴직대체)채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82559",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 신규직원(계약직 간호사(육아휴직대체)채용 공고",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "간호사면허증"
+    ]
+  },
+  {
+    "id": 82558,
+    "organization": "서산의료원",
+    "title": "신규직원(계약직 간호사-의료취약지 원격협진 사업 전담인력) 채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82558",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 신규직원(계약직 간호사-의료취약지 원격협진 사업",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "간호사 면허증"
+    ]
+  },
+  {
+    "id": 82555,
+    "organization": "하남문화재단",
+    "title": "2027년 제1회 하남문화재단 기간제근로자 채용(생활문화센터)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82555",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 기간제근로자 채용(생활문화센터)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제근로자",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82554,
+    "organization": "고양문화재단",
+    "title": "2026년 4차 고양문화재단 기간제 직원 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82554",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 대표이사 비서(운전,수행,행정)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제",
+    "duty": "대표이사 비서(운전,수행,행정)",
+    "licenses": []
+  },
+  {
+    "id": 82550,
+    "organization": "구로문화재단",
+    "title": "구로문화재단 공무직 공개채용 모집공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-25",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82550",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경비·청소)",
+    "recruit": "경비·청소",
+    "position": "사원",
+    "duty": "공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82546,
+    "organization": "재단법인 익산푸드통합지원센터",
+    "title": "2026년 8차 신규직원(단시간) 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-25",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82546",
+    "region": "전북",
+    "residence": "전북특별자치도 익산시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 영업판매)",
+    "recruit": "영업판매",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82545,
+    "organization": "경기대진테크노파크",
+    "title": "(재)경기대진테크노파크 유기계약직 일반직 5급 채용 신규공고(TF파주청년창업지원센터)",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82545",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "5급 주임",
+    "duty": "직무기술서 참조",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82543,
+    "organization": "광주환경공단",
+    "title": "광주환경공단 2027년 기간제근로자 통합 채용 공고",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82543",
+    "region": "전남·광주",
+    "residence": "전남광주통합특별시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82536,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 안성병원 약사(휴직대체)채용 재공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82536",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 약사(휴직대체)채용 재공고",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "약사 면허증"
+    ]
+  },
+  {
+    "id": 82534,
+    "organization": "종로문화재단",
+    "title": "2026년 제2차 종로문화재단 고령친화직 제한경쟁 채용 모집 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82534",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경비·청소)",
+    "recruit": "경비·청소",
+    "position": "기간제근로자",
+    "duty": "재단 홈페이지(www.jfac.or.kr) 참고",
+    "licenses": []
+  },
+  {
+    "id": 82533,
+    "organization": "종로문화재단",
+    "title": "2026년 제9차 종로문화재단 직원 공개모집 공고(문화예술행정2)",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82533",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 차 직원 공개모집 공고(문화예술행정2)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제근로자",
+    "duty": "재단 홈페이지(www.jfac.or.kr) 참고",
+    "licenses": [
+      "준사서 자격증"
+    ]
+  },
+  {
+    "id": 82532,
+    "organization": "종로문화재단",
+    "title": "2026년 제9차 종로문화재단 직원 공개모집 공고(문화예술행정1)",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82532",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 차 직원 공개모집 공고(문화예술행정1)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제근로자",
+    "duty": "재단 홈페이지(www.jfac.or.kr) 참고",
+    "licenses": [
+      "준사서 자격증"
+    ]
+  },
+  {
+    "id": 82530,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 이천병원 일반기능직 병원보조원(장애인)_비정규직 신규채용 1차 재공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82530",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목에 시설·설비 관련 말: 일반기능직 병원보조원(장애인)_비정규",
+    "recruit": "보건·의료",
+    "position": "병원보조원",
+    "duty": "병동보조, 환자응대 및 병원보조업무",
+    "licenses": [
+      "장애인 증명서"
+    ]
+  },
+  {
+    "id": 82529,
+    "organization": "송파구시설관리공단",
+    "title": "(송파구시설관리공단 공고 제2026-52호)직무능력 중심 공개 경쟁 채용공고(사업장운영관리)",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82529",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82523,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 의정부병원 치위생사(비정규직) 채용공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82523",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 치위생사(비정규직) 채용공고",
+    "recruit": "보건·의료",
+    "position": "치위생사",
+    "duty": "치위생사 업무",
+    "licenses": [
+      "치위생사 면허 소지자"
+    ]
+  },
+  {
+    "id": 82522,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 의정부병원 간호사(비정규직) 채용공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82522",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 간호사(비정규직) 채용공고",
+    "recruit": "보건·의료",
+    "position": "간호사",
+    "duty": "공고문 참조",
+    "licenses": [
+      "간호사 면허증 소지자"
+    ]
+  },
+  {
+    "id": 82519,
+    "organization": "재단법인 제물포문화재단",
+    "title": "2026년 제3차 (재)제물포문화재단 직원채용(기간제근로자) 재공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82519",
+    "region": "인천",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "기간제근로자",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82518,
+    "organization": "담양군노인복지관",
+    "title": "20265년 응급안전안심서비스 수행인력(응급관리요원) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82518",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 20265년 응급안전안심서비스 수행인력(응급",
+    "recruit": "사회복지·종교",
+    "position": "응급관리요원",
+    "duty": "",
+    "licenses": [
+      "사회복지사",
+      "운전면허증"
+    ]
+  },
+  {
+    "id": 82517,
+    "organization": "담양군노인복지관",
+    "title": "20253년 노인맞춤돌봄서비스 수행 인력(전담사회복지사) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82517",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 20253년 노인맞춤돌봄서비스 수행 인력(전담사회복",
+    "recruit": "사회복지·종교",
+    "position": "전담사회복지사",
+    "duty": "",
+    "licenses": [
+      "사회복지사",
+      "운전면허증"
+    ]
+  },
+  {
+    "id": 82515,
+    "organization": "담양군노인복지관",
+    "title": "2026년 노인맞춤돌봄서비스 수행인력(생활지원사) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82515",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2026년 노인맞춤돌봄서비스 수행인력(생활지원사)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "노인맞춤돌봄 생활지원사",
+    "licenses": [
+      "운전면허"
+    ]
+  },
+  {
+    "id": 82514,
+    "organization": "강원특별자치도강릉의료원",
+    "title": "공고2026-102호 기간제 간호조무사(육아휴직 대체) 채용공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82514",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 고2026-102호 기간제 간호조무사(육아휴직 대체) 채용",
+    "recruit": "보건·의료",
+    "position": "기간제",
+    "duty": "외래진료 보조",
+    "licenses": [
+      "간호조무사 자격증"
+    ]
+  },
+  {
+    "id": 82513,
+    "organization": "강원특별자치도강릉의료원",
+    "title": "공고2026-102호 기간제 사무보조원(육아휴직 대체) 채용공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82513",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 고2026-102호 기간제 사무보조원(육아휴직 대체) 채용",
+    "recruit": "보건·의료",
+    "position": "기간제",
+    "duty": "붙임문서, 홈페이지 채용공고 참조",
+    "licenses": [
+      "보건의료정보관리사"
+    ]
   },
   {
     "id": 82512,
@@ -719,6 +3701,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82512",
     "region": "강원",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: -102호 보건직 8급 작업치료사",
     "recruit": "보건·의료",
@@ -740,6 +3724,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82511",
     "region": "강원",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 공고2026-101호 응급실 전담의 채용공고",
     "recruit": "보건·의료",
@@ -748,6 +3734,27 @@
     "licenses": [
       "의사면허증 소지자"
     ]
+  },
+  {
+    "id": 82506,
+    "organization": "재단법인 경상북도인재평생교육재단",
+    "title": "경상북도 평생교육이용권 기간제 근로자 채용계획 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82506",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 경상북도 평생교육이용권 기간제 근로자 채용계",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
   },
   {
     "id": 82505,
@@ -761,6 +3768,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82505",
     "region": "대구",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 2026년 제8회 직원(조리사) 채용 공고",
     "recruit": "사회복지·종교",
@@ -769,6 +3778,48 @@
     "licenses": [
       "조리업무 관련 자격증"
     ]
+  },
+  {
+    "id": 82504,
+    "organization": "성동문화재단",
+    "title": "(재)성동문화재단 직원 채용 공고(성동구 구립도서관 기간제근로자(개관연장))",
+    "startDate": "2026-12-14",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82504",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 직원 채용 공고(성동구 구립도서관 기간제근로자(개관연장))",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82502,
+    "organization": "목포수산물유통센터",
+    "title": "(재)목포수산물유통센터 센터장 공개모집 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82502",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: (재) 센터장 공개모집 공고",
+    "recruit": "사업관리",
+    "position": "센터장",
+    "duty": "센터 업무 총괄",
+    "licenses": []
   },
   {
     "id": 82495,
@@ -782,12 +3833,1260 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82495",
     "region": "경남",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 직원 채용 공고(운영지원직 조리원 1명)",
     "recruit": "보건·의료",
     "position": "",
     "duty": "공고문 참고",
     "licenses": []
+  },
+  {
+    "id": 82491,
+    "organization": "재단법인 성남산업진흥원",
+    "title": "2026년 신규직원(사업전담 계약직) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82491",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "공고문 참조",
+    "duty": "직무기술서 참조",
+    "licenses": []
+  },
+  {
+    "id": 82490,
+    "organization": "재단법인 성남산업진흥원",
+    "title": "2026년 신규직원(사업전담 계약직) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82490",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "공고문 참조",
+    "duty": "직무기술서 참조",
+    "licenses": []
+  },
+  {
+    "id": 82486,
+    "organization": "동작문화재단",
+    "title": "2027 꿈의 무용단 코디네이터 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82486",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027 꿈의 무용단 코디네이터 채용 공고",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "채용공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82485,
+    "organization": "동작문화재단",
+    "title": "2026년 제15차 직원 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82485",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "채용공고문 참조",
+    "licenses": []
+  },
+  {
+    "id": 82484,
+    "organization": "동작문화재단",
+    "title": "2026년 제14차 직원 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82484",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "준사서 이상 자격증"
+    ]
+  },
+  {
+    "id": 82483,
+    "organization": "대전연구원",
+    "title": "대전연구원 기간제근로자(대전도시안전연구센터 육아휴직 대체인력) 채용공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82483",
+    "region": "대전",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 기간제근로자(대전도시안전연구센터 육아휴직 대체인력) 채",
+    "recruit": "사업관리",
+    "position": "위촉연구원",
+    "duty": "직무기술서 참고",
+    "licenses": []
+  },
+  {
+    "id": 82475,
+    "organization": "재단법인 구미문화재단",
+    "title": "(재)구미문화재단 2027년 기간제근로자 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82475",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82394,
+    "organization": "성동문화재단",
+    "title": "성동12호점 우리동네키움센터 서울숲아이꿈누리터 직원(전일제 돌봄교사) 채용 공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-25",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82394",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "업무 내용에 시설·설비 관련 말: 프로그램 계획 및 운영, 시설관리 및 아동 돌봄에 관련된 업",
+    "recruit": "사회복지·종교",
+    "position": "전일제 돌봄교사",
+    "duty": "돌봄 프로그램 계획 및 운영, 시설관리 및 아동 돌봄에 관련된 업무 등",
+    "licenses": [
+      "사회복지사 2급 이상",
+      "보육교사 2급 이상",
+      "유치원, 초중등교사 자격증",
+      "청소년지도사 2급 이상"
+    ]
+  },
+  {
+    "id": 82381,
+    "organization": "밀양물산 주식회사",
+    "title": "2027년 선샤인밀양테마파크운영부 직원(계약직) 채용 공개모집 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82381",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사업관리)",
+    "recruit": "사업관리",
+    "position": "8급(과장)",
+    "duty": "선샤인밀양테마파크 농촌테마공원 운영",
+    "licenses": []
+  },
+  {
+    "id": 82375,
+    "organization": "금천일자리 주식회사",
+    "title": "2027년 용역(미화, 주차관리, 시설관리, 경비, 야간조 운영) 현장 근로자 채용 공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82375",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목에 시설·설비 관련 말: 년 용역(미화, 주차관리, 시설관리, 경비, 야간조 운영) 현",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "(시설관리) 보일러 자격증 및 공조냉동 자격증",
+      "(경비) 경비교육이수증"
+    ]
+  },
+  {
+    "id": 82372,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무)",
+    "startDate": "2026-09-14",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82372",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무)",
+    "recruit": "운전·운송",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 3개역사 역무",
+    "licenses": []
+  },
+  {
+    "id": 82371,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무)",
+    "startDate": "2026-09-08",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82371",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무)",
+    "recruit": "운전·운송",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 3개역사 역무",
+    "licenses": []
+  },
+  {
+    "id": 82370,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무보조)",
+    "startDate": "2026-06-25",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82370",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무보조)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "역무보조 (지하철 안전요원)",
+    "licenses": []
+  },
+  {
+    "id": 82369,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-06-04",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82369",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82368,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무보조)",
+    "startDate": "2026-06-04",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82368",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무보조)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "역무보조 (지하철 안전요원)",
+    "licenses": []
+  },
+  {
+    "id": 82367,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-04-28",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82367",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82366,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무보조)",
+    "startDate": "2026-03-12",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82366",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무보조)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "역무보조 (지하철 안전요원)",
+    "licenses": []
+  },
+  {
+    "id": 82365,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-03-04",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82365",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82364,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-02-26",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82364",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82363,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-02-25",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82363",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82362,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-02-20",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82362",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82361,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무)",
+    "startDate": "2026-01-27",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82361",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무)",
+    "recruit": "운전·운송",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 3개역사 역무",
+    "licenses": []
+  },
+  {
+    "id": 82360,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2026-01-05",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82360",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82359,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-12-23",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82359",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82358,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-11-17",
+    "deadline": "2027-11-20",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82358",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82356,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-11-06",
+    "deadline": "2027-11-09",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82356",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82354,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-11-03",
+    "deadline": "2027-11-06",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82354",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82353,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무)",
+    "startDate": "2025-10-30",
+    "deadline": "2027-11-05",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82353",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무)",
+    "recruit": "운전·운송",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 3개역사 역무",
+    "licenses": []
+  },
+  {
+    "id": 82352,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-07-25",
+    "deadline": "2027-07-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82352",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82351,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무보조)",
+    "startDate": "2025-07-03",
+    "deadline": "2027-07-09",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82351",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무보조)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "역무보조 (지하철 안전요원)",
+    "licenses": []
+  },
+  {
+    "id": 82350,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-06-30",
+    "deadline": "2027-07-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82350",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82349,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무보조)",
+    "startDate": "2025-06-26",
+    "deadline": "2027-07-02",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82349",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무보조)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "역무보조 (지하철 안전요원)",
+    "licenses": []
+  },
+  {
+    "id": 82348,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-06-13",
+    "deadline": "2027-06-17",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82348",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82347,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-06-05",
+    "deadline": "2027-06-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82347",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82346,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-05-15",
+    "deadline": "2027-05-20",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82346",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82345,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-03-31",
+    "deadline": "2027-04-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82345",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82342,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-03-19",
+    "deadline": "2027-03-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82342",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82340,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (역무보조)",
+    "startDate": "2025-02-27",
+    "deadline": "2027-03-05",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82340",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (역무보조)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "역무보조 (지하철 안전요원)",
+    "licenses": []
+  },
+  {
+    "id": 82339,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-02-18",
+    "deadline": "2027-02-25",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82339",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82338,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-02-11",
+    "deadline": "2027-02-17",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82338",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82337,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-02-06",
+    "deadline": "2027-02-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82337",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82336,
+    "organization": "구리도시공사",
+    "title": "8호선 구리구간 일용직 계약직원 모집 공고 (환경미화)",
+    "startDate": "2025-01-08",
+    "deadline": "2027-01-14",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82336",
+    "region": "경기",
+    "residence": "경기도 구리시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 용직 계약직원 모집 공고 (환경미화)",
+    "recruit": "경비·청소",
+    "position": "일용계약직",
+    "duty": "8호선 구리구간 역사 내.외부 청소",
+    "licenses": []
+  },
+  {
+    "id": 82298,
+    "organization": "인천환경공단",
+    "title": "인천환경공단 송도사업소 기간제근로자(대체휴직_ 영양사) 채용 (재)공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82298",
+    "region": "인천",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 소 기간제근로자(대체휴직_ 영양사) 채용 (재)공고",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "영양사"
+    ]
+  },
+  {
+    "id": 82245,
+    "organization": "김해문화관광재단",
+    "title": "(재)김해문화관광재단 천문대팀 기간제노동자(주말운영보조) 채용 공고",
+    "startDate": "2027-01-05",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82245",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82231,
+    "organization": "재단법인 구리시청소년재단",
+    "title": "구리시청소년재단 제5회 직원(기간제)공개채용 공고",
+    "startDate": "2026-12-07",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82231",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "업무 내용에 시설·설비 관련 말: 환경미화, 주차관리, 시설관리(제한경쟁 포함)",
+    "recruit": "기타",
+    "position": "사원",
+    "duty": "환경미화, 주차관리, 시설관리(제한경쟁 포함)",
+    "licenses": []
+  },
+  {
+    "id": 82091,
+    "organization": "창원시설공단",
+    "title": "2027년 진해국민체육센터 기간제근로자(초단시간) 및 대체인력풀 채용공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82091",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 진해국민체육센터 기간제근로자(초단시간)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "기간제 근로자",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82067,
+    "organization": "창원시설공단",
+    "title": "2027년 용원국민체육센터 기간제(초단시간) 및 대체인력풀 경력 경쟁 채용 공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82067",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 용원국민체육센터 기간제(초단시간) 및",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "기간제 근로자",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82063,
+    "organization": "창원시설공단",
+    "title": "2027년 기간제근로자 및 대체인력풀 공개경쟁 채용공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82063",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 이용·숙박·여행·오락·스포츠)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "기간제 근로자",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82061,
+    "organization": "평창군시설관리공단",
+    "title": "2027년 『평창군시설관리공단』 기간제근로자 공개경쟁채용 공고(고령·장애인)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82061",
+    "region": "강원",
+    "residence": "강원특별자치도 평창군",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 시설운영보조, 환경미화 등",
+    "recruit": "경비·청소",
+    "position": "기간제근로자",
+    "duty": "시설운영보조, 환경미화 등",
+    "licenses": []
+  },
+  {
+    "id": 82060,
+    "organization": "평창군시설관리공단",
+    "title": "2027년 『평창군시설관리공단』 기간제근로자 공개경쟁채용 공고(장례지도)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82060",
+    "region": "강원",
+    "residence": "강원특별자치도 평창군",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 로자 공개경쟁채용 공고(장례지도)",
+    "recruit": "기타",
+    "position": "기간제근로자",
+    "duty": "장례 상담·염습·입관, 빈소·안치실 관리 등",
+    "licenses": []
+  },
+  {
+    "id": 82058,
+    "organization": "평창군시설관리공단",
+    "title": "2027년 『평창군시설관리공단』 기간제근로자 공개경쟁채용 공고(목욕탕 및 헬스장 관리)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82058",
+    "region": "강원",
+    "residence": "강원특별자치도 평창군",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 개경쟁채용 공고(목욕탕 및 헬스장 관리)",
+    "recruit": "경비·청소",
+    "position": "기간제근로자",
+    "duty": "탈의실·욕장 청소와 위생 점검, 수질·온도 확인, 이용객 응대 등",
+    "licenses": []
+  },
+  {
+    "id": 82057,
+    "organization": "평창군시설관리공단",
+    "title": "2027년 『평창군시설관리공단』 기간제근로자 공개경쟁채용 공고(환경미화 / 여성)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82057",
+    "region": "강원",
+    "residence": "강원특별자치도 평창군",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 제근로자 공개경쟁채용 공고(환경미화 / 여성)",
+    "recruit": "경비·청소",
+    "position": "기간제근로자",
+    "duty": "여성 샤워실·화장실 위생관리, 객실·청사 청소, 세탁 등",
+    "licenses": []
+  },
+  {
+    "id": 82055,
+    "organization": "평창군시설관리공단",
+    "title": "2027년 『평창군시설관리공단』 기간제근로자 공개경쟁채용 공고(시설운영보조)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82055",
+    "region": "강원",
+    "residence": "강원특별자치도 평창군",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "업무 내용에 시설·설비 관련 말: 검, 예초·조경·제설, 환경정비 등",
+    "recruit": "경비·청소",
+    "position": "기간제근로자",
+    "duty": "이용객 안내, 시설 점검, 예초·조경·제설, 환경정비 등",
+    "licenses": []
+  },
+  {
+    "id": 82021,
+    "organization": "창원시설공단",
+    "title": "2027년 의창스포츠센터 기간제(초단시간)근로자 및 대체인력풀 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82021",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 이용·숙박·여행·오락·스포츠)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "기간제 근로자",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 81935,
+    "organization": "창원시설공단",
+    "title": "진해여좌국민체육센터 기간제(초단시간)근로자 및 대체인력풀 공개 경쟁 채용공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-23",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81935",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 진해여좌국민체육센터 기간제(초단시간)근로자",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "기간제 근로자",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 81842,
+    "organization": "재단법인 대전광역시 사회서비스원",
+    "title": "「대전광역시사회서비스원」 2027년 광역종합재가센터 인력풀 모집 공고",
+    "startDate": "2026-11-30",
+    "deadline": "2027-11-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81842",
+    "region": "대전",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "요양보호사"
+    ]
+  },
+  {
+    "id": 81841,
+    "organization": "재단법인 대전광역시 사회서비스원",
+    "title": "「대전광역시사회서비스원」 2027년 대전시사회복지대체인력지원센터 인력풀 모집",
+    "startDate": "2026-11-30",
+    "deadline": "2027-11-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81841",
+    "region": "대전",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "대전광역시사회서비스원(알림마당/채용입찰공고) 참조"
+    ]
+  },
+  {
+    "id": 81840,
+    "organization": "재단법인 대전광역시 사회서비스원",
+    "title": "「대전광역시사회서비스원」 2027년 대전광역시노인복지관 인력풀 모집",
+    "startDate": "2026-11-30",
+    "deadline": "2027-11-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81840",
+    "region": "대전",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 」 2027년 대전광역시노인복지관 인력풀 모집",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "대전광역시사회서비스원(알림마당/채용입찰공고) 참조"
+    ]
   },
   {
     "id": 81764,
@@ -801,6 +5100,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81764",
     "region": "충남",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 전문의(외과, 소화기내과, 일반내",
     "recruit": "보건·의료",
@@ -823,6 +5124,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81748",
     "region": "강원",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 신규직원[의무직_비뇨의학과, 신장내과, 심",
     "recruit": "보건·의료",
@@ -832,6 +5135,118 @@
       "의사 면허증",
       "각 진료과별 전문의 자격증"
     ]
+  },
+  {
+    "id": 81418,
+    "organization": "재단법인 전라남도사회서비스원",
+    "title": "2026년 제5차 전남장애인종합복지관 채용 공고(근로지원인 인력풀 모집)",
+    "startDate": "2026-11-11",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81418",
+    "region": "전남·광주",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 26년 제5차 전남장애인종합복지관 채용 공고(근로지원인 인",
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 81401,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사 채용 공고(소아청소년과, 영상의학과)",
+    "startDate": "2026-11-20",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=81401",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사 채용 공고(소아청소년과,",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "해당 진료과 의사업무 전반",
+    "licenses": [
+      "소아청소년과 전문의",
+      "영상의학과 전문의"
+    ]
+  },
+  {
+    "id": 80982,
+    "organization": "천안도시공사",
+    "title": "2026년 제17차(휴직대체) 기간제 공개경쟁채용 공고",
+    "startDate": "2026-11-05",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=80982",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "직급: 수영강사(휴직대체)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "수영강사(휴직대체)",
+    "duty": "공고문 참고",
+    "licenses": [
+      "공고문 참고"
+    ]
+  },
+  {
+    "id": 80981,
+    "organization": "천안도시공사",
+    "title": "2026년 제16차 기간제 공개경쟁채용 공고",
+    "startDate": "2026-11-05",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=80981",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 이용·숙박·여행·오락·스포츠)",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "공고문 참고"
+    ]
+  },
+  {
+    "id": 80491,
+    "organization": "포항시시설관리공단",
+    "title": "2026년 학산공원국민체육센터 GX 프로그램 강사(명상) 위촉공고(변경)",
+    "startDate": "2026-10-16",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=80491",
+    "region": "경북",
+    "residence": "경상북도 포항시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2026년 학산공원국민체육센터 GX 프로그램 강사(명",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
   },
   {
     "id": 80486,
@@ -845,6 +5260,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=80486",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 계약형 지역필수의사제 의사직(내과) 채용 공",
     "recruit": "보건·의료",
@@ -854,6 +5271,122 @@
       "의사 면허증 소지자",
       "내과 전문의 자격증 소지자",
       "전문의 자격을 취득한지 5년이내(공고문참고)"
+    ]
+  },
+  {
+    "id": 80403,
+    "organization": "공주의료원",
+    "title": "산부인과전문의 채용 공고(10/13~채용시)",
+    "startDate": "2026-10-13",
+    "deadline": "2027-10-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=80403",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 산부인과전문의 채용 공고(10/13~채용",
+    "recruit": "보건·의료",
+    "position": "과장",
+    "duty": "",
+    "licenses": [
+      "산부인과전문의"
+    ]
+  },
+  {
+    "id": 80326,
+    "organization": "울진군의료원",
+    "title": "울진군의의료원 의사채용 공고(요양병원)",
+    "startDate": "2026-10-13",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=80326",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용 공고( )",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "요양병원 진료업무 전반",
+    "licenses": [
+      "전문의 자격증 소지자"
+    ]
+  },
+  {
+    "id": 79929,
+    "organization": "천안도시공사",
+    "title": "2026년 수영장 안전근무 파트타임 인력풀 상시모집 공고",
+    "startDate": "2026-09-22",
+    "deadline": "2027-09-22",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=79929",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2026년 수영장 안전근무 파트타임 인력풀",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "수상구조사, 인명구조요원, 수상안전요원 등"
+    ]
+  },
+  {
+    "id": 79326,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사채용 공고(산부인과)",
+    "startDate": "2026-09-04",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=79326",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용 공고(산부인과)",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "산부인과 진료업무 전반",
+    "licenses": [
+      "의사면허증",
+      "산부인과 전문의 자격증"
+    ]
+  },
+  {
+    "id": 79059,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사채용 공고(이비인후과)",
+    "startDate": "2026-08-26",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=79059",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용 공고(이비인후과)",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "이비인후과 업무 전반",
+    "licenses": [
+      "이비인후과 전문의 자격증"
     ]
   },
   {
@@ -868,6 +5401,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=78450",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 의사직(가정의학과) 채용 공고",
     "recruit": "보건·의료",
@@ -890,6 +5425,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=78449",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 의사직(심장혈관흉부외과) 채용",
     "recruit": "보건·의료",
@@ -898,6 +5435,332 @@
     "licenses": [
       "의사면허증 소지자",
       "심장혈관흉부외과 전문의 자격증 소지자"
+    ]
+  },
+  {
+    "id": 78195,
+    "organization": "공주의료원",
+    "title": "약사 채용 공고(26.7.29~채용시까지)",
+    "startDate": "2026-07-29",
+    "deadline": "2027-07-28",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=78195",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 약사 채용 공고(26.7.29~",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "약사면허"
+    ]
+  },
+  {
+    "id": 78134,
+    "organization": "서울의료원",
+    "title": "2026년 제20회 기간제근로자 전문의( 중환자실 당직 전문의) 상시모집 공고",
+    "startDate": "2026-07-28",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=78134",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 6년 제20회 기간제근로자 전문의( 중환자실 당직 전문의)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "의사면허증",
+      "내과 전문의 자격증"
+    ]
+  },
+  {
+    "id": 78046,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사채용 공고(가정의학과, 내과, 요양병원)",
+    "startDate": "2026-07-27",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=78046",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용 공고(가정의학과, 내과",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "공고서 및 직무기술서 참조",
+    "licenses": [
+      "가정의학과 전문의 소지자",
+      "내과 전문의 소지자",
+      "전문의 소지자"
+    ]
+  },
+  {
+    "id": 77467,
+    "organization": "세종도시교통공사",
+    "title": "[모집공고] 세종도시교통공사 2026년 제6회 기간제근로자(휴직대체) 채용 공고",
+    "startDate": "2026-07-08",
+    "deadline": "2027-07-18",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=77467",
+    "region": "세종",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 76838,
+    "organization": "성남시의료원",
+    "title": "2026년 제9회 성남시의료원 직원채용 모집 공고(상시)",
+    "startDate": "2026-06-15",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=76838",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 76388,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사채용공고(응급실)",
+    "startDate": "2026-06-04",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=76388",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용공고(응급실)",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "응급실 의사 업무 전반",
+    "licenses": [
+      "의사면허증",
+      "전문의 자격증"
+    ]
+  },
+  {
+    "id": 75968,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 약사 채용 공고",
+    "startDate": "2026-05-21",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=75968",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 약사 채용 공고",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "약사 면허증 소지자"
+    ]
+  },
+  {
+    "id": 74969,
+    "organization": "성남시의료원",
+    "title": "2026년도 제6회 성남시의료원 직원채용 모집 공고",
+    "startDate": "2026-04-17",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=74969",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 74918,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사채용공고(산부인과)",
+    "startDate": "2026-04-16",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=74918",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용공고(산부인과)",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "의사업무 전반",
+    "licenses": [
+      "산부인과 전문의 자격증 필수"
+    ]
+  },
+  {
+    "id": 72509,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사 채용공고(마취통증의학과, 영상의학과)",
+    "startDate": "2026-02-10",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=72509",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사 채용공고(마취통증의학과,",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "공고서 참조",
+    "licenses": [
+      "마취통증의학과 전문의",
+      "영상의학과 전문의"
+    ]
+  },
+  {
+    "id": 72430,
+    "organization": "전북특별자치도 군산의료원",
+    "title": "군산의료원 의사직(일반의) 채용 공고",
+    "startDate": "2026-02-06",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=72430",
+    "region": "전북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사직(일반의) 채용 공고",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "의사면허증 소지자",
+      "인턴과정 수료자",
+      "응급의학과, 내과, 외과 사직 전공의 우대"
+    ]
+  },
+  {
+    "id": 72126,
+    "organization": "포항시시설관리공단",
+    "title": "양학국민체육센터 헬스장 체육지도자 모집 공고 (변경)",
+    "startDate": "2026-01-30",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=72126",
+    "region": "경북",
+    "residence": "경상북도 포항시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 양학국민체육센터 헬스장 체육지도자 모집",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "체육지도자(보디빌딩) 자격증 소지자"
+    ]
+  },
+  {
+    "id": 71830,
+    "organization": "강원특별자치도삼척의료원",
+    "title": "재공고-6 영상의학과, 외과 전문의 초빙 공고",
+    "startDate": "2026-01-26",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=71830",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 공고-6 영상의학과, 외과 전문의 초빙 공고",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "첨부파일(공고문 참조)",
+    "licenses": [
+      "의사면허증",
+      "해당 과목 전문의 자격증 소지자(공고문 참조)"
+    ]
+  },
+  {
+    "id": 71784,
+    "organization": "울진군의료원",
+    "title": "울진군의료원 의사채용 공고(응급의학과, 산부인과)",
+    "startDate": "2026-01-26",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=71784",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 의사채용 공고(응급의학과, 산부",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "의사업무 전반",
+    "licenses": [
+      "산부인과: 전문의 자격증 필수",
+      "응급의학과: 의사 면허증 필수",
+      "응급의학과: 전문의 자격증 소지자 우대"
     ]
   },
   {
@@ -912,6 +5775,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=71257",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 의사직(마취통증의학과) 채용 공",
     "recruit": "보건·의료",
@@ -934,6 +5799,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=71255",
     "region": "전북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 의사직(내과) 채용 공고",
     "recruit": "보건·의료",
@@ -942,6 +5809,30 @@
     "licenses": [
       "의사 면허증 소지자",
       "내과 전문의 자격증 소지자"
+    ]
+  },
+  {
+    "id": 70906,
+    "organization": "강원특별자치도삼척의료원",
+    "title": "재공고-1 (내과, 가정의학과, 마취통증의학과, 이비인후과) 전문의 초빙 공고",
+    "startDate": "2026-01-05",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=70906",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 취통증의학과, 이비인후과) 전문의 초빙 공고",
+    "recruit": "보건·의료",
+    "position": "진료과장",
+    "duty": "첨부파일(공고문 참조)",
+    "licenses": [
+      "의사면허증",
+      "해당 과목 전문의 자격증 소지자(공고문 참조)"
     ]
   },
   {
@@ -956,6 +5847,8 @@
     "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=70777",
     "region": "경북",
     "residence": "",
+    "contractPeriod": "",
+    "career": "",
     "mechanical": "no",
     "reason": "제목: 2026년 간호사 상시 채용공고",
     "recruit": "보건·의료",
@@ -963,6 +5856,75 @@
     "duty": "직무기술서 참조",
     "licenses": [
       "간호사 면허증 소지자"
+    ]
+  },
+  {
+    "id": 67557,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 수원병원 당직의사(비정규직) 초빙 공고",
+    "startDate": "2025-09-16",
+    "deadline": "",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=67557",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 당직의사(비정규직) 초빙 공고",
+    "recruit": "보건·의료",
+    "position": "당직의사",
+    "duty": "공고문 참조",
+    "licenses": [
+      "의사 면허증"
+    ]
+  },
+  {
+    "id": 49038,
+    "organization": "서산의료원",
+    "title": "직원채용(기간제 업무보조-장애인제한경쟁)재공고",
+    "startDate": "2024-03-07",
+    "deadline": "",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=49038",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 보건·의료)",
+    "recruit": "보건·의료",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "장애인증명서"
+    ]
+  },
+  {
+    "id": 14377,
+    "organization": "경북행복재단",
+    "title": "경상북도 사회복지대체인력지원센터 직원 공개모집 재공고",
+    "startDate": "2021-02-01",
+    "deadline": "",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=14377",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 사회복지·종교)",
+    "recruit": "사회복지·종교",
+    "position": "계약직",
+    "duty": "",
+    "licenses": [
+      "조리사"
     ]
   }
 ]
