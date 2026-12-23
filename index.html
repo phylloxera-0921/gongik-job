@@ -899,6 +899,7 @@
     <div class="legend">
       <span class="bar type-regular">신입(정규직·채용형)</span>
       <span class="bar type-trial">체험형</span>
+      <span class="bar type-permanent" id="permanent-legend">무기계약직 (접수 중만)</span>
       <span class="bar bar-career">제목에 "경력직"</span>
       <span class="bar starts type-regular">진한 줄 = 시작일</span>
       <span class="bar starts last-year" id="last-year-legend">테두리 = 작년 기록 (올해 일정 아님)</span>
@@ -1228,10 +1229,14 @@
       return job.hireTypes.every((name) => ["비정규직", "기간제", "일반계약직", "전문계약직"].includes(name));
     }
 
+    function isPermanent(job) {
+      return job.hireTypes.includes("무기계약직");
+    }
+
     // 지금 고른 고용형태 보기에 맞는 공고인지. 유형을 모르는 인턴은 놓치지 않게 항상 보여주기
     function matchesView(job) {
       // 무기계약직과 계약직은 "전체"에서만 보여주기
-      if (currentView === "view-all" && (job.hireTypes.includes("무기계약직") || isContract(job))) {
+      if (currentView === "view-all" && (isPermanent(job) || isContract(job))) {
         return true;
       }
       return job.hireTypes.some((name) => views[currentView].includes(name) || name === "인턴(유형 확인 필요)");
@@ -1415,6 +1420,9 @@
       if (job.title.includes("경력직")) {
         return { label: "제목에 경력직", className: "bar-career" };
       }
+      if (isPermanent(job)) {
+        return { label: "무기계약직", className: "type-permanent" };
+      }
       const names = job.hireTypes.filter((name) => views[currentView].includes(name));
       return names.some((name) => views["view-regular"].includes(name))
         ? { label: "신입", className: "type-regular" }
@@ -1431,8 +1439,8 @@
 
         const [year, rest] = [Number(job.startDate.slice(0, 4)), job.startDate.slice(5).split("-").map(Number)];
         const moved = Date.UTC(year + 1, rest[0] - 1, rest[1]) / DAY;
-        // 아직 오지 않은 날에만 보여주기
-        if (moved > toDay(getToday())) {
+        // 아직 오지 않은 날에만 보여주기. 무기계약직은 접수 중인 공고만 보여주니 작년 기록으로 옮기지 않기
+        if (!isPermanent(job) && moved > toDay(getToday())) {
           periods.push({ job, start: moved, end: moved + end - start, lastYear: true });
         }
       }
@@ -1453,7 +1461,9 @@
       const found = jobs.filter((job) =>
         job.startDate && job.deadline &&
         job.fields.includes(fields[currentField].name) &&
-        job.hireTypes.some((name) => views[currentView].includes(name)) &&
+        matchesView(job) && !isContract(job) &&
+        // 무기계약직은 접수 중일 때만. 마감하면 달력에서 사라져요
+        (!isPermanent(job) || daysLeft(job.deadline) >= 0) &&
         simplify(job.organization).includes(word)
       );
 
@@ -1483,6 +1493,7 @@
       document.getElementById("month-title").textContent = monthName(currentMonth);
       document.getElementById("month-before").disabled = currentMonth <= firstMonth;
       document.getElementById("month-after").disabled = currentMonth >= lastMonth;
+      document.getElementById("permanent-legend").hidden = !periods.some((period) => isPermanent(period.job));
       document.getElementById("last-year-legend").hidden = !periods.some((period) => period.lastYear);
       const searched = includeGraduate ? found : found.filter((job) => !isGraduateOnly(job));
       showSeasonMonths(word, makePeriods(searched), firstMonth, lastMonth);
@@ -1791,7 +1802,7 @@
 
       try {
         const files = scope === "local" ? local : { file: fields[currentField].file, history: "data/history.json" };
-        const contractLoad = scope === "central" && screen === "now" ? loadContracts() : null;
+        const contractLoad = scope === "central" && screen !== "past" ? loadContracts() : null;
         const response = await fetch(screen === "now" ? files.file : files.history, { cache: "no-cache" });
         if (!response.ok) {
           throw new Error("파일을 읽지 못함: " + response.status);
@@ -1806,8 +1817,8 @@
         loaded = true;
         if (screen === "now") {
           rememberJobs(contracts);
-          jobs = [...jobs, ...(contracts || [])];
         }
+        jobs = [...jobs, ...(contracts || [])];
         showJobs();
         // 가짜 공고가 있을 때만 노란 상자 보여주기
         document.getElementById("fake-notice").hidden = !jobs.some((job) => job.fake);
