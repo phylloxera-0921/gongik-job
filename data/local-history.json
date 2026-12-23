@@ -1,5 +1,472 @@
 [
   {
+    "id": 82817,
+    "organization": "경기관광공사",
+    "title": "경기관광공사 DMZ관광팀 기간제근로자 채용공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82817",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: DMZ관광팀 기간제근로자 채용공고",
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82816,
+    "organization": "강원특별자치도삼척의료원",
+    "title": "공고2026-84 보안요원(공무직) 채용공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82816",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경비·청소)",
+    "recruit": "경비·청소",
+    "position": "보안요원(공무직)",
+    "duty": "직무기술서 참조",
+    "licenses": [
+      "공고문 참조(해당기준 중 1개 필수)"
+    ]
+  },
+  {
+    "id": 82815,
+    "organization": "강원특별자치도삼척의료원",
+    "title": "공고2026-84 간호조무사(공무직) 채용공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82815",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 공고2026-84 간호조무사(공무직) 채용공고",
+    "recruit": "보건·의료",
+    "position": "공무직",
+    "duty": "직무기술서 참조",
+    "licenses": [
+      "간호조무사 자격증"
+    ]
+  },
+  {
+    "id": 82814,
+    "organization": "강원특별자치도삼척의료원",
+    "title": "공고2026-84 정규직 간호사(간호직8급) 채용공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82814",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 공고2026-84 정규직 간호사(간호직8급) 채용공고",
+    "recruit": "보건·의료",
+    "position": "간호직8급(사원)",
+    "duty": "환자 간호업무 등(교대근무 가능자)",
+    "licenses": [
+      "간호사 면허증 소지자"
+    ]
+  },
+  {
+    "id": 82813,
+    "organization": "강원특별자치도영월의료원",
+    "title": "방사선사 공개경쟁 채용 재공고(계약직_육아대체)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82813",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 방사선사 공개경쟁 채용 재공고(계",
+    "recruit": "보건·의료",
+    "position": "방사선사",
+    "duty": "방사선사 업무 등",
+    "licenses": [
+      "방사선사 면허증"
+    ]
+  },
+  {
+    "id": 82812,
+    "organization": "강원특별자치도영월의료원",
+    "title": "간호사 공개경쟁 채용 재공고(계약직_건강검진팀)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82812",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 간호사 공개경쟁 채용 재공고(계",
+    "recruit": "보건·의료",
+    "position": "간호직",
+    "duty": "간호사 업무 등",
+    "licenses": [
+      "간호사 면허증"
+    ]
+  },
+  {
+    "id": 82811,
+    "organization": "강원특별자치도영월의료원",
+    "title": "간호사(연구보조원) 공개경쟁 채용 재공고(계약직_전략기획팀)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82811",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 간호사(연구보조원) 공개경쟁 채",
+    "recruit": "보건·의료",
+    "position": "간호직",
+    "duty": "간호사 업무 등",
+    "licenses": [
+      "간호사 면허증"
+    ]
+  },
+  {
+    "id": 82810,
+    "organization": "강원특별자치도영월의료원",
+    "title": "보안요원 공개경쟁 채용 공고(계약직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82810",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 시설경비 및 고객 안내 업무 등",
+    "recruit": "경비·청소",
+    "position": "계약직",
+    "duty": "시설경비 및 고객 안내 업무 등",
+    "licenses": [
+      "일반경비원 또는 특수경비원 신임 교육 이수자",
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82809,
+    "organization": "강원특별자치도영월의료원",
+    "title": "조리원 공개경쟁 채용 공고(계약직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82809",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 조리원 공개경쟁 채용 공고(계약",
+    "recruit": "음식서비스",
+    "position": "조리원",
+    "duty": "조리 및 배식 업무 등",
+    "licenses": [
+      "자격무관"
+    ]
+  },
+  {
+    "id": 82808,
+    "organization": "강원특별자치도영월의료원",
+    "title": "장례식장 조리원 공개경쟁 채용 공고(계약직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82808",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 장례식장 조리원 공개경쟁 채용 공고(계약",
+    "recruit": "음식서비스",
+    "position": "조리원",
+    "duty": "조리 및 배식 업무 등",
+    "licenses": [
+      "자격무관"
+    ]
+  },
+  {
+    "id": 82807,
+    "organization": "강원특별자치도영월의료원",
+    "title": "조리원 공개경쟁 채용 공고(공무직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82807",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 조리원 공개경쟁 채용 공고(공무",
+    "recruit": "음식서비스",
+    "position": "조리원",
+    "duty": "조리 및 배식 업무 등",
+    "licenses": [
+      "자격무관"
+    ]
+  },
+  {
+    "id": 82806,
+    "organization": "강원특별자치도영월의료원",
+    "title": "난방기사 공개경쟁 채용 재공고(기술직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82806",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목에 시설·설비 관련 말: 기사 공개경쟁 채용 재공고(기술직)",
+    "recruit": "환경·에너지·안전",
+    "position": "기술직",
+    "duty": "보일러 운영업무, 냉·난방설비 등 시설물 유지보수 및 관리",
+    "licenses": [
+      "에너지관리기능사 이상 자격증 소지자",
+      "가스보일러 조정 기능자(기능사 또는 교육이수자)"
+    ]
+  },
+  {
+    "id": 82805,
+    "organization": "강원특별자치도영월의료원",
+    "title": "간호조무사 공개경쟁 채용 재공고(기능직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82805",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목에 시설·설비 관련 말: 무사 공개경쟁 채용 재공고(기능직)",
+    "recruit": "보건·의료",
+    "position": "간호조무사",
+    "duty": "간호조무사 업무 등",
+    "licenses": [
+      "간호조무사 자격증"
+    ]
+  },
+  {
+    "id": 82804,
+    "organization": "강원특별자치도영월의료원",
+    "title": "간호사 공개경쟁 채용 재공고(간호직)",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82804",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 간호사 공개경쟁 채용 재공고(간",
+    "recruit": "보건·의료",
+    "position": "간호사",
+    "duty": "간호사 업무 등",
+    "licenses": [
+      "간호사면허증"
+    ]
+  },
+  {
+    "id": 82801,
+    "organization": "강원특별자치도영월의료원",
+    "title": "소아청소년과 전문의 공개경쟁 채용 재공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82801",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 소아청소년과 전문의 공개경쟁 채용",
+    "recruit": "보건·의료",
+    "position": "의사직",
+    "duty": "소아청소년과 진료 업무 등",
+    "licenses": [
+      "의사면허증",
+      "소아청소년과 전문의 자격증"
+    ]
+  },
+  {
+    "id": 82800,
+    "organization": "강원특별자치도영월의료원",
+    "title": "응급실 전담의 공개경쟁 채용 재공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82800",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 응급실 전담의 공개경쟁 채용 재",
+    "recruit": "보건·의료",
+    "position": "의사직",
+    "duty": "응급실 진료 업무 등",
+    "licenses": [
+      "의사면허증"
+    ]
+  },
+  {
+    "id": 82799,
+    "organization": "강원특별자치도영월의료원",
+    "title": "응급의학과 전문의 공개경쟁 채용 재공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82799",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 응급의학과 전문의 공개경쟁 채용",
+    "recruit": "보건·의료",
+    "position": "의사직",
+    "duty": "응급실 진료 업무 등",
+    "licenses": [
+      "의사면허증",
+      "응급의학과 전문의 자격증"
+    ]
+  },
+  {
+    "id": 82798,
+    "organization": "강원특별자치도영월의료원",
+    "title": "소화기내과 전문의 공개경쟁 채용 재공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82798",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 소화기내과 전문의 공개경쟁 채용 재공고",
+    "recruit": "보건·의료",
+    "position": "의사직",
+    "duty": "소화기내과 외래진료 및 병동 운영",
+    "licenses": [
+      "의사면허증",
+      "내과 전문의 자격증"
+    ]
+  },
+  {
+    "id": 82797,
+    "organization": "강원특별자치도영월의료원",
+    "title": "내과 전문의 공개경쟁 채용 재공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82797",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 내과 전문의 공개경쟁 채용 재공고",
+    "recruit": "보건·의료",
+    "position": "의사직",
+    "duty": "외래진료 및 병동 운영",
+    "licenses": [
+      "의사면허증",
+      "내과 전문의 자격증"
+    ]
+  },
+  {
+    "id": 82796,
+    "organization": "강원특별자치도영월의료원",
+    "title": "내과(인공신장실) 전문의 공개경쟁 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82796",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 내과(인공신장실) 전문의 공개경쟁 채용 공고",
+    "recruit": "보건·의료",
+    "position": "의사직",
+    "duty": "인공신장실 운영 및 내과 외래진료·병동 운영",
+    "licenses": [
+      "의사면허증",
+      "내과 전문의 자격증",
+      "신장내과 분과전문의 자격증",
+      "인공신장실 혈액투석 진료 경력자"
+    ]
+  },
+  {
     "id": 82795,
     "organization": "재단법인 예천문화관광재단",
     "title": "2027년 꿈의 예술단 운영진 채용공고",
