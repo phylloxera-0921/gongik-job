@@ -224,7 +224,7 @@
       background: #ebe6f8;
     }
 
-    /* 목록의 한 줄: 카드와 공고문 버튼을 흰 상자 하나로 묶기 */
+    /* 목록의 한 줄: 카드와 버튼을 흰 상자 하나로 묶기 */
     .job {
       overflow: hidden;
       margin-bottom: 8px;
@@ -237,12 +237,19 @@
       border-radius: 0;
     }
 
-    .notice-link {
+    /* 채용 사이트와 공고문 버튼을 반씩 나란히 */
+    .links {
       display: flex;
+      gap: 8px;
+      margin: 0 12px 12px;
+    }
+
+    .links a {
+      display: flex;
+      flex: 1;
       align-items: center;
       justify-content: center;
       min-height: 44px;
-      margin: 0 12px 12px;
       border-radius: 12px;
       background: var(--background);
       color: var(--purple);
@@ -251,7 +258,7 @@
       text-decoration: none;
     }
 
-    .notice-link:active {
+    .links a:active {
       background: var(--tab-background);
     }
 
@@ -748,11 +755,7 @@
 
     // 공고 카드 하나를 만드는 함수
     function makeCard(job) {
-      // 카드 전체가 링크예요. 링크가 없는 공고는 눌리지 않는 카드로 만들기
-      const card = makeElement(job.url ? "a" : "div", "", "card");
-      if (job.url) {
-        card.href = job.url;
-      }
+      const card = makeElement("div", "", "card");
 
       const top = makeElement("div", "", "top");
       top.append(makeElement("span", job.organization, "organization"));
@@ -775,19 +778,38 @@
       }
 
       card.append(top, makeElement("h2", job.title), details);
+      return card;
+    }
+
+    // 카드 전체가 채용 사이트 링크인 카드 (채용 시기 화면). 링크가 없는 공고는 눌리지 않아요
+    function makeLinkCard(job) {
+      const card = makeCard(job);
       if (!job.url) {
         card.append(makeElement("p", "공고 링크 없음", "no-link"));
+        return card;
       }
-      return card;
+      const link = makeLink("", job.url);
+      link.className = "card";
+      link.append(...card.childNodes);
+      return link;
+    }
+
+    function makeLink(text, url) {
+      const link = makeElement("a", text);
+      link.href = url;
+      return link;
     }
 
     // 공고 하나를 목록의 한 줄로 만드는 함수
     function makeItem(job) {
       const item = makeElement("li", "", "job");
-      // 카드는 기관 채용 사이트로, 버튼은 공고 번호로 찾은 잡알리오의 공고로 가요
-      const notice = makeElement("a", "공고문 보기", "notice-link");
-      notice.href = NOTICE_URL + job.id;
-      item.append(makeCard(job), notice);
+      const links = makeElement("div", "", "links");
+      // 채용 사이트 주소가 없는 공고는 공고문 버튼만 보여주기
+      if (job.url) {
+        links.append(makeLink("채용 사이트", job.url));
+      }
+      links.append(makeLink("공고문 보기", NOTICE_URL + job.id));
+      item.append(makeCard(job), links);
       return item;
     }
 
@@ -1105,7 +1127,7 @@
         detail.replaceChildren();
         if (!open) {
           const title = `${job.startDate.slice(0, 4)}년 ${shortDate(job.startDate)} 시작`;
-          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), makeCard(job));
+          detail.append(makeElement("h3", lastYear ? `작년 기록: ${title}` : title), makeLinkCard(job));
         }
       });
       return bar;
