@@ -529,7 +529,6 @@
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
   <section id="season" aria-label="채용 시기" hidden>
-    <p class="notice"><strong>과거 기록이며 매년 달라질 수 있어요.</strong> 실제 일정은 꼭 채용 공고에서 확인하세요.</p>
     <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
     <div id="season-months" hidden></div>
     <div class="month-bar">
@@ -804,6 +803,11 @@
     // 공고가 아주 많아서 달력에서는 처음에 숨기는 기관
     const frequentNames = ["주택관리공단", "교통안전공단"];
 
+    // 달력에서 볼 수 있는 달: 지난 3개월 + 이번 달 + 앞으로 11개월 = 15개월
+    // 오늘 날짜로 계산해서, 매월 1일에 저절로 한 달씩 옮겨져요
+    const MONTHS_BEFORE = 3;
+    const MONTHS_AFTER = 11;
+
     // 채용 시기 달력에서 보고 있는 달 (예: "2026-12")
     let currentMonth = getToday().slice(0, 7);
 
@@ -858,6 +862,14 @@
 
     // 접수 기간을 달력에 선으로 보여주기
     function showSeason() {
+      const thisMonth = getToday().slice(0, 7);
+      const firstMonth = moveMonth(thisMonth, -MONTHS_BEFORE);
+      const lastMonth = moveMonth(thisMonth, MONTHS_AFTER);
+      // 열어 둔 사이에 달이 바뀌어 범위를 벗어났으면 이번 달로
+      if (currentMonth < firstMonth || currentMonth > lastMonth) {
+        currentMonth = thisMonth;
+      }
+
       const word = simplify(search.value);
       const found = jobs.filter((job) =>
         job.startDate && job.deadline &&
@@ -887,14 +899,13 @@
         periods = periods.filter((period) => !isFrequent(period));
       }
 
-      // 달 제목과 넘기는 버튼. 첫 기록이 있는 달부터 내년 12월까지
-      const firstMonth = jobs.map((job) => job.startDate).filter(Boolean).sort()[0]?.slice(0, 7) || currentMonth;
-      const lastMonth = `${Number(getToday().slice(0, 4)) + 1}-12`;
+      // 달 제목과 넘기는 버튼
       document.getElementById("month-title").textContent = monthName(currentMonth);
       document.getElementById("month-before").disabled = currentMonth <= firstMonth;
       document.getElementById("month-after").disabled = currentMonth >= lastMonth;
       document.getElementById("last-year-legend").hidden = !periods.some((period) => period.lastYear);
-      showSeasonMonths(word, includeGraduate ? found : found.filter((job) => !isGraduateOnly(job)));
+      const searched = includeGraduate ? found : found.filter((job) => !isGraduateOnly(job));
+      showSeasonMonths(word, makePeriods(searched), firstMonth, lastMonth);
 
       calendar.replaceChildren();
       for (let sunday = from; sunday <= to; sunday += 7) {
@@ -905,10 +916,14 @@
       message.hidden = periods.length > 0;
     }
 
-    // 기관명을 검색하면 그 기관이 접수를 시작한 달로 가는 버튼 보여주기
-    function showSeasonMonths(word, found) {
+    // 기관명을 검색하면 그 기관이 접수를 시작한 달로 가는 버튼 보여주기 (달력에 있는 달만)
+    function showSeasonMonths(word, periods, firstMonth, lastMonth) {
       const box = document.getElementById("season-months");
-      const months = [...new Set(found.map((job) => job.startDate.slice(0, 7)))].sort();
+      const startMonths = (found) => found.map((period) => toDate(period.start).slice(0, 7));
+      const actual = new Set(startMonths(periods.filter((period) => !period.lastYear)));
+      const months = [...new Set(startMonths(periods))]
+        .filter((month) => month >= firstMonth && month <= lastMonth)
+        .sort();
       box.replaceChildren();
       box.hidden = word === "" || months.length === 0;
       if (box.hidden) {
@@ -916,7 +931,8 @@
       }
       box.append(makeElement("span", "시작한 달:"));
       for (const month of months) {
-        const button = makeElement("button", `${month.slice(2, 4)}년 ${Number(month.slice(5))}월`);
+        const name = `${month.slice(2, 4)}년 ${Number(month.slice(5))}월`;
+        const button = makeElement("button", actual.has(month) ? name : `${name} (작년 기록)`);
         button.type = "button";
         button.addEventListener("click", () => {
           currentMonth = month;
