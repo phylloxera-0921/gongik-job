@@ -691,10 +691,13 @@
 
     /* 아직 오지 않은 날에 보여주는 작년 기록 */
     .bar.last-year {
-      border-top: 1px dashed currentColor;
-      border-bottom: 1px dashed currentColor;
+      border: 2px solid currentColor;
       background: #ffffff;
-      line-height: 22px;
+      line-height: 20px;
+    }
+
+    .bar.last-year.starts {
+      border-left-width: 5px;
     }
 
     .bar[aria-expanded="true"] {
@@ -766,7 +769,7 @@
       <span class="bar type-trial">체험형</span>
       <span class="bar bar-career">제목에 "경력직"</span>
       <span class="bar starts type-regular">진한 줄 = 시작일</span>
-      <span class="bar starts last-year" id="last-year-legend">점선 = 작년 기록 (올해 일정 아님)</span>
+      <span class="bar starts last-year" id="last-year-legend">테두리 = 작년 기록 (올해 일정 아님)</span>
     </div>
     <div class="week-names" aria-hidden="true">
       <span class="sunday">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
