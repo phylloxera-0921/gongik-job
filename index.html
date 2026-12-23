@@ -159,13 +159,26 @@
     }
 
     /* 석·박사만 뽑는 공고, 공고가 아주 많은 기관을 보여주는 버튼 */
+    .filters {
+      display: flex;
+      margin: 0 12px;
+    }
+
+    /* 아주 좁은 화면에서는 항상 두 줄로. 달마다 줄 수가 바뀌면 화살표가 움직여요 */
+    @media (max-width: 349px) {
+      .filters {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
     #toggle-graduate,
     #toggle-frequent {
-      display: block;
+      flex-shrink: 0;
       height: 44px;
-      margin: 0 12px;
       padding: 0 2px;
       color: var(--text-soft);
+      white-space: nowrap;
     }
 
     #toggle-graduate span,
@@ -174,6 +187,20 @@
       padding: 5px 12px;
       border-radius: 99px;
       background: var(--tab-background);
+    }
+
+    /* 글자가 길어져도 한 줄을 넘지 않게 */
+    #toggle-frequent {
+      flex-shrink: 1;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    #toggle-frequent span {
+      overflow: hidden;
+      padding: 5px 9px;
+      letter-spacing: -0.3px;
+      text-overflow: ellipsis;
     }
 
     #toggle-graduate[aria-pressed="true"] span,
@@ -198,7 +225,8 @@
       font-size: 16px;
     }
 
-    #message {
+    #message,
+    #season-message {
       padding: 24px 16px;
       color: var(--text-soft);
       text-align: center;
@@ -593,18 +621,21 @@
       <option value="sort-deadline">마감 임박순</option>
     </select>
   </div>
-  <button type="button" id="toggle-graduate" aria-pressed="false" hidden><span></span></button>
+  <div class="filters">
+    <button type="button" id="toggle-graduate" aria-pressed="false" hidden><span></span></button>
+    <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
+  </div>
   <input type="search" id="search" placeholder="기관명 검색" aria-label="기관명 검색" autocomplete="off" hidden>
   <p id="message" role="status">공고를 불러오는 중이에요.</p>
   <ul id="job-list"></ul>
   <section id="season" aria-label="채용 시기" hidden>
-    <button type="button" id="toggle-frequent" aria-pressed="false" hidden><span></span></button>
     <div id="season-months" hidden></div>
     <div class="month-bar">
       <button type="button" id="month-before" aria-label="이전 달">‹</button>
       <h2 id="month-title" aria-live="polite"></h2>
       <button type="button" id="month-after" aria-label="다음 달">›</button>
     </div>
+    <p id="season-message" role="status" hidden></p>
     <div class="legend">
       <span class="bar type-regular">신입(정규직·채용형)</span>
       <span class="bar type-trial">체험형</span>
@@ -707,7 +738,8 @@
     // 석·박사만 뽑는 공고를 빼고, 그런 공고가 있을 때만 버튼 보여주기
     function applyGraduate(found) {
       const count = found.filter(isGraduateOnly).length;
-      graduateButton.hidden = count === 0;
+      // 채용 시기에서는 달을 넘길 때 화살표가 움직이지 않게 0개여도 보여주기
+      graduateButton.hidden = count === 0 && screen !== "season";
       graduateButton.setAttribute("aria-pressed", includeGraduate);
       graduateButton.firstElementChild.textContent = `석·박사 포함 (${count}개)`;
       return includeGraduate ? found : found.filter((job) => !isGraduateOnly(job));
@@ -1011,9 +1043,10 @@
       // 공고가 아주 많은 기관 빼기. 기관명을 검색했을 때는 빼지 않기
       const isFrequent = (period) => frequentNames.some((name) => period.job.organization.includes(name));
       const count = periods.filter(isFrequent).length;
-      frequentButton.hidden = count === 0 || word !== "";
+      frequentButton.hidden = word !== "";
       frequentButton.setAttribute("aria-pressed", includeFrequent);
-      frequentButton.firstElementChild.textContent = `${frequentNames.join("·")} 포함 (${count}개)`;
+      frequentButton.firstElementChild.textContent = `주택·교통공단 포함 (${count}개)`;
+      frequentButton.setAttribute("aria-label", `${frequentNames.join("·")} 포함 (${count}개)`);
       if (!includeFrequent && word === "") {
         periods = periods.filter((period) => !isFrequent(period));
       }
@@ -1031,8 +1064,11 @@
         showWeek(sunday, periods.filter((period) => period.start <= sunday + 6 && period.end >= sunday));
       }
       season.hidden = false;
-      message.textContent = word ? "이 달에는 검색한 기관의 공고가 없어요." : "이 달에는 공고가 없어요.";
-      message.hidden = periods.length > 0;
+      message.hidden = true;
+      // 안내는 화살표 아래에 보여줘서 화살표 위치가 그대로 있게 하기
+      const seasonMessage = document.getElementById("season-message");
+      seasonMessage.textContent = word ? "이 달에는 검색한 기관의 공고가 없어요." : "이 달에는 공고가 없어요.";
+      seasonMessage.hidden = periods.length > 0;
     }
 
     // 기관명을 검색하면 그 기관이 접수를 시작한 달로 가는 버튼 보여주기 (달력에 있는 달만)
@@ -1199,6 +1235,7 @@
       const count = loadCount;
       loaded = false;
       graduateButton.hidden = true;
+      frequentButton.hidden = true;
       season.hidden = true;
       list.replaceChildren();
       message.textContent = "공고를 불러오는 중이에요.";
