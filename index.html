@@ -171,24 +171,30 @@
       font-weight: 700;
     }
 
+    /* 분야 버튼과 화면 버튼을 한 줄에. 아주 좁으면 화면 버튼이 아래로 내려가요 */
+    .field-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 4px 12px 2px;
+    }
+
     /* 지금 분야를 보여주는 버튼. 누르면 분야 목록이 펼쳐져요 */
     #toggle-fields {
       display: flex;
+      flex: 1 1 104px;
       align-items: center;
       justify-content: space-between;
-      width: calc(100% - 24px);
-      height: 48px;
-      margin: 2px 12px 0;
-      padding: 0 16px;
-      border-radius: 16px;
-      background: var(--tab-background);
+      max-width: 220px;
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 14px;
+      background: #ffffff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
       color: var(--purple);
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 700;
-    }
-
-    #toggle-fields span:last-child {
-      font-size: 14px;
+      white-space: nowrap;
     }
 
     #fields {
@@ -931,11 +937,6 @@
       <h1>공기업 채용 공고</h1>
       <p id="checked"></p>
     </div>
-    <div class="screens" role="group" aria-label="화면 고르기">
-      <button type="button" id="show-now" hidden>진행 중 공고</button>
-      <button type="button" id="toggle-past">지난 공고</button>
-      <button type="button" id="toggle-season">채용 시기</button>
-    </div>
   </header>
   <p id="stale-notice" class="notice" hidden>갱신이 멈춘 것 같아요</p>
   <p id="fake-notice" class="notice" hidden><strong>가짜 데이터입니다.</strong> 연습용으로 만든 공고이며 실제 채용 공고가 아닙니다.</p>
@@ -946,9 +947,16 @@
     <button type="button" id="region-others" aria-pressed="false">그 외</button>
   </div>
   <div id="field-area">
-    <button type="button" id="toggle-fields" aria-expanded="false" aria-controls="fields">
-      <span id="field-name">기계</span><span id="field-hint">분야 바꾸기 ▾</span>
-    </button>
+    <div class="field-row" id="field-row">
+      <button type="button" id="toggle-fields" aria-expanded="false" aria-controls="fields">
+        <span id="field-name">기계</span><span id="field-arrow" aria-hidden="true">▾</span>
+      </button>
+      <div class="screens" id="screens" role="group" aria-label="화면 고르기">
+        <button type="button" id="show-now" hidden>진행 중 공고</button>
+        <button type="button" id="toggle-past">지난 공고</button>
+        <button type="button" id="toggle-season">채용 시기</button>
+      </div>
+    </div>
     <div id="fields" role="group" aria-label="직무 분야" hidden>
       <button type="button" id="field-mechanical" aria-pressed="true">기계</button>
       <button type="button" id="field-electrical" aria-pressed="false">전기·전자</button>
@@ -1887,6 +1895,8 @@
         document.getElementById("scope-central").setAttribute("aria-pressed", !isLocal);
         document.getElementById("scope-local").setAttribute("aria-pressed", isLocal);
         document.getElementById("field-area").hidden = isLocal;
+        // 지방은 분야 버튼이 없어서 화면 버튼을 제목 옆에 두기
+        document.querySelector(isLocal ? "header" : "#field-row").append(document.getElementById("screens"));
         document.getElementById("regions").hidden = !isLocal;
         document.getElementById("local-note").hidden = !isLocal;
         openMonths.clear();
@@ -1944,8 +1954,9 @@
     function openFields(open) {
       document.getElementById("fields").hidden = !open;
       document.getElementById("toggle-fields").setAttribute("aria-expanded", open);
-      document.getElementById("field-name").textContent = document.getElementById(currentField).textContent;
-      document.getElementById("field-hint").textContent = open ? "접기 ▴" : "분야 바꾸기 ▾";
+      document.getElementById("toggle-fields").setAttribute("aria-label", `직무 분야: ${fields[currentField].name}`);
+      document.getElementById("field-name").textContent = fields[currentField].name;
+      document.getElementById("field-arrow").textContent = open ? "▴" : "▾";
     }
 
     document.getElementById("toggle-fields").addEventListener("click", () => {
