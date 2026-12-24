@@ -1874,8 +1874,8 @@
     function showScreenButtons() {
       const pc = currentDevice === "device-pc";
       document.getElementById("show-now").hidden = !pc;
-      // 채용 시기 달력은 중앙만
-      document.getElementById("toggle-season").hidden = scope === "local";
+      // 지방은 진행 중 공고만 보여줘서 화면 버튼을 숨기기. 지난 기록은 data/local-history.json에 계속 쌓여요
+      document.querySelector(".screens").hidden = scope === "local";
       for (const [id, button] of Object.entries(screenButtons)) {
         const element = document.getElementById(id);
         const selected = button.screen === screen;
@@ -1920,7 +1920,7 @@
         document.getElementById("regions").hidden = !isLocal;
         document.getElementById("local-note").hidden = !isLocal;
         openMonths.clear();
-        openScreen(isLocal && screen === "season" ? "now" : screen);
+        openScreen(isLocal ? "now" : screen);
         loadStatus();
       });
     }
