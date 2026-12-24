@@ -28,6 +28,7 @@ CONTRACT = "data/jobs-contract.json"
 ROWS = 100
 MAX_PAGES = 100
 RETRY_WAITS = [60, 180, 300]  # 다시 시도하기 전에 기다리는 시간(초): 1분, 3분, 5분
+MOVE_CODE = 75  # 접속이 막혀서 다른 컴퓨터로 옮겨야 한다는 종료 코드 (CAN_MOVE가 true일 때만)
 
 # API 응답에 꼭 있어야 하는 항목 이름
 FIELDS = [
@@ -75,6 +76,10 @@ class FetchError(Exception):
 
 class TemporaryError(FetchError):
     """잠시 뒤 다시 시도하면 나아질 수 있는 실패 (연결 실패, 시간 초과, 서버 오류)"""
+
+
+class BlockedError(TemporaryError):
+    """API 서버에 아예 접속되지 않음. 지금 실행 중인 컴퓨터에서는 다시 해도 계속 안 됐다"""
 
 
 def read_key():
@@ -131,7 +136,9 @@ def request_page(key, page):
             raise TemporaryError(reason) from None
         raise FetchError(reason) from None
     except (OSError, http.client.HTTPException) as error:
-        raise TemporaryError(f"API 서버에 연결하지 못했어요: {shorten(error)}") from None
+        blocked = isinstance(error, urllib.error.URLError) and isinstance(error.reason, TimeoutError)
+        kind = BlockedError if blocked else TemporaryError
+        raise kind(f"API 서버에 연결하지 못했어요: {shorten(error)}") from None
 
     try:
         data = json.loads(body)
@@ -232,6 +239,8 @@ def fetch_with_retry(key):
         try:
             return fetch_all(key), attempt
         except TemporaryError as error:
+            if isinstance(error, BlockedError) and os.environ.get("CAN_MOVE") == "true":
+                raise
             if attempt == attempts:
                 raise FetchError(f"{attempts}번 시도했지만 모두 실패했어요. 마지막 이유: {error}") from None
             wait = RETRY_WAITS[attempt - 1]
@@ -589,6 +598,12 @@ def main():
             print("::warning::" + contract_report.replace("%", "%25"))
         print(contract_report)
         add_summary(contract_report)
+    except BlockedError as error:
+        # 워크플로가 이 종료 코드를 보고 새 컴퓨터에서 다시 시도한다
+        reason = hide_key(str(error), key)
+        print("::warning::" + reason.replace("%", "%25") + " / 다른 컴퓨터에서 다시 시도할게요.")
+        add_summary(f"## 🔁 다른 컴퓨터에서 다시 시도할게요\n\n이 컴퓨터에서는 API 서버에 접속되지 않았어요. {reason}")
+        return MOVE_CODE
     except FetchError as error:
         reason = hide_key(str(error), key)
         print("::error::" + reason.replace("%", "%25") + " (기존 공고 파일은 그대로예요)")
