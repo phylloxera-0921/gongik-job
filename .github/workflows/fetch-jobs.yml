@@ -16,48 +16,57 @@ permissions:
 concurrency:
   group: fetch-jobs
 
+# 가끔 API 서버에 전혀 접속되지 않는 컴퓨터가 걸려요. 같은 컴퓨터에서는 다시 해도 안 돼서,
+# 접속되지 않으면 새 컴퓨터로 옮겨요. 마지막 컴퓨터는 기다렸다가 몇 번 더 시도해요
 jobs:
-  fetch:
-    runs-on: ubuntu-latest
-    timeout-minutes: 40 # 재시도하며 기다리는 시간 포함
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
+  computer-1:
+    uses: ./.github/workflows/fetch-jobs-once.yml
+    with:
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      - name: 공고 불러와서 확인하기
-        env:
-          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
-        run: python3 scripts/fetch_jobs.py
+  computer-2:
+    needs: computer-1
+    if: needs.computer-1.outputs.move == 'true'
+    uses: ./.github/workflows/fetch-jobs-once.yml
+    with:
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      # 새 공고의 채용분야 이름만 더해요. 실패하거나 오래 걸려도 위에서 받은 공고는 그대로 저장돼요
-      - name: 새 공고의 채용분야 이름 받기
-        continue-on-error: true
-        timeout-minutes: 5
-        env:
-          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
-        run: python3 scripts/fetch_positions.py
+  computer-3:
+    needs: computer-2
+    if: needs.computer-2.outputs.move == 'true'
+    uses: ./.github/workflows/fetch-jobs-once.yml
+    with:
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      # 지방공기업 공고는 별도 파일에 저장해요. 실패하거나 오래 걸려도 위에서 받은 중앙 공고는 그대로 저장돼요
-      - name: 지방공기업 공고 받기
-        continue-on-error: true
-        timeout-minutes: 6
-        env:
-          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
-        run: python3 scripts/fetch_local_jobs.py
+  computer-4:
+    needs: computer-3
+    if: needs.computer-3.outputs.move == 'true'
+    uses: ./.github/workflows/fetch-jobs-once.yml
+    with:
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      # 공고 불러오기가 실패하면 여기부터는 실행되지 않아서 기존 파일이 그대로 남아요
-      - name: 저장하고 웹사이트에 반영하기
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          rm -f data/*.tmp # 저장하다 멈춘 임시 파일
-          git add data
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update job postings"
-          # 실행하는 동안 main이 바뀌었어도 저장할 수 있게 최신 내용을 먼저 받아요
-          git pull --rebase origin main
-          git push origin HEAD:main
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
-            || echo "::warning::공고는 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."
+  computer-5:
+    needs: computer-4
+    if: needs.computer-4.outputs.move == 'true'
+    uses: ./.github/workflows/fetch-jobs-once.yml
+    with:
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-6:
+    needs: computer-5
+    if: needs.computer-5.outputs.move == 'true'
+    uses: ./.github/workflows/fetch-jobs-once.yml
+    with:
+      can-move: false
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}

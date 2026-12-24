@@ -1,0 +1,78 @@
+name: 공고 불러오기 (한 번)
+
+# 직접 실행하지 않아요. "공고 불러오기"가 컴퓨터를 바꿔 가며 불러 써요
+on:
+  workflow_call:
+    inputs:
+      can-move:
+        description: API에 접속되지 않으면 기다리지 않고 다음 컴퓨터로 넘길지
+        type: boolean
+        required: true
+    secrets:
+      DATA_API_KEY:
+        required: true
+    outputs:
+      move:
+        description: 접속되지 않아서 다음 컴퓨터가 필요하면 true
+        value: ${{ jobs.fetch.outputs.move }}
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40 # 재시도하며 기다리는 시간 포함
+    outputs:
+      move: ${{ steps.jobs.outputs.move }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      # 종료 코드 75는 이 컴퓨터에서 API에 접속되지 않는다는 뜻이에요. 저장하지 않고 다음 컴퓨터로 넘겨요
+      - name: 공고 불러와서 확인하기
+        id: jobs
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+          CAN_MOVE: ${{ inputs.can-move }}
+        run: |
+          code=0
+          python3 scripts/fetch_jobs.py || code=$?
+          if [ "$code" = 75 ]; then
+            echo "move=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          exit "$code"
+
+      # 새 공고의 채용분야 이름만 더해요. 실패하거나 오래 걸려도 위에서 받은 공고는 그대로 저장돼요
+      - name: 새 공고의 채용분야 이름 받기
+        if: steps.jobs.outputs.move != 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+        run: python3 scripts/fetch_positions.py
+
+      # 지방공기업 공고는 별도 파일에 저장해요. 실패하거나 오래 걸려도 위에서 받은 중앙 공고는 그대로 저장돼요
+      - name: 지방공기업 공고 받기
+        if: steps.jobs.outputs.move != 'true'
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+        run: python3 scripts/fetch_local_jobs.py
+
+      # 공고 불러오기가 실패하면 여기부터는 실행되지 않아서 기존 파일이 그대로 남아요
+      - name: 저장하고 웹사이트에 반영하기
+        if: steps.jobs.outputs.move != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -f data/*.tmp # 저장하다 멈춘 임시 파일
+          git add data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update job postings"
+          # 실행하는 동안 main이 바뀌었어도 저장할 수 있게 최신 내용을 먼저 받아요
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
+            || echo "::warning::공고는 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."
