@@ -1,1 +1,1809 @@
-{}
+{
+  "308204": [
+    {
+      "name": "6급_자격_일반행정(전국)",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 175,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격_일반행정(제주)",
+      "stages": [
+        {
+          "selected": 8,
+          "applicants": 58,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격_회계(전국)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 12,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격_전산(전국)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 99,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격_전기(전국)",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 38,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격_토목(전국)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 7,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격_인공지능(전국)",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 16,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "6급_자격(보훈)_일반행정(전국)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 6,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "7급_자격(고졸)_일반행정(제주)",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 25,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직_자격_차량관리(전국)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 53,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "308143": [
+    {
+      "name": "청년인턴(체험형)_일반행정",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 23,
+          "decidedOn": "20261125"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": 23.0
+    }
+  ],
+  "308093": [
+    {
+      "name": "전임직 - 사무행정",
+      "stages": [
+        {
+          "selected": 17,
+          "applicants": 183,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전임직 - 기계",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전임직 - 미화·세탁",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 9,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전임직 - 영선",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 전산행정(청년인턴)",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 36,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 사무행정(육아휴직 대체)",
+      "stages": [
+        {
+          "selected": 11,
+          "applicants": 30,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 종합국제대회 참가지원(선수단 지원)",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 10,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 종합국제대회 참가지원(지원단 지원)",
+      "stages": [
+        {
+          "selected": 19,
+          "applicants": 22,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 임원 수행 운전원",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 특장버스 운전원",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 - 조리원",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20261215"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "308043": [
+    {
+      "name": "정규직Ⅰ-①개인정보보호(제한경쟁)",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 17,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 6,
+          "applicants": 7,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 17.0
+    },
+    {
+      "name": "정규직Ⅰ-②재무관리",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 178,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 12,
+          "applicants": 16,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 6,
+          "applicants": 11,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 2,
+          "applicants": 5,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 89.0
+    },
+    {
+      "name": "정규직Ⅰ-③윤리소통",
+      "stages": [
+        {
+          "selected": 11,
+          "applicants": 127,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 7,
+          "applicants": 11,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 127.0
+    },
+    {
+      "name": "Ⅰ-④정책·디지털포용",
+      "stages": [
+        {
+          "selected": 32,
+          "applicants": 183,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 22,
+          "applicants": 30,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 11,
+          "applicants": 21,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 3,
+          "applicants": 11,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 61.0
+    },
+    {
+      "name": "정규직Ⅰ-⑤사업기획·관리1",
+      "stages": [
+        {
+          "selected": 40,
+          "applicants": 443,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 26,
+          "applicants": 32,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 12,
+          "applicants": 23,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 4,
+          "applicants": 11,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 110.75
+    },
+    {
+      "name": "정규직Ⅰ-⑥사업기획·관리2",
+      "stages": [
+        {
+          "selected": 42,
+          "applicants": 300,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 27,
+          "applicants": 33,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 15,
+          "applicants": 24,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 4,
+          "applicants": 14,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 75.0
+    },
+    {
+      "name": "정규직Ⅰ-⑦글로벌협력",
+      "stages": [
+        {
+          "selected": 21,
+          "applicants": 63,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 11,
+          "applicants": 19,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 7,
+          "applicants": 11,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 1,
+          "applicants": 7,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 63.0
+    },
+    {
+      "name": "무기계약직Ⅱ-①일반직-사업기획·관리",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 135,
+          "decidedOn": "20261006"
+        },
+        {
+          "selected": 18,
+          "applicants": 23,
+          "decidedOn": "20261014"
+        },
+        {
+          "selected": 10,
+          "applicants": 18,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 3,
+          "applicants": 10,
+          "decidedOn": "20261116"
+        }
+      ],
+      "rate": 45.0
+    }
+  ],
+  "307981": [
+    {
+      "name": "학술정보분야(장애인제한경쟁)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261208"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "307840": [
+    {
+      "name": "사무",
+      "stages": [
+        {
+          "selected": 45,
+          "applicants": 339,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 20,
+          "applicants": 45,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 16.95
+    },
+    {
+      "name": "기술",
+      "stages": [
+        {
+          "selected": 32,
+          "applicants": 368,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 16,
+          "applicants": 32,
+          "decidedOn": "20261109"
+        }
+      ],
+      "rate": 23.0
+    },
+    {
+      "name": "전산",
+      "stages": [
+        {
+          "selected": 14,
+          "applicants": 286,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 7,
+          "applicants": 14,
+          "decidedOn": "20261109"
+        }
+      ],
+      "rate": 40.86
+    },
+    {
+      "name": "연구",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 18,
+          "decidedOn": "20261023"
+        },
+        {
+          "selected": 5,
+          "applicants": 10,
+          "decidedOn": "20261109"
+        }
+      ],
+      "rate": 3.6
+    }
+  ],
+  "307744": [
+    {
+      "name": "체험형 청년인턴(양자변환 연구단)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 7,
+          "decidedOn": "20261130"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261207"
+        }
+      ],
+      "rate": 7.0
+    },
+    {
+      "name": "체험형 청년인턴(상대론적 레이저과학 연구단)",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20261130"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261207"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "체험형 청년인턴(마이크로 바이옴-체-뇌 생리학 연구단)",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261130"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261207"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "307730": [
+    {
+      "name": "보호직(전국)",
+      "stages": [
+        {
+          "selected": 41,
+          "applicants": 128,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 20,
+          "applicants": 31,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 4,
+          "applicants": 18,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 32.0
+    },
+    {
+      "name": "보호직(강원권)",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 24,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 24.0
+    },
+    {
+      "name": "보호직(충청권)",
+      "stages": [
+        {
+          "selected": 11,
+          "applicants": 28,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 28.0
+    },
+    {
+      "name": "보호직(전라권)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 48,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 10,
+          "applicants": 13,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 2,
+          "applicants": 9,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 24.0
+    },
+    {
+      "name": "보호직(제주권)",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 11,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 11.0
+    },
+    {
+      "name": "심리상담직(수도권)",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 36,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 12,
+          "applicants": 12,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 1,
+          "applicants": 9,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 36.0
+    },
+    {
+      "name": "심리상담직(전라권)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 20,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 19,
+          "applicants": 19,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 2,
+          "applicants": 17,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 10.0
+    },
+    {
+      "name": "취업지원직(전국)",
+      "stages": [
+        {
+          "selected": 80,
+          "applicants": 176,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 78,
+          "applicants": 78,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 8,
+          "applicants": 70,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 22.0
+    },
+    {
+      "name": "직업훈련교사직(전기)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261015"
+        },
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261104"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261126"
+        }
+      ],
+      "rate": 2.0
+    }
+  ],
+  "307698": [
+    {
+      "name": "본사",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261113"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261113"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "307563": [
+    {
+      "name": "사무(일반)",
+      "stages": [
+        {
+          "selected": 592,
+          "applicants": 598,
+          "decidedOn": "20261111"
+        },
+        {
+          "selected": 25,
+          "applicants": 288,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사무(AI)",
+      "stages": [
+        {
+          "selected": 135,
+          "applicants": 138,
+          "decidedOn": "20261111"
+        },
+        {
+          "selected": 5,
+          "applicants": 50,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술(토목)",
+      "stages": [
+        {
+          "selected": 93,
+          "applicants": 94,
+          "decidedOn": "20261111"
+        },
+        {
+          "selected": 5,
+          "applicants": 29,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술(기계(AI))",
+      "stages": [
+        {
+          "selected": 33,
+          "applicants": 35,
+          "decidedOn": "20261111"
+        },
+        {
+          "selected": 2,
+          "applicants": 16,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "보건",
+      "stages": [
+        {
+          "selected": 147,
+          "applicants": 150,
+          "decidedOn": "20261111"
+        },
+        {
+          "selected": 123,
+          "applicants": 134,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기록물",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20261111"
+        },
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20261127"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "307348": [
+    {
+      "name": "정규직 부전문위원",
+      "stages": [
+        {
+          "selected": 51,
+          "applicants": 306,
+          "decidedOn": "20261008"
+        },
+        {
+          "selected": 22,
+          "applicants": 37,
+          "decidedOn": "20261113"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "307270": [
+    {
+      "name": "일반직(5급)-기업지원사업 관련 업무 전반",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 28,
+          "decidedOn": "20261119"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "취업지원상담사-장애인 취업성공패키지 관련 업무 전반",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261118"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "교사직-발달장애인훈련센터 직업훈련 관련 업무 전반",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261118"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261118"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "306868": [
+    {
+      "name": "중앙도서실 도서1팀 인턴",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20261030"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20261106"
+        }
+      ],
+      "rate": 5.0
+    }
+  ],
+  "306857": [
+    {
+      "name": "부연구위원(정규직)",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 63,
+          "decidedOn": "20261103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "수석연구원(계약직)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 4,
+          "decidedOn": "20261103"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "306728": [
+    {
+      "name": "[기능직]4등급-본원(성남)-운전 및 차량관리",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 54,
+          "decidedOn": "20261026"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "[공무직]3단계-본원(성남)-시설운영(일근)",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20261026"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "[공무직]1단계-본원(성남)-보안(일근/교대)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 57,
+          "decidedOn": "20261026"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "[기간제]선임급-본원(성남)-정보시스템운영",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 27,
+          "decidedOn": "20261026"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "[기간제]선임급-본원(성남)-디자인",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 58,
+          "decidedOn": "20261026"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "[기간제]원급-본원(성남)-일반행정",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 54,
+          "decidedOn": "20261026"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "306173": [
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/생태지표연구/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 23,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 15,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/생태지표연구/청년수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 35,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 12,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/환경영향평가연구/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 53,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 16,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/외래생물연구/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 68,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 14,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/습지생태연구/청년수습임용/경남창녕",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 30,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 12,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 2명)/식물복원연구/수습임용/경북영양",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 51,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 5,
+          "applicants": 21,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/조류복원연구/수습임용/경북영양",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/조류복원연구/청년수습임용/경북영양",
+      "stages": [
+        {
+          "selected": 8,
+          "applicants": 8,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 8,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 원급(제한-석사 이상 수준, 1명)/어류복원연구/수습임용/경북영양",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 27,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 13,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 2명)/일반행정/청년수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 308,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 6,
+          "applicants": 22,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-기계설비유지관리자, 1명)/기계/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 32,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 8,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 1명)/전시기획/청년수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 53,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 12,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 1명)/교육기획운영/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 170,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 4,
+          "applicants": 13,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 1명)/식물관리/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 53,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 13,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 1명)/식물관리/청년수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 16,
+          "applicants": 280,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 15,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 6명)/동물관리/청년수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 90,
+          "applicants": 310,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 19,
+          "applicants": 77,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-학사 수준, 3명)/동물관리/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 37,
+          "applicants": 39,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 9,
+          "applicants": 34,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-수의사, 3명)/수의/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 13,
+          "applicants": 13,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 11,
+          "applicants": 11,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "관리직 원급(제한-동물보건사, 1명)/동물보건/수습임용/충남서천",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 19,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 4,
+          "applicants": 12,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직(제한-석사 이상 수준, 1명)/자연환경조사/연구전문직 마급/충남서천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 16,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직(제한-석사 이상 수준, 1명)/생태자연도/연구전문직 마급/충남서천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 19,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직(제한-석사 이상 수준, 1명)/식물관리연구/연구전문직 마급/충남서천",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 22,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 6,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직(제한-경력·자격, 1명)/생태해설/관리전문직 바급/충남서천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 22,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직(제한-경력·자격, 1명)/전시운영/관리전문직 바급/충남서천",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 23,
+          "decidedOn": "20260921"
+        },
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 1명)/비서·사무보조/운영직 L등급/충남서천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 78,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 1명)/시설(기계)/운영직 F등급/충남서천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 19,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 2명)/시설(통신)/운영직 F등급/충남서천",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 22,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 7명)/청소/운영직 L등급/충남서천",
+      "stages": [
+        {
+          "selected": 14,
+          "applicants": 36,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 1명)/경비(반장)/운영직 G등급/충남서천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 14,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 4명)/경비(반원)/운영직 H등급/충남서천",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 48,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-보훈, 2명)/경비(반원)/운영직 H등급/충남서천",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 8,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-보훈, 1명)/전시운전/운영직 K등급/충남서천",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 6,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 1명)/조리/운영직 K등급/경남창녕",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 1명)/경비(반원)/운영직 H등급/경북영양",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 14,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "운영직(제한-경력·자격, 1명)/시설(기계)/운영직 F등급/경북영양",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20260921"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "306119": [
+    {
+      "name": "개방형 직위(부원장, 특급)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 13,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20260930"
+        },
+        {
+          "selected": 1,
+          "applicants": 5,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 13.0
+    },
+    {
+      "name": "기간제(육아휴직 대체, 행정요원 나등급)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 10,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 10.0
+    },
+    {
+      "name": "기간제(육아휴직 대체, 행정요원 나등급)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 21,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 1,
+          "applicants": 5,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 21.0
+    },
+    {
+      "name": "기간제(육아휴직 대체, 행정요원 다등급)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 27,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 1,
+          "applicants": 6,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 27.0
+    },
+    {
+      "name": "기간제(AX 활용기술 상용화 지원, 행정요원 나등급)",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 4.0
+    },
+    {
+      "name": "기간제(발달재활 서비스 제공인력 보수교육, 행정요원 가등급)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 3.0
+    },
+    {
+      "name": "기간제(사업 및 행정업무 지원, 장애인 제한, 행정요원 다등급)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 8,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 4.0
+    },
+    {
+      "name": "기간제(사업 및 행정업무 지원, 보훈 제한, 행정요원 다등급)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20260922"
+        },
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261013"
+        }
+      ],
+      "rate": 1.0
+    }
+  ],
+  "306013": [
+    {
+      "name": "IT프로젝트 관리(6급상당)_A",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 15,
+          "decidedOn": "20261014"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "IT프로젝트 관리(6급상당)_B",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 11,
+          "decidedOn": "20261014"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "정보보안(6급상당)_C",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20261014"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반 사업관리(체험형인턴)_D",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 171,
+          "decidedOn": "20261014"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "306000": [
+    {
+      "name": "울산권역(기술1)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 37,
+          "decidedOn": "20260820"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20260902"
+        }
+      ],
+      "rate": 37.0
+    }
+  ],
+  "305866": [
+    {
+      "name": "청년인턴(일반)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20260819"
+        },
+        {
+          "selected": 2,
+          "applicants": 1,
+          "decidedOn": "20260824"
+        }
+      ],
+      "rate": 1.0
+    },
+    {
+      "name": "청년인턴(장애)",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20260819"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20260824"
+        }
+      ],
+      "rate": 1.0
+    }
+  ]
+}
