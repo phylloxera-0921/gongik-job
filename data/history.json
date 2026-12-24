@@ -21,7 +21,9 @@
       "전기·전자",
       "화학",
       "건설",
-      "전산·IT"
+      "전산·IT",
+      "환경·안전",
+      "연구"
     ]
   },
   {
@@ -59,7 +61,51 @@
       "전기·전자",
       "화학",
       "건설",
-      "전산·IT"
+      "전산·IT",
+      "사무",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308283,
+    "organization": "주택도시보증공사",
+    "title": "2027년 상반기 주택도시보증공사 체험형 청년인턴 채용공고",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.khug.or.kr/hug/web/ci/re/cire000051.jsp",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "(일반전형)경영전략-부산",
+      "(일반전형)금융·기금·안심신탁-부산",
+      "(일반전형)금융·기금·안심신탁-인천",
+      "(일반전형)금융·기금·안심신탁-의정부",
+      "(일반전형)금융·기금·안심신탁-수원",
+      "(일반전형)금융·기금·안심신탁-대구",
+      "(일반전형)금융·기금·안심신탁-광주",
+      "(일반전형)금융·기금·안심신탁-대전",
+      "(일반전형)금융·기금·안심신탁-강원",
+      "(일반전형)금융·기금·안심신탁-청주",
+      "(일반전형)금융·기금·안심신탁-전주",
+      "(일반전형)금융·기금·안심신탁-창원",
+      "(일반전형)자산관리-서울",
+      "(일반전형)자산관리-부산",
+      "(일반전형)자산관리-성남",
+      "(일반전형)자산관리-인천",
+      "(일반전형)자산관리-대전",
+      "(일반전형)AI-부산",
+      "(제한전형)서울-장애",
+      "(제한전형)서울-사회형평",
+      "(제한전형)부산-장애",
+      "(제한전형)부산-사회형평",
+      "(제한전형)부산-지역공부방 프로그램"
     ]
   },
   {
@@ -83,7 +129,70 @@
       "기계",
       "전기·전자",
       "화학",
-      "건설"
+      "건설",
+      "사무",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308251,
+    "organization": "국립중앙의료원",
+    "title": "사무행정직 6급 행정(부서미정) 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://nmc.recruiter.co.kr/career/jobs/138104",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "사무행정직 6급 행정(부서미정) 5명"
+    ]
+  },
+  {
+    "id": 308247,
+    "organization": "한국학중앙연구원",
+    "title": "2027년 한국학중앙연구원 장서각 보존처리 청년인턴 공개채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=323790&bbsId=BBSMSTR_000000000082",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "청년인턴"
+    ]
+  },
+  {
+    "id": 308244,
+    "organization": "한국개발연구원",
+    "title": "2026년 4분기 2차 KDI 청년인턴 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kdi.re.kr/share/recruitView?rec_no=314&pg=1&rec_type=",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "대외협력실 홍보팀 인턴"
     ]
   },
   {
@@ -105,7 +214,8 @@
       "사무원(4급)"
     ],
     "fields": [
-      "전산·IT"
+      "전산·IT",
+      "사무"
     ]
   },
   {
@@ -146,6 +256,71 @@
     ]
   },
   {
+    "id": 308217,
+    "organization": "한국농촌경제연구원",
+    "title": "한국농촌경제연구원 2027년도 상반기 정규직 공개모집",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.krei.re.kr/krei/page/69?cmd=view&pst=506051&pageIndex=1",
+    "education": [
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "부연구위원(경제 분야)",
+      "부연구위원(농촌정책 분야)",
+      "연구원(경제 분야)",
+      "FTA이행지원사업 전담 연구원"
+    ]
+  },
+  {
+    "id": 308216,
+    "organization": "한국조폐공사",
+    "title": "2027년도 한국조폐공사 업무지원직 채용공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://www.komsco.com/kor/88/recruitment/212",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "제품 및 자재정리원",
+      "청원경찰(보훈)"
+    ]
+  },
+  {
+    "id": 308209,
+    "organization": "한국환경연구원",
+    "title": "[한국환경연구원] 2026년 제20차 인턴직 채용공고",
+    "startDate": "2026-12-18",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kei.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275825",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "제20차 청년인턴(행정)"
+    ]
+  },
+  {
     "id": 308204,
     "organization": "제주국제자유도시개발센터",
     "title": "2026년 정규직 직원 등 모집",
@@ -163,6 +338,26 @@
       "전기·전자",
       "건설",
       "전산·IT"
+    ]
+  },
+  {
+    "id": 308157,
+    "organization": "학교법인한국폴리텍",
+    "title": "2027년 한국폴리텍대학 동부산캠퍼스 체험형 청년인턴(장애) 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kopo.ac.kr/dongbusan/board.do?menu=10554&mode=view&post=793408",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "청년인턴(장애)"
     ]
   },
   {
@@ -194,7 +389,112 @@
       "전산직(계약직) 5급(B19)"
     ],
     "fields": [
-      "전산·IT"
+      "전산·IT",
+      "사무",
+      "연구"
+    ]
+  },
+  {
+    "id": 308147,
+    "organization": "한국직업능력연구원",
+    "title": "[한국직업능력연구원] 2026년도 제4차 청년인턴(일반행정) 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://krivet.recruiter.co.kr/appsite/company/index",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무",
+      "연구"
+    ],
+    "positions": [
+      "청년인턴(일반행정)"
+    ]
+  },
+  {
+    "id": 308139,
+    "organization": "한국해양수산개발원",
+    "title": "2027년 한국해양수산개발원 제1차 정규직 행정직 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kmi.recruiter.co.kr/career/jobs/137664",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "일반행정"
+    ]
+  },
+  {
+    "id": 308138,
+    "organization": "한국해양수산개발원",
+    "title": "2027년 한국해양수산개발원 제1차 정규직 연구직(석사) 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kmi.recruiter.co.kr/career/jobs/137655",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "해운물류·해사"
+    ]
+  },
+  {
+    "id": 308136,
+    "organization": "한국해양수산개발원",
+    "title": "2027년 한국해양수산개발원 제1차 정규직 연구직(박사) 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kmi.recruiter.co.kr/career/jobs/137652",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "글로벌"
+    ]
+  },
+  {
+    "id": 308132,
+    "organization": "해양환경공단",
+    "title": "2027년 상반기 해양환경공단 체험형 청년인턴(장애인 제한경쟁) 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.koem.or.kr/site/insa/ex/board/View.do?cbIdx=478&bcIdx=36638",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무",
+      "환경·안전"
+    ],
+    "positions": [
+      "사무행정 보조(본사)",
+      "사무행정 보조(부산지역 소속기관)"
     ]
   },
   {
@@ -218,6 +518,34 @@
     ]
   },
   {
+    "id": 308118,
+    "organization": "국가수리과학연구소",
+    "title": "2026-07 국가수리과학연구소 박사후연구원, 체험형 청년인턴 공개채용",
+    "startDate": "2026-12-16",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://nims.recruiter.co.kr/career/home",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "박사후연구원(산업수학연구부 수리과학 연구)",
+      "박사후연구원(공공기반연구부 암호 연구)",
+      "박사후연구원(공공기반연구부 감염병 연구)",
+      "박사후연구원(공공기반연구부 중력파 연구)",
+      "체험형 청년인턴(공공기반연구부 암호 연구)",
+      "체험형 청년인턴(공공기반연구부 인공지능 연구)",
+      "체험형 청년인턴(수학문화연구팀)",
+      "체험형 청년인턴(인사총무팀)"
+    ]
+  },
+  {
     "id": 308093,
     "organization": "대한장애인체육회",
     "title": "2026년 대한장애인체육회 제4차 채용",
@@ -232,6 +560,112 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 308092,
+    "organization": "대한무역투자진흥공사",
+    "title": "2027년 1기 체험형 청년인턴 모집",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotra.applyin.co.kr/jobs/23614",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "체험형 청년인턴(일반)"
+    ]
+  },
+  {
+    "id": 308084,
+    "organization": "국립암센터",
+    "title": "국립암센터 사업본부 정규직 연구직 채용공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ncc.recruiter.co.kr/career/jobs/137371",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "암빅데이터센터/선임연구원"
+    ]
+  },
+  {
+    "id": 308082,
+    "organization": "국립암센터",
+    "title": "국립암센터 연구소 정규직 연구직 채용공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://ncc.recruiter.co.kr/career/jobs/137366",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "암데이터과학연구부(암빅데이터인공지능) 책임/선임연구원",
+      "암데이터과학연구부(생물정보) 책임/선임연구원"
+    ]
+  },
+  {
+    "id": 308065,
+    "organization": "한국법제연구원",
+    "title": "2026년도 제3차 정규직(부연구위원) 제한경쟁 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://klri.re.kr/kor/recruit/179/view.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "법제연구(연구직)"
+    ]
+  },
+  {
+    "id": 308062,
+    "organization": "선박해양플랜트연구소",
+    "title": "2026년 하반기 체험형 청년인턴(인턴행정원) 공개채용",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kriso.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "인턴행정원(울산)",
+      "인턴행정원(강원 고성)"
     ]
   },
   {
@@ -260,7 +694,9 @@
       "기계",
       "전기·전자",
       "건설",
-      "전산·IT"
+      "전산·IT",
+      "사무",
+      "연구"
     ]
   },
   {
@@ -279,6 +715,28 @@
     "fields": [
       "전기·전자",
       "전산·IT"
+    ]
+  },
+  {
+    "id": 308038,
+    "organization": "한국형사·법무정책연구원",
+    "title": "한국형사·법무정책연구원 2026년도 제14차 채용공고[청년인턴, 취업지원대상자 제한경쟁]",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.kicj.re.kr/board.es?mid=a10305000000&bid=0015&act=view&list_no=19296",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "[14-1차] 청년인턴, 취업지원대상자 제한경쟁"
     ]
   },
   {
@@ -339,7 +797,9 @@
       "기계",
       "전기·전자",
       "건설",
-      "전산·IT"
+      "전산·IT",
+      "사무",
+      "환경·안전"
     ]
   },
   {
@@ -365,7 +825,8 @@
       "행정(공통)(계약직_장애인제한/서울)"
     ],
     "fields": [
-      "전산·IT"
+      "전산·IT",
+      "사무"
     ]
   },
   {
@@ -410,7 +871,96 @@
       "《장애인제한경쟁》청년인턴(행정직무 보조)_본사(서울 당산) 또는 서울지사(서울 영등포)"
     ],
     "fields": [
-      "전산·IT"
+      "전산·IT",
+      "사무"
+    ]
+  },
+  {
+    "id": 308000,
+    "organization": "에너지경제연구원",
+    "title": "[에너지경제연구원] 공공기관 청년인턴(장애인제한경쟁) 채용 공고(운영지원팀)",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://recruit.keei.re.kr:10443/ext/rec/rec_1010.jsp?ANNC_NO=26121001",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "[에너지경제연구원] 공공기관 청년인턴(장애인제한경쟁) 채용 공고(운영지원팀)"
+    ]
+  },
+  {
+    "id": 307975,
+    "organization": "한국학중앙연구원",
+    "title": "2027년도 한국학중앙연구원 한국학대학원 교학실 청년인턴 채용 공고",
+    "startDate": "2026-12-09",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=323735&bbsId=BBSMSTR_000000000082&menuNo=4010110000&ctgryCode=NTC002",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "청년인턴(행정)"
+    ]
+  },
+  {
+    "id": 307974,
+    "organization": "항공안전기술원",
+    "title": "항공안전기술원 2026년 4차 직원(정규·무기직) 채용 공고",
+    "startDate": "2026-12-09",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://kiast.recruiter.co.kr",
+    "education": [
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "정규직/연구직/3급(A1)",
+      "정규직/연구직/3급(A2)",
+      "정규직/연구직/3급(A3)",
+      "정규직/연구직/3급(A4)",
+      "무기계약직/연구직/3급(B1)"
+    ]
+  },
+  {
+    "id": 307969,
+    "organization": "기초과학연구원",
+    "title": "2026-6회 광과학연구클러스터 별정직(고령직원, 체험형 청년인턴) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "보조직(고령직원)",
+      "체험형 청년인턴(상대론적 레이저과학 연구단)",
+      "체험형 청년인턴(마이크로바이옴-체-뇌-생리학 연구단)_연구행정 보조",
+      "체험형 청년인턴(마이크로바이옴-체-뇌-생리학 연구단)_마우스 사육 보조"
     ]
   },
   {
@@ -430,6 +980,26 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 307923,
+    "organization": "대한법률구조공단",
+    "title": "대한법률구조공단 평택출장소 청년인턴 공개경쟁 채용시험 공고",
+    "startDate": "2026-12-09",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://klac.or.kr/notification/hireNotice/selectHireNoticeView.do?boardCode=241&contentId=AD_0000171589",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "평택출장소 청년인턴"
     ]
   },
   {
@@ -6273,6 +6843,26 @@
     ],
     "education": [
       "학력무관"
+    ]
+  },
+  {
+    "id": 302097,
+    "organization": "대한무역투자진흥공사",
+    "title": "2026년 하반기 체험형 청년인턴(장애인 전형) 모집",
+    "startDate": "2026-07-01",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://kotra.applyin.co.kr/jobs/22547",
+    "education": [
+      "고졸"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "2026년 하반기 체험형 청년인턴(장애인 전형) 모집"
     ]
   },
   {

@@ -1,5 +1,336 @@
 [
   {
+    "id": 308342,
+    "organization": "중소기업기술정보진흥원",
+    "title": "2026년 제5차 전문위원 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-18",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://tipa.or.kr/s040401/view/id/17952",
+    "education": [
+      "학력무관",
+      "박사"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "법무",
+      "정부출연금 관리",
+      "사업기획(세종)",
+      "사업기획(서울)"
+    ]
+  },
+  {
+    "id": 308341,
+    "organization": "울산항만공사",
+    "title": "2027년 상반기 기간제계약직 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.upa.or.kr/portal/board/post/view.do?bcIdx=668&mid=0405000000&&idx=16934",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "선박 입출항 관제기록 입력요원",
+      "사서행정",
+      "비서",
+      "비서(육아휴직 대체인력)",
+      "사무행정(육아휴직 대체인력)",
+      "항만안전점검요원"
+    ]
+  },
+  {
+    "id": 308335,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 청주산업용수관리단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308333,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 금강남부사업단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308331,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 서산수도지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308325,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 전주권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308324,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 대청댐지사 사회형평적 인재 단기계약근로자(수질분석_수질검사 보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308323,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 금강보관리단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308322,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 금강유역협력단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308318,
+    "organization": "한국토지주택공사",
+    "title": "한국토지주택공사 인천지역본부 기간제근로자(매입행정역, 매입기술역, 공사원가검토역) 채용공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-02-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036&act=view&list_no=735813&tag=&nPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설",
+      "사무"
+    ]
+  },
+  {
+    "id": 308313,
+    "organization": "한국서부발전(주)",
+    "title": "김포발전본부 보건관리자(간호사) 대체 기간제 근로자 채용",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.iwest.co.kr/iwest/919/subview.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308307,
+    "organization": "한국토지주택공사",
+    "title": "한국토지주택공사 서울지역본부 기간제근로자 (매입기술역, 공사원가검토역, 매입변호사) 채용공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "http://lh.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계",
+      "전기·전자",
+      "건설",
+      "사무"
+    ]
+  },
+  {
+    "id": 308306,
+    "organization": "한국토지주택공사",
+    "title": "한국토지주택공사 경기남부지역본부 기간제근로자(매입기술역, 공사원가검토역) 채용공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-02-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036&list_no=735800&act=view",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설",
+      "사무"
+    ]
+  },
+  {
+    "id": 308299,
+    "organization": "국립공원공단",
+    "title": "[덕유산] 덕유산국립공원 겨울성수기 한시인력(수익시설) 직원 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020202",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308294,
+    "organization": "기초과학연구원",
+    "title": "제2026-4회 IBS 융합과학 연구클러스터 연구직 채용공고",
+    "startDate": "2026-12-23",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308281,
+    "organization": "(재)우체국물류지원단",
+    "title": "우체국물류지원단 대전지사 기간제(사무직, 육아휴직 대체) 채용 공고",
+    "startDate": "2026-12-23",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.pola.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308278,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 청주권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308276,
+    "organization": "KDI국제정책대학원",
+    "title": "[KDI국제정책대학원] 2027년 제2차 위촉직 채용 공고(교육행정)",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kdischool.recruiter.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
     "id": 308270,
     "organization": "한전KPS(주)",
     "title": "한전KPS 월성3사업소 26년도 제4차 단기노무원 채용",
@@ -22,7 +353,27 @@
     ],
     "fields": [
       "기계",
-      "전기·전자"
+      "전기·전자",
+      "사무",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308269,
+    "organization": "국토연구원",
+    "title": "국토연구원 2026년 제12차 위촉직(기간제) 공개채용",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://recruit.krihs.re.kr/ext/rec/rec_5010.do?ANNC_NO=26122101&SUPT_FLD_CD=0&DEG=0",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무",
+      "연구"
     ]
   },
   {
@@ -45,7 +396,9 @@
     ],
     "fields": [
       "전기·전자",
-      "전산·IT"
+      "전산·IT",
+      "사무",
+      "연구"
     ]
   },
   {
@@ -73,6 +426,59 @@
     ]
   },
   {
+    "id": 308263,
+    "organization": "국립공원공단",
+    "title": "[국립공원해양생태보전원] 국립공원해양생태보전원 2027년 국립공원지킴이(녹색순찰대) 채용(2차) 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020197",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308262,
+    "organization": "(재)한국통계진흥원",
+    "title": "2026년 제10차 (재)한국통계진흥원 직원 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://stat.or.kr/recruit/01_2.php?admin_mode=read&no=805&make=&search=&notice_type=&page=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308257,
+    "organization": "한국청소년정책연구원",
+    "title": "[채용공고 2026-17호] 휴직 대체인력 및 수탁과제 계약직원 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://nypi.recruiter.co.kr/bbs/appsite/notice/read/938693",
+    "education": [
+      "학력무관",
+      "석사"
+    ],
+    "fields": [
+      "사무",
+      "연구"
+    ]
+  },
+  {
     "id": 308254,
     "organization": "한국수자원공사",
     "title": "[한국수자원공사] 경남서부권지사 단기계약근로자(기술관리 보조_배출수 설비운영) 채용 공고",
@@ -91,7 +497,131 @@
     "fields": [
       "기계",
       "전기·전자",
-      "전산·IT"
+      "전산·IT",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308253,
+    "organization": "국립공원공단",
+    "title": "[계룡산] 2027년 계룡산국립공원사무소 기간제(한시인력-수익시설) 직원 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020195",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308249,
+    "organization": "한국환경보전원",
+    "title": "한국환경보전원 영남지사 보상사업팀 기간제 직원 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.keci.or.kr/common/bbs/selectBbs.do?bbs_code=A1003&bbs_seq=8877&sch_sort_col=&sch_sort=&sch_type=&row_per_page=&sch_text=&currentPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308246,
+    "organization": "기초과학연구원",
+    "title": "제2027-1회 기초과학연구원 순수물리이론 연구단 입자이론 및 우주론 그룹 선임연구원 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-18",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308245,
+    "organization": "기초과학연구원",
+    "title": "제2027-1회 기초과학연구원 지하실험연구단 선임연구원, 박사후연구원 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308243,
+    "organization": "한국환경연구원",
+    "title": "[한국환경연구원] 임시직(일반행정) 채용 공고(인사관리실 대체인력)(1221)",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kei.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275967",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308234,
+    "organization": "한전원자력연료주식회사",
+    "title": "2027년도 1분기 한전원자력연료 기간제근로자 직원 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://recruit.incruit.com/knfcinsa/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308233,
+    "organization": "게임물관리위원회",
+    "title": "2027년 제1차 직원 채용 공고 -변호사, 기록물관리, 기간제근로자",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "무기계약직",
+      "비정규직"
+    ],
+    "url": "https://www.grac.or.kr/Board/Employ.aspx?searchtype=001&type=view&bno=836&searchtext=",
+    "education": [
+      "학력무관",
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -114,7 +644,8 @@
       "기계",
       "전기·전자",
       "건설",
-      "전산·IT"
+      "전산·IT",
+      "환경·안전"
     ]
   },
   {
@@ -141,29 +672,25 @@
       "휴직대체 - 전산"
     ],
     "fields": [
-      "전산·IT"
+      "전산·IT",
+      "사무"
     ]
   },
   {
-    "id": 308230,
-    "organization": "한전KPS(주)",
-    "title": "한전KPS(주)신서천사업소 27년 1차 경상정비공사 단기노무원 채용",
+    "id": 308228,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 지방수도처 단기계약근로자(사무관리_서무보조) 채용 공고",
     "startDate": "2026-12-21",
-    "deadline": "2026-12-23",
+    "deadline": "2027-01-04",
     "hireTypes": [
       "비정규직"
     ],
-    "url": "https://www.kps.co.kr",
+    "url": "https://k-water.recruiter.co.kr",
     "education": [
       "학력무관"
     ],
-    "positions": [
-      "기계보조",
-      "전기보조"
-    ],
     "fields": [
-      "기계",
-      "전기·전자"
+      "사무"
     ]
   },
   {
@@ -187,6 +714,23 @@
     ]
   },
   {
+    "id": 308223,
+    "organization": "한전KPS(주)",
+    "title": "한전KPS(주)하동사업처 단기노무원 모집(5호기 안전 1차)",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kps.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
     "id": 308221,
     "organization": "한전KPS(주)",
     "title": "한전KPS(주)하동사업처 단기노무원 모집(5호기 기계 1차)",
@@ -205,6 +749,40 @@
     ],
     "fields": [
       "기계"
+    ]
+  },
+  {
+    "id": 308220,
+    "organization": "한국승강기안전공단",
+    "title": "한국승강기안전공단 2026년 기간제근로자(대체인력,환경미화)채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://home.koelsa.or.kr/portal/bbs/list.do?ptIdx=158&mId=0404020000&token=1739233621792",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308215,
+    "organization": "한국보건의료인국가시험원",
+    "title": "2026년도 제7차 한국보건의료인국가시험원 대체인력(기간제직원) 채용 공고 (인재채움뱅크)",
+    "startDate": "2026-12-22",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=4047&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&etc1=&page=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -249,6 +827,176 @@
     ]
   },
   {
+    "id": 308189,
+    "organization": "주택관리공단(주)",
+    "title": "육아휴직 대체직 채용공고(주택관리공단 대전충남지사)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308188,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 대산산업용수관리단 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308185,
+    "organization": "한국산업안전보건공단",
+    "title": "[건설업] '27년도 안전한 일터 지킴이 채용공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kosha.or.kr/notification/notice/contruction?bbsId=B2025021400001&pstNo=20261119160621USYD74",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308184,
+    "organization": "한국산업안전보건공단",
+    "title": "[조선업] '27년도 안전한 일터 지킴이 채용공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kosha.or.kr/notification/notice/contruction?bbsId=B2025021400001&pstNo=20261119160621USYD74",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308183,
+    "organization": "산업연구원",
+    "title": "2026년 제17차 위촉직원 채용공고(휴직대체)",
+    "startDate": "2026-12-18",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kiet.re.kr/communicate/ntcHireView?ntc_no=10764&skey=&sval=&pg=1&pp=10",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308182,
+    "organization": "한국어촌어항공단",
+    "title": "2026년 한국어촌어항공단 기간제계약직(사무지원(장애)) 제한경쟁 공개채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.fipa.or.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308176,
+    "organization": "한국산업안전보건공단",
+    "title": "[제조업] '27년도 안전한 일터 지킴이 채용공고",
+    "startDate": "2026-12-18",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kosha.or.kr/notification/notice/contruction?bbsId=B2025021400001&pstNo=20261119160621USYD74",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308174,
+    "organization": "기초과학연구원",
+    "title": "2026-10회 광과학연구클러스터(양자변환 연구단) 연구직 채용 공고",
+    "startDate": "2026-12-21",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308172,
+    "organization": "한국환경보전원",
+    "title": "한국환경보전원 녹색환경총괄처 기간제 직원 채용 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.keci.or.kr/common/bbs/selectBbs.do?bbs_code=A1003&bbs_seq=8869&sch_sort_col=&sch_sort=&sch_type=&row_per_page=&sch_text=&currentPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308171,
+    "organization": "한국전기안전공사",
+    "title": "2026년 육아휴직대체인력 채용(경기중부지사 경영관리)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kesco.or.kr/recruit/main.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
     "id": 308170,
     "organization": "대한석탄공사",
     "title": "2026년 한시적계약직 특별채용 공고(팀원급)",
@@ -271,7 +1019,43 @@
     "fields": [
       "전기·전자",
       "건설",
-      "전산·IT"
+      "전산·IT",
+      "사무",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308160,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 천안권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308159,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 금산권지사 금산수도센터 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -296,6 +1080,40 @@
     ]
   },
   {
+    "id": 308152,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 아산권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308151,
+    "organization": "한국수자원공사",
+    "title": "[한국수자원공사] 보령권지사 장항물재생센터 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://k-water.recruiter.co.kr/",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
     "id": 308150,
     "organization": "한국수자원공사",
     "title": "[한국수자원공사] 보령권지사 장항물재생센터 단기계약근로자(수탁운영_하수도 시설운영 지원) 채용 공고(휴직 대체인력)",
@@ -312,7 +1130,95 @@
       "단기계약근로자(보령권지사_장항물재생센터)"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308148,
+    "organization": "국립공원공단",
+    "title": "[내장산] 2027년 내장산국립공원 국립공원지킴이 모집 공고",
+    "startDate": "2026-12-17",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020166",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308141,
+    "organization": "기초과학연구원",
+    "title": "제2026-9회 기초과학연구원 원자제어 저차원 전자계 연구단 박사후연구원 채용 공고",
+    "startDate": "2026-12-18",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308140,
+    "organization": "한국해양수산개발원",
+    "title": "2027년 한국해양수산개발원 제1차 무기계약직 공무직(안전관리자) 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2027-01-25",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://kmi.recruiter.co.kr/career/jobs/137667",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308133,
+    "organization": "기초과학연구원",
+    "title": "제2027-1회 기초과학연구원 별정직 장애인 제한경쟁 채용",
+    "startDate": "2026-12-17",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.recruiter.co.kr/career/job",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308129,
+    "organization": "기초과학연구원",
+    "title": "2026-9회 광과학연구클러스터 연구직 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
@@ -334,7 +1240,8 @@
       "환경, 화공, 화학"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "환경·안전"
     ]
   },
   {
@@ -393,23 +1300,129 @@
     ]
   },
   {
-    "id": 308111,
-    "organization": "학교법인한국폴리텍",
-    "title": "한국폴리텍대학 반도체융합캠퍼스 [대학운영직_냉난방원] 공개 채용(2차) 공고",
+    "id": 308119,
+    "organization": "KDI국제정책대학원",
+    "title": "[KDI국제정책대학원] 2027년 제1차 위촉·조교직 채용 공고",
     "startDate": "2026-12-16",
-    "deadline": "2026-12-23",
+    "deadline": "2026-12-31",
     "hireTypes": [
-      "무기계약직"
+      "비정규직"
     ],
-    "url": "https://www.kopo.ac.kr/semi/board.do?menu=3303&mode=view&post=793259",
+    "url": "https://kdischool.recruiter.co.kr",
     "education": [
       "학력무관"
     ],
-    "positions": [
-      "대학운영직(냉난방원)"
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308114,
+    "organization": "한국서부발전(주)",
+    "title": "한국서부발전(주) 서인천발전본부 수처리운전원(기간제근로자) 모집공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://recruit.incruit.com/iwest2",
+    "education": [
+      "학력무관"
     ],
     "fields": [
-      "기계"
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308113,
+    "organization": "한국과학기술기획평가원",
+    "title": "재정투자분석본부 연구개발평가센터 육아휴직 대체인력 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kistep.re.kr/board.es?mid=a10405020000&bid=0026&list_no=94959&act=view",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308103,
+    "organization": "세종학당재단",
+    "title": "2027년 상반기 세종학당 국외 파견 한국어 교원 채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.ksif.or.kr",
+    "education": [
+      "중졸이하",
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308098,
+    "organization": "한국과학기술기획평가원",
+    "title": "한국과학기술기획평가원 글로벌기술전략본부 기술예측센터 육아휴직 대체인력 채용 공고",
+    "startDate": "2026-12-16",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kistep.re.kr/board.es?mid=a10405020000&bid=0026&list_no=94955&act=view",
+    "education": [
+      "대졸(4년)"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308096,
+    "organization": "예술의전당",
+    "title": "2026년도 5차 예술의전당 직원 블라인드 채용",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://sac.hrdms.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무",
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308085,
+    "organization": "기초과학연구원",
+    "title": "제2026-8회 기초과학연구원 별정직 채용",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.recruiter.co.kr/career/job",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무",
+      "환경·안전"
     ]
   },
   {
@@ -430,7 +1443,81 @@
       "사무직원"
     ],
     "fields": [
-      "화학"
+      "화학",
+      "사무"
+    ]
+  },
+  {
+    "id": 308072,
+    "organization": "한국임업진흥원",
+    "title": "2027년도 한국임업진흥원 인재채용(기간제 1차) 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kofpi.or.kr/notice/notice_04view.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308070,
+    "organization": "한국개발연구원",
+    "title": "2026년 4분기 3차 한국개발연구원(KDI) 위촉직원 채용 공고(연구직 및 전문직)",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kdi.re.kr/share/recruitView?rec_no=313&pg=1&rec_type=",
+    "education": [
+      "대졸(4년)",
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308061,
+    "organization": "선박해양플랜트연구소",
+    "title": "육아휴직 대체인력(계약직연구·행정원) 공개채용",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kriso.recruiter.co.kr/",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "사무",
+      "연구"
+    ]
+  },
+  {
+    "id": 308060,
+    "organization": "선박해양플랜트연구소",
+    "title": "2026년 하반기 비정규직(연수연구원, 계약직연구원) 공개채용",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kriso.recruiter.co.kr/",
+    "education": [
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
@@ -459,7 +1546,8 @@
       "(공개경쟁) 기간제근로자(행정사무)"
     ],
     "fields": [
-      "기계"
+      "기계",
+      "사무"
     ]
   },
   {
@@ -539,12 +1627,29 @@
     "education": [
       "학력무관"
     ],
+    "positions": [
+      "KDN 조공"
+    ],
     "fields": [
       "전기·전자",
       "전산·IT"
+    ]
+  },
+  {
+    "id": 308039,
+    "organization": "한국보건의료인국가시험원",
+    "title": "2026년도 제6차 한국보건의료인국가시험원 대체인력(기간제직원) 채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
     ],
-    "positions": [
-      "KDN 조공"
+    "url": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=4042&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&etc1=",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
@@ -560,11 +1665,115 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "기계"
-    ],
     "positions": [
       "제지생산담당"
+    ],
+    "fields": [
+      "기계"
+    ]
+  },
+  {
+    "id": 308028,
+    "organization": "한국보건사회연구원",
+    "title": "한국보건사회연구원 계약직 채용 공고(건강보장정책연구실 및 보건의료정책연구실)",
+    "startDate": "2026-12-11",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kihasa.recruiter.co.kr",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308025,
+    "organization": "한국환경공단",
+    "title": "한국환경공단 수도권서부환경본부 자원순환지원부 기간제근로자(촉탁라급) 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2026-12-29",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.keco.or.kr/web/lay1/bbs/S1T1205C1207/A/22/view.do?article_seq=101114&cpage=1&rows=10&condition=&keyword=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308022,
+    "organization": "건축공간연구원",
+    "title": "건축공간연구원 위촉직 모집",
+    "startDate": "2026-12-11",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://recruit.auri.re.kr",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308019,
+    "organization": "한국환경연구원",
+    "title": "[한국환경연구원] 임시직(환경사회 정책연구) 채용공고(1211)",
+    "startDate": "2026-12-11",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://kei.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=275127",
+    "education": [
+      "석사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308011,
+    "organization": "한국환경공단",
+    "title": "한국환경공단(본사) 적정처리관리부 기간제근로자 채용공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.keco.or.kr/web/lay1/bbs/S1T1205C1207/A/22/view.do?article_seq=101101&cpage=1&rows=10&condition=&keyword=",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 308009,
+    "organization": "한국장애인개발원",
+    "title": "[제2026-125호] 2026년 제10차 강원특별자치도장애아동·발달장애인지원센터 기간제 계약직 채용 공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://koddicpdd.fairyhr.com",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -580,9 +1789,6 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "건설"
-    ],
     "positions": [
       "(연번1) 전세사기 피해자 지원 업무보조",
       "(연번2) 공사관리관 보조(건축)",
@@ -592,6 +1798,10 @@
       "(연번6) 공사관리관 보조(건축)",
       "(연번7) 대체채용(사업관리)",
       "(연번8) 대체채용(사업관리)"
+    ],
+    "fields": [
+      "건설",
+      "사무"
     ]
   },
   {
@@ -607,11 +1817,52 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전산·IT"
-    ],
     "positions": [
       "조공"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 308003,
+    "organization": "대한적십자사",
+    "title": "혈장분획센터 비정규직(육아휴직대체 / 연구원) 채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.redcross.or.kr/redrecruit/",
+    "education": [
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 308002,
+    "organization": "대한적십자사",
+    "title": "혈장분획센터 육아휴직대체 사무보조원 채용 공고",
+    "startDate": "2026-12-15",
+    "deadline": "2026-12-30",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.redcross.or.kr/redrecruit",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -627,9 +1878,6 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전산·IT"
-    ],
     "positions": [
       "OPGW 전공",
       "OPGW 조공",
@@ -637,6 +1885,60 @@
       "OPGW 접속조공",
       "OPGW 비행장치조종원",
       "OPGW 영상촬영조종원"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 307997,
+    "organization": "국립공원공단",
+    "title": "[서부지역본부] 국립공원공단 서부권역 내 공무직(환경관리_청사미화) 직원 채용",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020150",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 307996,
+    "organization": "국립공원공단",
+    "title": "[동부지역본부] 동부지역본부 4분기 권역 내 [경주, 가야산, 금정산] 공무직 직원 채용",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020152",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ]
+  },
+  {
+    "id": 307995,
+    "organization": "태권도진흥재단",
+    "title": "2027년 1차 기간제근로자 (사업지원, 육아휴직 대체) 직원 채용공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.tpf.or.kr/tpf/contents/recruitment.do?&schM=view&page=1&viewCount=10&id=7264&schBdcode=&schGroupCode=",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -652,11 +1954,11 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전산·IT"
-    ],
     "positions": [
       "KDN조공"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -672,13 +1974,49 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전산·IT"
-    ],
     "positions": [
       "KDN조공",
       "현장보조원",
       "업무보조원"
+    ],
+    "fields": [
+      "전산·IT"
+    ]
+  },
+  {
+    "id": 307967,
+    "organization": "한국토지주택공사",
+    "title": "한국토지주택공사 부산울산지역본부 주거복지 법률조직 변호사(기간제근로자) 채용공고",
+    "startDate": "2026-12-10",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036&act=view&list_no=735568&tag=&nPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 307963,
+    "organization": "과학기술정책연구원",
+    "title": "과학기술정책연구원 5차 전문연구직/행정직(계약직)(재공고) 채용",
+    "startDate": "2026-12-09",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://stepi.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274900",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
@@ -694,10 +2032,10 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
+    "positions": [
       "기계"
     ],
-    "positions": [
+    "fields": [
       "기계"
     ]
   },
@@ -714,11 +2052,31 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "건설"
-    ],
     "positions": [
       "공사관리관 보조"
+    ],
+    "fields": [
+      "건설",
+      "사무"
+    ]
+  },
+  {
+    "id": 307952,
+    "organization": "기초과학연구원",
+    "title": "2026-13회 생명과학 연구클러스터 연구직 채용 공고",
+    "startDate": "2026-12-09",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
@@ -738,59 +2096,134 @@
       "석사",
       "박사"
     ],
-    "fields": [
-      "건설"
-    ],
     "positions": [
       "시화시설현대화(촉탁나급_기계)",
       "시화시설현대화(촉탁나급_전기)",
       "시화시설현대화(촉탁나급_건축)"
+    ],
+    "fields": [
+      "건설",
+      "환경·안전"
     ]
   },
   {
-    "id": 307935,
-    "organization": "정보통신산업진흥원",
-    "title": "2026년 공무정규직(운영지원) 직원 채용 공고",
-    "startDate": "2026-12-08",
-    "deadline": "2026-12-23",
+    "id": 307864,
+    "organization": "기초과학연구원",
+    "title": "제2026-1회 고심도 파동 이미징 연구단 연구직군 및 박사후연구원 채용 공고",
+    "startDate": "2026-12-10",
+    "deadline": "2027-01-04",
     "hireTypes": [
-      "무기계약직"
+      "비정규직"
     ],
-    "url": "https://recruit.incruit.com/nipa/",
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 307657,
+    "organization": "기초과학연구원",
+    "title": "2026-3회 기하학 수리물리 연구단 박사후연구원 채용 공고",
+    "startDate": "2026-12-11",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 307540,
+    "organization": "한국도로공사",
+    "title": "한국도로공사 보은지사 기간제근로자(상황관리원) 채용공고",
+    "startDate": "2026-11-27",
+    "deadline": "2027-03-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.ex.co.kr",
     "education": [
       "학력무관"
     ],
     "fields": [
-      "기계",
-      "전기·전자",
-      "건설"
-    ],
-    "positions": [
-      "공무직_운영지원(전체시설총괄)",
-      "공무직_운영지원(운전)"
+      "환경·안전"
     ]
   },
   {
-    "id": 307697,
-    "organization": "한국전력국제원자력대학원대학교",
-    "title": "[한국전력국제원자력대학원대학교] 공무직원(시설관리원, 운전원) 채용",
-    "startDate": "2026-12-02",
-    "deadline": "2026-12-23",
+    "id": 306890,
+    "organization": "기초과학연구원",
+    "title": "2026-4 Recruitment Announcement for Senior Researcher Positions at the CTPU-CGA",
+    "startDate": "2026-11-16",
+    "deadline": "2026-12-27",
     "hireTypes": [
-      "무기계약직"
+      "비정규직"
     ],
-    "url": "https://www.kings.ac.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000245&nttId=5373",
+    "url": "https://ibs.re.kr/prog/recruit/eng/sub04_01/list.do",
     "education": [
-      "학력무관"
+      "학력무관",
+      "박사"
     ],
     "fields": [
-      "전기·전자",
-      "건설"
+      "연구"
+    ]
+  },
+  {
+    "id": 306766,
+    "organization": "기초과학연구원",
+    "title": "제2026-2회 복소기하학 연구단 연구직 채용 공고",
+    "startDate": "2026-11-18",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
     ],
-    "positions": [
-      "시설관리원(건축,영선)",
-      "시설관리원(전기)",
-      "운전원"
+    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 300963,
+    "organization": "부산대학교병원",
+    "title": "의생명융합연구원 연구교수(의료정보관리 분야) 공개채용 모집 공고",
+    "startDate": "2026-05-27",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://pnuyh.recruiter.co.kr/career/jobs/113849",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ]
+  },
+  {
+    "id": 300443,
+    "organization": "부산대학교병원",
+    "title": "의생명융합연구원 연구교수(의료정보관리, 첨단재생의료연구 분야) 공개채용 모집 공고",
+    "startDate": "2026-03-03",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://pnuyh.recruiter.co.kr/career/jobs/100728",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
     ]
   }
 ]
