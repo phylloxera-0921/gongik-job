@@ -1,0 +1,92 @@
+name: 지난 공고 작업 (한 번)
+
+# 직접 실행하지 않아요. "지난 공고 채우기"와 "지난 공고 채용분야 채우기"가 컴퓨터를 바꿔 가며 불러 써요
+on:
+  workflow_call:
+    inputs:
+      script:
+        description: 실행할 파이썬 파일
+        type: string
+        required: true
+      progress:
+        description: 진행 기록 파일. 이 파일이 없으면 저장할 것이 없어요
+        type: string
+        required: true
+      files:
+        description: 저장할 파일들 (띄어쓰기로 구분)
+        type: string
+        required: true
+      message:
+        description: 저장할 때 남길 설명
+        type: string
+        required: true
+      can-move:
+        description: API에 접속되지 않으면 다음 컴퓨터로 넘길지
+        type: boolean
+        required: true
+    secrets:
+      DATA_API_KEY:
+        required: true
+    outputs:
+      move:
+        description: 접속되지 않아서 다음 컴퓨터가 필요하면 true
+        value: ${{ jobs.fill.outputs.move }}
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      move: ${{ steps.check.outputs.move }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      # 종료 코드 75는 이 컴퓨터에서 API에 접속되지 않는다는 뜻이에요
+      - name: API에 접속되는지 확인하기
+        id: check
+        if: inputs.can-move
+        run: |
+          code=0
+          python3 scripts/check_connection.py || code=$?
+          if [ "$code" = 75 ]; then
+            echo "move=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          exit "$code"
+
+      - name: 지난 공고 작업하기
+        if: steps.check.outputs.move != 'true'
+        timeout-minutes: 100
+        env:
+          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+          SCRIPT: ${{ inputs.script }}
+        run: python3 "$SCRIPT"
+
+      # 중간에 실패해도 끝낸 곳까지는 저장해요
+      - name: 저장하고 웹사이트에 반영하기
+        if: ${{ !cancelled() && steps.check.outputs.move != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROGRESS: ${{ inputs.progress }}
+          FILES: ${{ inputs.files }}
+          MESSAGE: ${{ inputs.message }}
+        run: |
+          if [ ! -f "$PROGRESS" ]; then
+            echo "저장할 것이 없어요."
+            exit 0
+          fi
+          rm -f data/*.tmp # 저장하다 멈춘 임시 파일
+          git add $FILES
+          if git diff --cached --quiet; then
+            echo "바뀐 것이 없어요."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$MESSAGE"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
+            || echo "::warning::기록은 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."

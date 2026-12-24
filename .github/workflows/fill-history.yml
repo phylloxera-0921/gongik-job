@@ -12,40 +12,80 @@ permissions:
 concurrency:
   group: fetch-jobs
 
+# 접속되지 않는 컴퓨터가 걸리면 새 컴퓨터로 옮겨요. 마지막 컴퓨터는 확인 없이 그냥 해 봐요
 jobs:
-  fill:
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
+  computer-1:
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_history.py
+      progress: data/history-progress.json
+      files: data/history.json data/history-progress.json
+      message: Add past job postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      - name: 나눠 받아서 빠진 공고 더하고 검증하기
-        timeout-minutes: 100
-        env:
-          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
-        run: python3 scripts/fill_history.py
+  computer-2:
+    needs: computer-1
+    if: needs.computer-1.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_history.py
+      progress: data/history-progress.json
+      files: data/history.json data/history-progress.json
+      message: Add past job postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      # 중간에 실패해도 끝낸 쪽까지는 저장해요
-      - name: 저장하고 웹사이트에 반영하기
-        if: ${{ !cancelled() }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ ! -f data/history-progress.json ]; then
-            echo "저장할 것이 없어요."
-            exit 0
-          fi
-          git add data/history.json data/history-progress.json
-          if git diff --cached --quiet; then
-            echo "바뀐 것이 없어요."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add past job postings"
-          git pull --rebase origin main
-          git push origin HEAD:main
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
-            || echo "::warning::기록은 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."
+  computer-3:
+    needs: computer-2
+    if: needs.computer-2.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_history.py
+      progress: data/history-progress.json
+      files: data/history.json data/history-progress.json
+      message: Add past job postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-4:
+    needs: computer-3
+    if: needs.computer-3.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_history.py
+      progress: data/history-progress.json
+      files: data/history.json data/history-progress.json
+      message: Add past job postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-5:
+    needs: computer-4
+    if: needs.computer-4.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_history.py
+      progress: data/history-progress.json
+      files: data/history.json data/history-progress.json
+      message: Add past job postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-6:
+    needs: computer-5
+    if: needs.computer-5.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_history.py
+      progress: data/history-progress.json
+      files: data/history.json data/history-progress.json
+      message: Add past job postings
+      can-move: false
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
