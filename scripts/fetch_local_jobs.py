@@ -1,8 +1,8 @@
 """지방공기업 공고를 받아 신입이 지원할 수 있는 정규직·무기계약직·인턴·계약직 공고를 저장한다. (제주 제외)
 
 - fetch_jobs.py가 중앙 공고를 저장한 다음에 실행한다. 실패해도 중앙 공고 파일은 건드리지 않는다.
-- data/local-jobs.json: 지금 올라와 있는 공고 중 기계직이거나, 기계직인지 확인이 필요한 공고.
-  기간제·계약직은 기계직이 확실한 것만 넣는다
+- data/local-jobs.json: 지금 올라와 있는 공고 중 화면의 분야에 맞거나, 맞는지 확인이 필요한 공고.
+  기간제·계약직은 분야가 확실한 것만 넣는다
 - data/local-history.json: 조건에 맞는 공고를 분야와 상관없이 계속 쌓은 기록. 마감돼도 지우지 않는다
 - data/local-status.json: 모든 지역을 빠짐없이 확인한 마지막 시각
 """
@@ -77,6 +77,54 @@ OTHER_JOB = re.compile(
     r"행정|사무|회계|재무|경영|기획|홍보|마케팅|감사|전산|정보|투자|금융|보증|이사|임원|대표|원장|실장|처장|팀장|"
     r"본부장|센터장|전문위원|변호사|노무|원무|역무|매표|건축|토목|전기|조경|소방|통신|환경|관광|수의|청소년|디자인|사장|계획\s*수립|사감|무용|회원관리"
 )
+
+# 기계 말고 다른 분야를 가르는 규칙. recruit: 직무 분야 칸, text: 제목·직급·업무 내용, license: 자격증 칸
+OTHER_FIELDS = {
+    "전기·전자": {
+        "recruit": re.compile("전기|전자"),
+        "text": re.compile(r"전기(?!차|자동차|요금)|전자(?!책|도서|결재|우편|정부|문서|입찰|상거래|제품)"),
+        "license": re.compile(r"전기(?!차|자동차)|전자"),
+    },
+    "화학": {
+        "recruit": re.compile("화학"),
+        "text": re.compile("화학|화공"),
+        "license": re.compile("화학|화공|위험물"),
+    },
+    "건설": {
+        "recruit": re.compile("건설"),
+        "text": re.compile("건축|토목|건설(?!기계)"),
+        "license": re.compile("건축|토목|건설(?!기계)"),
+    },
+    "전산·IT": {
+        "recruit": re.compile("정보통신"),
+        "text": re.compile(r"전산|정보통신|정보보안|정보처리|(?<!개인)정보보호|빅데이터|데이터베이스|소프트웨어|(?<![A-Za-z])(?:ICT|IT)(?![A-Za-z])"),
+        "license": re.compile("전산|정보통신|정보보안|정보처리"),
+    },
+    "사무": {
+        "recruit": re.compile("사무"),
+        "text": re.compile(r"사무(?!소|국|처|실|관|총장)|행정(?!복지|구역|심판|과\s)|회계|경영지원|총무|인사(?=\s*(?:[,·ㆍ/]|관리|업무|담당|노무))"),
+    },
+    "환경·안전": {
+        "recruit": re.compile("환경"),
+        "text": re.compile(r"환경\s*(?:기사|직|관리|공학|분야|보전|기술)|대기환경|수질|폐수|하수|폐기물|소각|에너지|산업안전|소방안전|안전\s*관리(?!요원|비)|보건관리자"),
+        "license": re.compile("환경|수질|폐기물|에너지관리|산업안전|소방안전"),
+    },
+    "연구": {
+        "recruit": re.compile("연구"),
+        # 기관 이름의 "연구원"과 헷갈리지 않게, 앞에 다른 글자가 붙지 않은 것만
+        "text": re.compile(r"연구직|연구위원|연구사|연구보조|(?<![가-힣])(?:선임|책임|전문|위촉|초빙|전임)?연구원(?=\s*(?:채용|모집|공개|[(),·\d])|$)"),
+    },
+}
+# 시설·설비 일은 이 분야일 수도 있다
+FACILITY_FIELDS = {"전기·전자", "건설"}
+# OTHER_JOB에 없지만 어떤 일인지 분명한 말
+CLEAR_JOB = re.compile(r"보안요원|안전요원|간병|세탁|주방|배식|급식|바리스타|매점|안내원|계산원|검침|시설경비|보건직")
+OTHER_LICENSE = re.compile("간호|조리|의사|사회복지사|보육|상담사|지도사|치료사")
+# 직책이나 사무 일을 가리키는 말이라서, 다른 일을 뽑는다는 근거가 되지 않는다
+NOT_OTHER = re.compile("실장|처장|팀장|본부장|센터장")
+OFFICE_WORDS = re.compile("경영|경제|기획|재무|홍보|감사|노무")
+# 사장이나 임원을 뽑는 공고
+EXECUTIVE = re.compile(r"임원|사장|대표이사|상임이사|이사장")
 ORGANIZATION = re.compile(
     r"[가-힣A-Za-z·]*(?:공단|공사|재단|진흥원|연구원|의료원|기술원|병원|테크노파크|사회서비스원|수련원|지원센터)(?=[^가-힣]|$)"
 )
@@ -204,8 +252,14 @@ def is_contract(job):
 
 
 def is_shown(job):
-    """화면에 보여줄 공고인지. 기간제·계약직은 기계직이 확실한 것만"""
+    """기계 화면에 보여줄 공고인지. 기간제·계약직은 기계직이 확실한 것만"""
     return job["mechanical"] == "yes" or job["mechanical"] == "check" and not is_contract(job)
+
+
+def is_saved(job):
+    """화면의 분야 중 하나에라도 보여줄 공고인지. 기간제·계약직은 분야가 확실한 것만"""
+    judged = job["fields"].values()
+    return "yes" in judged or bool(judged) and not is_contract(job)
 
 
 def contract_period(row):
@@ -271,6 +325,86 @@ def judge(row):
     return "check", f"제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: {clean(recruit) or '비어 있음'})"
 
 
+def judge_fields(row):
+    """화면의 분야마다 {분야: (판단, 이유)}를 돌려준다. 다른 분야인 것은 넣지 않는다."""
+    judged = {}
+    mechanical = judge(row)
+    if mechanical[0] != "no":
+        judged["기계"] = mechanical
+
+    title = value(row, "ENT_TITLE")
+    if EXECUTIVE.search(title) and "직원" not in title:
+        return judged
+    name = re.sub(r"재단법인|주식회사|\((재|주)\)|㈜", "", value(row, "ENT_NAME")).strip()
+    raw = [text.replace(name, " ") if name else text for text in (title, value(row, "POSITION"), value(row, "DUTY_DETAIL"))]
+    recruit = value(row, "ENT_RECRUIT")
+    licenses = " / ".join(filter(None, (value(row, f"ENT_LICENSE{number}") for number in range(1, 5))))
+
+    def texts_for(field):
+        """(제목과 직급, 업무 내용)에서 이 분야와 헷갈리는 말을 지운다."""
+        if field == "연구":
+            texts = raw
+        else:
+            # "연구직(행정,경제)"의 행정은 행정직이 아니라 연구 주제다
+            texts = [ORGANIZATION.sub(" ", re.sub(r"연구직\s*\([^)]*\)", "연구직", text)) for text in raw]
+        return " / ".join(texts[:2]), texts[2]
+
+    named = {}
+    for field, rule in OTHER_FIELDS.items():
+        found = rule["text"].search(texts_for(field)[0])
+        if found:
+            named[field] = found
+    # 제목이나 직급에 분야가 적혀 있으면, 적혀 있지 않은 분야는 다른 분야로 본다
+    clear = bool(named) or mechanical[0] == "yes"
+
+    for field, rule in OTHER_FIELDS.items():
+        head, duty = texts_for(field)
+        # 이 분야의 말을 지우고도 다른 일을 가리키는 말이 남아 있는지
+        rest, rest_duty = (NOT_OTHER.sub(" ", rule["text"].sub(" ", text)) for text in (head, duty))
+        if field == "사무":
+            rest, rest_duty = OFFICE_WORDS.sub(" ", rest), OFFICE_WORDS.sub(" ", rest_duty)
+        other = OTHER_JOB.search(rest) or CLEAR_JOB.search(rest)
+        other_duty = OTHER_JOB.search(rest_duty) or CLEAR_JOB.search(rest_duty)
+        certificate = rule["license"].search(licenses) if "license" in rule else None
+        if field in named:
+            judged[field] = "yes", f"제목·직급: {around(rule['text'], head)}"
+        elif rule["recruit"].search(recruit):
+            sure = not other and not RELATED.search(rest) and not clear
+            judged[field] = "yes" if sure else "check", f"직무 분야: {clean(recruit)}" + ("" if sure else " (제목은 다른 일일 수 있음)")
+        elif rule["text"].search(duty):
+            sure = not other and not other_duty and not clear
+            judged[field] = "yes" if sure else "check", f"업무 내용: {around(rule['text'], duty)}"
+        elif certificate:
+            others = [rule2["license"] for name2, rule2 in OTHER_FIELDS.items() if name2 != field and "license" in rule2]
+            mixed = re.search("한정|또는", licenses) or any(pattern.search(licenses) for pattern in [*others, MECHANICAL])
+            sure = not mixed and not other and not RELATED.search(head)
+            judged[field] = "yes" if sure else "check", f"자격증: {around(rule['license'], licenses)}" + ("" if sure else " (다른 분야도 가능)")
+        elif clear or other or other_duty or OTHER_LICENSE.search(licenses):
+            continue
+        elif RELATED.search(" / ".join([head, duty, licenses])):
+            if field in FACILITY_FIELDS:
+                judged[field] = "check", "시설·설비 관련 일"
+        else:
+            judged[field] = "check", "제목과 업무 내용으로 분야를 알 수 없음"
+    return judged
+
+
+def saved_row(job):
+    """저장해 둔 공고를 judge_fields가 읽는 모양으로 되돌린다."""
+    return {
+        "ENT_NAME": job["organization"], "ENT_TITLE": job["title"], "ENT_RECRUIT": job["recruit"],
+        "POSITION": job["position"], "DUTY_DETAIL": job["duty"],
+        **{f"ENT_LICENSE{number}": text for number, text in enumerate(job["licenses"], 1)},
+    }
+
+
+def with_fields(job):
+    """분야를 나누기 전에 저장한 공고에 분야를 더한다."""
+    if "fields" in job:
+        return job
+    return {**job, "fields": {field: judged for field, (judged, _) in judge_fields(saved_row(job)).items()}}
+
+
 def make_job(row, today):
     """화면과 기록에 저장할 모양으로 바꾼다."""
     number = value(row, "NO")
@@ -286,6 +420,7 @@ def make_job(row, today):
     limited = value(row, "LOCAL_YN") == "Y"
     region = value(row, "SIDO_CD")
     judged, reason = judge(row)
+    fields = judge_fields(row)
     return {
         "id": int(number),
         "organization": value(row, "ENT_NAME"),
@@ -301,6 +436,8 @@ def make_job(row, today):
         "career": career(row),
         "mechanical": judged,
         "reason": reason,
+        # 화면의 분야마다 yes(확실) 또는 check(확인 필요). 다른 분야는 적지 않는다
+        "fields": {field: result for field, (result, _) in fields.items()},
         # 나중에 다른 분야도 가를 수 있게 원문을 남긴다
         "recruit": value(row, "ENT_RECRUIT"),
         "position": clean(value(row, "POSITION")),
@@ -369,6 +506,28 @@ def table(header, rows):
     return lines + ["| " + " | ".join(escape(str(cell)) for cell in row) + " |" for row in rows] + [""]
 
 
+def field_lines(jobs):
+    """분야마다 몇 개인지와, 분야가 맞는지 살펴볼 수 있게 이유를 보여준다. 기계는 아래에 따로 자세히 나온다"""
+    counts = []
+    sure = []
+    for field in ["기계", *OTHER_FIELDS]:
+        groups = [
+            [job for job in jobs if job["fields"].get(field) == result and is_contract(job) == contract]
+            for result, contract in (("yes", False), ("check", False), ("yes", True))
+        ]
+        counts.append([field, *map(len, groups)])
+        if field != "기계":
+            for job in groups[0] + groups[2]:
+                reason = judge_fields(saved_row(job)).get(field, ("", ""))[1]
+                sure.append([field, job["region"], clean(job["organization"]), clean(job["title"]), ", ".join(job["hireTypes"]), reason])
+    return [
+        "### 분야별 지방 공고", "",
+        *table(["분야", "확실함", "확인 필요", "계약직 (켜면 보임)"], counts),
+        "분야를 알 수 없는 공고는 여러 분야의 \"확인 필요\"에 함께 들어가요.", "",
+        *folded(f"기계 말고 다른 분야가 확실한 공고: {len(sure)}개", table(["분야", "지역", "기관", "제목", "고용형태", "이유"], sure)),
+    ]
+
+
 def folded(title, lines):
     """길어서 접어 두는 표"""
     return ["<details>", f"<summary>{title}</summary>", "", *lines, "</details>", ""]
@@ -380,6 +539,7 @@ def make_report(steps, jobs, dropped, counts, warnings, requests):
     lines += table(["조건", "공고 수"], steps)
     types = Counter(name for job in jobs for name in job["hireTypes"])
     lines += ["고용형태: " + (", ".join(f"{name} {count}개" for name, count in types.items()) or "없음"), ""]
+    lines += field_lines(jobs)
     for title, group in split(jobs):
         rows = table(["지역", "기관", "제목", "고용형태", "이유", "경력·계약 기간"], [
             (job["region"], clean(job["organization"]), clean(job["title"]), ", ".join(job["hireTypes"]), job["reason"],
@@ -420,8 +580,9 @@ def main():
         kept = [job for job in load(JOBS).values() if job["region"] in lost]
         if lost:
             warnings.append(f"조회하지 못한 지역({', '.join(lost)})은 전에 받은 공고 {len(kept)}개를 그대로 뒀어요.")
-        history = {**load(HISTORY), **{job["id"]: job for job in jobs}}
-        shown = {job["id"]: job for job in [*kept, *jobs] if is_shown(job)}
+        history = {number: with_fields(job) for number, job in load(HISTORY).items()}
+        history.update({job["id"]: job for job in jobs})
+        shown = {job["id"]: job for job in [*map(with_fields, kept), *jobs] if is_saved(job)}
 
         def newest(records):
             return sorted(records.values(), key=lambda job: job["id"], reverse=True)
