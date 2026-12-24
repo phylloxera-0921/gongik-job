@@ -14,41 +14,80 @@ permissions:
 concurrency:
   group: fetch-jobs
 
+# 접속되지 않는 컴퓨터가 걸리면 새 컴퓨터로 옮겨요. 마지막 컴퓨터는 확인 없이 그냥 해 봐요
 jobs:
-  fill-positions:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: main
+  computer-1:
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_positions.py
+      progress: data/positions-progress.json
+      files: data/history.json data/competition.json data/positions-progress.json
+      message: Fill positions of past postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      - name: 하루 300번 이하로 채용분야와 경쟁률 채우기
-        timeout-minutes: 50
-        env:
-          DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
-        run: python3 scripts/fill_positions.py
+  computer-2:
+    needs: computer-1
+    if: needs.computer-1.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_positions.py
+      progress: data/positions-progress.json
+      files: data/history.json data/competition.json data/positions-progress.json
+      message: Fill positions of past postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
 
-      # 중간에 실패해도 끝낸 공고까지는 저장해요
-      - name: 저장하고 웹사이트에 반영하기
-        if: ${{ !cancelled() }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ ! -f data/positions-progress.json ]; then
-            echo "저장할 것이 없어요."
-            exit 0
-          fi
-          rm -f data/*.tmp # 저장하다 멈춘 임시 파일
-          git add data/history.json data/competition.json data/positions-progress.json
-          if git diff --cached --quiet; then
-            echo "바뀐 것이 없어요."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Fill positions of past postings"
-          git pull --rebase origin main
-          git push origin HEAD:main
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent \
-            || echo "::warning::기록은 저장했지만 웹사이트 반영 요청이 실패했어요. 몇 분 뒤에도 그대로면 알려주세요."
+  computer-3:
+    needs: computer-2
+    if: needs.computer-2.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_positions.py
+      progress: data/positions-progress.json
+      files: data/history.json data/competition.json data/positions-progress.json
+      message: Fill positions of past postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-4:
+    needs: computer-3
+    if: needs.computer-3.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_positions.py
+      progress: data/positions-progress.json
+      files: data/history.json data/competition.json data/positions-progress.json
+      message: Fill positions of past postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-5:
+    needs: computer-4
+    if: needs.computer-4.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_positions.py
+      progress: data/positions-progress.json
+      files: data/history.json data/competition.json data/positions-progress.json
+      message: Fill positions of past postings
+      can-move: true
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
+
+  computer-6:
+    needs: computer-5
+    if: needs.computer-5.outputs.move == 'true'
+    uses: ./.github/workflows/fill-once.yml
+    with:
+      script: scripts/fill_positions.py
+      progress: data/positions-progress.json
+      files: data/history.json data/competition.json data/positions-progress.json
+      message: Fill positions of past postings
+      can-move: false
+    secrets:
+      DATA_API_KEY: ${{ secrets.DATA_API_KEY }}
