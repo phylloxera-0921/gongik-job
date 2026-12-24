@@ -1,5 +1,91 @@
 [
   {
+    "id": 82853,
+    "organization": "재단법인 원주의료기기산업진흥원",
+    "title": "2026년 제10회 신규직원 채용 재공고(마케팅)",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82853",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 0회 신규직원 채용 재공고(마케팅)",
+    "fields": {
+      "연구": "yes"
+    },
+    "recruit": "사업관리",
+    "position": "전임연구원",
+    "duty": "마케팅",
+    "licenses": []
+  },
+  {
+    "id": 82844,
+    "organization": "재단법인 경기도여성가족재단",
+    "title": "[제2026-15차] 경기도여성가족재단 직원 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82844",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "yes",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82843,
+    "organization": "재단법인 경기도여성가족재단",
+    "title": "[제2026-14차] 경기도여성가족재단 직원 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82843",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "yes",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
     "id": 82829,
     "organization": "경기도경제과학진흥원",
     "title": "(채용공고 2026-09호) 계약직 직원(일반직 5급 상당) 채용 공고",

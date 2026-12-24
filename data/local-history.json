@@ -1,5 +1,347 @@
 [
   {
+    "id": 82856,
+    "organization": "중구시설관리공단",
+    "title": "서울특별시 중구시설관리공단 중구육아종합지원센터 센터장 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82856",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 서울특별시 센터장 채용 공고",
+    "fields": {
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82855,
+    "organization": "중구시설관리공단",
+    "title": "서울특별시 중구시설관리공단 국공립어린이집 원장 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82855",
+    "region": "서울",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 울특별시 국공립어린이집 원장 채용 공고",
+    "fields": {},
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82854,
+    "organization": "양주도시공사",
+    "title": "2027년도 에코스포츠센터 시간제강사 채용공고",
+    "startDate": "2026-12-21",
+    "deadline": "2026-12-27",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82854",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 7년도 에코스포츠센터 시간제강사 채용공고",
+    "fields": {},
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "스포츠지도사 2급이상",
+      "수상안전요원 관련자격증",
+      "해당분야 관련 자격증"
+    ]
+  },
+  {
+    "id": 82853,
+    "organization": "재단법인 원주의료기기산업진흥원",
+    "title": "2026년 제10회 신규직원 채용 재공고(마케팅)",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82853",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 0회 신규직원 채용 재공고(마케팅)",
+    "fields": {
+      "연구": "yes"
+    },
+    "recruit": "사업관리",
+    "position": "전임연구원",
+    "duty": "마케팅",
+    "licenses": []
+  },
+  {
+    "id": 82852,
+    "organization": "화성도시공사",
+    "title": "2026년 제3회 화성남부국민체육센터 기간제근로자 채용 공고",
+    "startDate": "2026-12-22",
+    "deadline": "2026-12-28",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82852",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 026년 제3회 화성남부국민체육센터 기간제근로자 채용 공고",
+    "fields": {},
+    "recruit": "기타",
+    "position": "",
+    "duty": "발권, 요금결제, 민원응대 등",
+    "licenses": []
+  },
+  {
+    "id": 82851,
+    "organization": "재단법인 창원복지재단",
+    "title": "창원복지재단 [사무총장, 대체인력] 공개채용 공고",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82851",
+    "region": "경남",
+    "residence": "경상남도 창원시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: [사무총장, 대체인력] 공개채용",
+    "fields": {},
+    "recruit": "사회복지·종교",
+    "position": "사무총장, 사원",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82848,
+    "organization": "경상북도문화관광공사",
+    "title": "2027년 관광인프라팀 기간제근로자 면접전형 대상자 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2026-12-24",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82848",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 관광인프라팀 기간제근로자 면접전",
+    "fields": {},
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82845,
+    "organization": "문경관광공사",
+    "title": "2027년 문경관광공사 시니어근로자 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82845",
+    "region": "경북",
+    "residence": "경상북도 문경시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "기타",
+    "position": "",
+    "duty": "붙임문서 직무 설명자료 참조(기간)",
+    "licenses": []
+  },
+  {
+    "id": 82844,
+    "organization": "재단법인 경기도여성가족재단",
+    "title": "[제2026-15차] 경기도여성가족재단 직원 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82844",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "yes",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82843,
+    "organization": "재단법인 경기도여성가족재단",
+    "title": "[제2026-14차] 경기도여성가족재단 직원 채용 공고",
+    "startDate": "2026-12-14",
+    "deadline": "2027-01-03",
+    "hireTypes": [
+      "전문계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82843",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "yes",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82842,
+    "organization": "가평군시설관리공단",
+    "title": "2027년 가평군시설관리공단 체육시설(스포츠사업팀, 생활체육팀) 위촉강사 모집 재공고",
+    "startDate": "2026-12-25",
+    "deadline": "2027-01-04",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82842",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 체육시설(스포츠사업팀, 생활체육",
+    "fields": {},
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82839,
+    "organization": "웅상종합사회복지관",
+    "title": "웅상종합사회복지관 2027년 기간제근로자(영양사) 공개경쟁 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-07",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82839",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 2027년 기간제근로자(영양사) 공개경쟁 채용 공고",
+    "fields": {},
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "통합돌봄사업 업무 전반",
+    "licenses": [
+      "영양사 면허증 소지자"
+    ]
+  },
+  {
+    "id": 82838,
+    "organization": "문경관광공사",
+    "title": "2027년 문경관광공사 기간제근로자(1차) 채용 공고",
+    "startDate": "2026-12-24",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82838",
+    "region": "경북",
+    "residence": "경상북도 문경시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "기타",
+    "position": "",
+    "duty": "붙임문서 직무 설명자료 참조(기간)",
+    "licenses": []
+  },
+  {
     "id": 82837,
     "organization": "경기도의료원",
     "title": "경기도의료원 파주병원 가정전문간호사(정규직) 채용 공고",
