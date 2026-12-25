@@ -1,5 +1,56 @@
 [
   {
+    "id": 82861,
+    "organization": "(주)벡스코",
+    "title": "벡스코 2027년 1차 기간제계약직 채용 (전시회 행정 & 마케팅)",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82861",
+    "region": "부산",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 1차 기간제계약직 채용 (전시회 행정 & 마케팅)",
+    "fields": {
+      "사무": "yes"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82860,
+    "organization": "(주)벡스코",
+    "title": "벡스코 2027년 1차 기간제계약직 채용 (전기설비 유지관리 및 제3전시장 건립사업 지원 업무)",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82860",
+    "region": "부산",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목에 시설·설비 관련 말: 차 기간제계약직 채용 (전기설비 유지관리 및 제3전시장 건",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "yes"
+    },
+    "recruit": "전기·전자",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "전기 관련 산업기사 이상"
+    ]
+  },
+  {
     "id": 82859,
     "organization": "부산광역시기장군도시관리공단",
     "title": "기장군도시관리공단 2026년 제7회 기간제근로자 공개채용 재공고",
