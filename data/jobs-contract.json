@@ -1,5 +1,96 @@
 [
   {
+    "id": 308429,
+    "organization": "서울올림픽기념국민체육진흥공단",
+    "title": "한국스포츠과학원 분석연구원(가·나급) 채용 공고 - 2027년 국가대표 현장밀착형 스포츠과학지원사업",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.sports.re.kr/front/board/job/boardView.do?board_seq=115&pageNo=1&menu_seq=+997&con_seq=6895&keyKind3=&keyKind4=&keyKind5=&keyKind6=&keyKind7=&keyKind=TITLE&keyWord=",
+    "education": [
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "분석연구원(가)",
+      "분석연구원(나)"
+    ]
+  },
+  {
+    "id": 308425,
+    "organization": "한전KDN",
+    "title": "한전KDN(주) 보안관제 프로젝트 계약근로자 모집",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-15",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT"
+    ],
+    "positions": [
+      "정보보안"
+    ]
+  },
+  {
+    "id": 308420,
+    "organization": "KDI국제정책대학원",
+    "title": "[KDI국제정책대학원] 2026년 제7차 직원 채용 (행정직/교육행정)",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "무기계약직"
+    ],
+    "url": "https://kdischool.recruiter.co.kr/career/jobs/138569",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "행정직(교육행정)"
+    ]
+  },
+  {
+    "id": 308413,
+    "organization": "한국사학진흥재단",
+    "title": "한국사학진흥재단 2026년 4차 직원 채용 (기간계약직 및 무기계약직)",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "무기계약직",
+      "비정규직"
+    ],
+    "url": "https://kasfo.scout.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전산·IT",
+      "사무"
+    ],
+    "positions": [
+      "무기계약직 전산 4급(전산행정A)",
+      "무기계약직 행정 4급(회계)",
+      "기간계약직 행정 3급(컨설팅)",
+      "기간계약직 행정 5급(기록물)",
+      "기간계약직 행정 5급(일반행정)",
+      "기간계약직 행정 5급(재무회계)",
+      "기간계약직 행정 5급(전산행정B)"
+    ]
+  },
+  {
     "id": 308405,
     "organization": "한국주택금융공사",
     "title": "2027년도 계약직(육아휴직대체, 종합금융상담) 채용공고",
@@ -11,9 +102,6 @@
     "url": "https://corp.hf.go.kr/ko/sub01/KO1_0703_01S.do",
     "education": [
       "학력무관"
-    ],
-    "fields": [
-      "사무"
     ],
     "positions": [
       "육아휴직대체(경기동부지사)",
@@ -39,6 +127,9 @@
       "종합금융상담(충남지사)",
       "종합금융상담(전북지사)",
       "종합금융상담(서남권종합금융센터(서울근무팀))"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -54,12 +145,12 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전산·IT"
-    ],
     "positions": [
       "기간제(매체) 조사원_일반",
       "기간제(매체) 조사원_장애인제한"
+    ],
+    "fields": [
+      "전산·IT"
     ]
   },
   {
@@ -77,14 +168,14 @@
       "대졸(2~3년)",
       "대졸(4년)"
     ],
-    "fields": [
-      "전산·IT",
-      "사무"
-    ],
     "positions": [
       "기간제(행정) 을급_회계",
       "기간제(행정) 을급_매체점검",
       "기간제(행정) 병급_매체점검"
+    ],
+    "fields": [
+      "전산·IT",
+      "사무"
     ]
   },
   {
@@ -100,12 +191,12 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전기·전자"
-    ],
     "positions": [
       "부지정비보조",
       "순시점검정비보조"
+    ],
+    "fields": [
+      "전기·전자"
     ]
   },
   {
@@ -121,9 +212,6 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "사무"
-    ],
     "positions": [
       "사무원(공무직)_의정부지사",
       "보험가입조사원(공무직)_서울강남지사",
@@ -131,6 +219,9 @@
       "보험가입조사원(공무직)_남양주지사",
       "근로자정보입력원(공무직)_서울남부지사",
       "시설미화원(공무직)_서울남부지사"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -146,9 +237,6 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "사무"
-    ],
     "positions": [
       "연번1. 보상일반역",
       "연번2. 보상일반역",
@@ -158,6 +246,9 @@
       "연번6. 보상전문역",
       "연번7. 보상전문역",
       "연번8. 보상전문역"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -169,16 +260,16 @@
     "hireTypes": [
       "비정규직"
     ],
-    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036",
+    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036&act=view&list_no=735872&tag=&nPage=1",
     "education": [
       "학력무관"
-    ],
-    "fields": [
-      "사무"
     ],
     "positions": [
       "보상일반역",
       "보상전문역"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -194,14 +285,14 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "사무"
-    ],
     "positions": [
       "연번1.정비사업지원역",
       "연번2.정비사업지원역",
       "연번3.정비사업지원역",
       "연번4.정비사업지원역"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -217,14 +308,14 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "사무"
-    ],
     "positions": [
       "연번1. 보상일반역_서울서리풀사업단",
       "연번2. 보상일반역_보상팀",
       "연번3. 보상전문역_서울서리풀사업단",
       "연번4. 보상전문역_보상팀"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -239,14 +330,15 @@
     "url": "https://www.keco.or.kr/web/lay1/bbs/S1T1205C1207/A/22/view.do?article_seq=101235&cpage=1&rows=10&condition=&keyword=",
     "education": [
       "고졸",
+      "대졸(2~3년)",
       "대졸(4년)"
+    ],
+    "positions": [
+      "환경, 에너지, 화학/화공"
     ],
     "fields": [
       "화학",
       "환경·안전"
-    ],
-    "positions": [
-      "환경, 에너지, 화학/화공"
     ]
   },
   {
@@ -278,7 +370,7 @@
     "hireTypes": [
       "비정규직"
     ],
-    "url": "https://lh.or.kr/",
+    "url": "https://www.lh.or.kr/board.es?mid=a10602050000&bid=0036&act=view&list_no=735856&tag=&nPage=1",
     "education": [
       "학력무관"
     ],
