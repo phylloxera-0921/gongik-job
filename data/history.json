@@ -1,5 +1,51 @@
 [
   {
+    "id": 308402,
+    "organization": "국토연구원",
+    "title": "국토연구원 2026년 제2차 연구직(부연구위원) 공개채용 공고",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-29",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.krihs.re.kr/ext/rec/rec_5010.do?ANNC_NO=26122201&SUPT_FLD_CD=0&DEG=0",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "국토·지역계획 및 정책",
+      "산업입지·지역경제",
+      "균형성장",
+      "국·공유지 정책",
+      "도시정비 및 재생",
+      "도시계획 및 개발",
+      "국토정책 시뮬레이션 및 미래전망"
+    ]
+  },
+  {
+    "id": 308401,
+    "organization": "국토연구원",
+    "title": "2026년 3급행정원(일반행정) 공개채용",
+    "startDate": "2026-12-28",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://recruit.krihs.re.kr/ext/rec/rec_5010.do?ANNC_NO=26122401&SUPT_FLD_CD=0&DEG=0",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "일반행정"
+    ]
+  },
+  {
     "id": 308355,
     "organization": "주택관리공단(주)",
     "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
