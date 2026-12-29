@@ -1,5 +1,239 @@
 [
   {
+    "id": 82919,
+    "organization": "창원문화재단",
+    "title": "창원공예오픈스튜디오 기간제 근로자 추가 채용 공고",
+    "startDate": "2027-01-04",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82919",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 문화·예술·디자인·방송)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82918,
+    "organization": "포항시청소년재단",
+    "title": "(재)포항시청소년재단 청소년상담복지센터 기간제 근로자 채용 재공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82918",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: (재) 청소년상담복지센터 기간제 근로자",
+    "fields": {},
+    "recruit": "사회복지·종교",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82915,
+    "organization": "재단법인 남동문화재단",
+    "title": "(재)남동문화재단 2026년 제5회 기간제근로자 채용 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-10",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82915",
+    "region": "인천",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 생활문화센터 업무지원",
+    "fields": {},
+    "recruit": "문화·예술·디자인·방송",
+    "position": "기간제근로자(전일제 및 초단시간근로자)",
+    "duty": "생활문화센터 업무지원",
+    "licenses": []
+  },
+  {
+    "id": 82914,
+    "organization": "부산문화재단",
+    "title": "2027년도 기간제근로자 채용 공고",
+    "startDate": "2027-01-11",
+    "deadline": "2027-01-18",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82914",
+    "region": "부산",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "yes",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82912,
+    "organization": "창원레포츠파크",
+    "title": "2026년 창원레포츠파크 제7회 청년 체험형 인턴(안전관리원) 공개채용 재공고",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-09",
+    "hireTypes": [
+      "체험형 인턴"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82912",
+    "region": "경남",
+    "residence": "경상남도 창원시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 이용·숙박·여행·오락·스포츠)",
+    "fields": {
+      "기계": "check",
+      "환경·안전": "yes"
+    },
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82910,
+    "organization": "부산환경공단",
+    "title": "부산환경공단 위생사업소 기간제근로자(경비종사원) 채용공고",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82910",
+    "region": "부산",
+    "residence": "부산광역시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 위생사업소 기간제근로자(경비종사원) 채용공고",
+    "fields": {
+      "환경·안전": "check"
+    },
+    "recruit": "환경·에너지·안전",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82909,
+    "organization": "재단법인 안산시청소년재단",
+    "title": "[2027-2] (재)안산시청소년재단 신규직원 채용 재공고 (기간제근로자)",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-14",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82909",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "기타",
+    "position": "기간제근로자",
+    "duty": "공고문참조",
+    "licenses": [
+      "공고문참조"
+    ]
+  },
+  {
+    "id": 82907,
+    "organization": "통영시지속가능발전교육재단",
+    "title": "2027년 (재)통영시지속가능발전교육재단 정규직원(행정운영) 채용 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-09",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82907",
+    "region": "경남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 027년 (재) 정규직원(행정운영) 채용 공고",
+    "fields": {
+      "사무": "yes"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82905,
+    "organization": "울산시설공단",
+    "title": "울산시설공단 임원(상임이사) 공개모집 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82905",
+    "region": "울산",
+    "residence": "울산광역시",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 임원(상임이사) 공개모집 공고",
+    "fields": {},
+    "recruit": "사업관리",
+    "position": "상임이사(본부장)",
+    "duty": "이사장 보좌 및 공단 부서별 업무 관장",
+    "licenses": []
+  },
+  {
     "id": 82901,
     "organization": "대전광역시시설관리공단",
     "title": "대전광역시시설관리공단 복용승마장운영팀 기간제근로자(시설관리) 공개경쟁채용 공고",

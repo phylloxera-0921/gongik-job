@@ -1,5 +1,67 @@
 [
   {
+    "id": 308438,
+    "organization": "동남권원자력의학원",
+    "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
+    "startDate": "2026-07-28",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://diramsjob.recruiter.co.kr/career/home",
+    "education": [
+      "박사"
+    ],
+    "fields": [
+      "연구"
+    ],
+    "positions": [
+      "동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀)"
+    ]
+  },
+  {
+    "id": 308434,
+    "organization": "한전KPS(주)",
+    "title": "한전KPS(주) 대구경북전력지사 단기노무원 채용(안동지점)",
+    "startDate": "2026-12-29",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "http://www.kps.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자"
+    ],
+    "positions": [
+      "부지정비보조",
+      "순시점검정비보조"
+    ]
+  },
+  {
+    "id": 308432,
+    "organization": "한국환경보전원",
+    "title": "한강수변생태관리단 기간제(매수토지 조성 및 운영·관리 등) 직원 채용공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.keci.or.kr/common/bbs/selectBbs.do?bbs_code=A1003&bbs_seq=8891&sch_sort_col=&sch_sort=&sch_type=&row_per_page=&sch_text=&currentPage=1",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "환경·안전"
+    ],
+    "positions": [
+      "매수토지 조성",
+      "매수토지 운영관리"
+    ]
+  },
+  {
     "id": 308429,
     "organization": "서울올림픽기념국민체육진흥공단",
     "title": "한국스포츠과학원 분석연구원(가·나급) 채용 공고 - 2027년 국가대표 현장밀착형 스포츠과학지원사업",
@@ -191,12 +253,12 @@
     "education": [
       "박사"
     ],
-    "fields": [
-      "연구"
-    ],
     "positions": [
       "1. 박사후연구원",
       "2. 박사후연구원"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
