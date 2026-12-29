@@ -1,5 +1,53 @@
 [
   {
+    "id": 308474,
+    "organization": "대한적십자사",
+    "title": "인천혈액원 비정규직 한시적근로자 사무보조원(장애인) 제한경쟁채용 모집 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.bloodinfo.net/knrcbs/na/ntt/selectNttInfo.do?mi=1088&bbsId=1044&nttSn=562515",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "기능직(사무보조원)"
+    ]
+  },
+  {
+    "id": 308473,
+    "organization": "대한적십자사",
+    "title": "인천혈액원 비정규직 대체인력 사무보조원 모집 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.redcross.or.kr/redrecruit",
+    "education": [
+      "고졸",
+      "대졸(2~3년)",
+      "대졸(4년)",
+      "석사",
+      "박사"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "기능직(사무보조원)"
+    ]
+  },
+  {
     "id": 308467,
     "organization": "근로복지공단",
     "title": "[순천지사] 기간제(근로자정보조사원) 채용 공고",
@@ -12,11 +60,11 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "사무"
-    ],
     "positions": [
       "근로자정보조사원(기간제)"
+    ],
+    "fields": [
+      "사무"
     ]
   },
   {
@@ -32,11 +80,31 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "사무"
-    ],
     "positions": [
       "전권역(대체행정1)"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308455,
+    "organization": "한국도로공사",
+    "title": "한국도로공사 수도권본부 제3차 관내 지사(인천) 제설 기간제근로자(정비원) 채용",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.ex.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "기계"
+    ],
+    "positions": [
+      "제설 기간제근로자(정비원)_인천지사(1명)"
     ]
   },
   {
@@ -52,11 +120,34 @@
     "education": [
       "학력무관"
     ],
+    "positions": [
+      "중앙 계절근로(계약직)"
+    ],
+    "fields": [
+      "사무"
+    ]
+  },
+  {
+    "id": 308442,
+    "organization": "국립생태원",
+    "title": "국립생태원 위촉강사 모집 공고",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://nierecruit.fairy.im/announcement/detail/123",
+    "education": [
+      "학력무관",
+      "대졸(2~3년)",
+      "대졸(4년)"
+    ],
     "fields": [
       "사무"
     ],
     "positions": [
-      "중앙 계절근로(계약직)"
+      "강의전담강사(생태교육강의-세종, 2명)",
+      "운영강사(생태교육 지원업무-충남 서천, 3명)"
     ]
   },
   {
@@ -72,13 +163,13 @@
     "education": [
       "학력무관"
     ],
+    "positions": [
+      "현장안전관리보조"
+    ],
     "fields": [
       "전기·전자",
       "건설",
       "환경·안전"
-    ],
-    "positions": [
-      "현장안전관리보조"
     ]
   },
   {
@@ -1292,46 +1383,6 @@
     ]
   },
   {
-    "id": 308281,
-    "organization": "(재)우체국물류지원단",
-    "title": "우체국물류지원단 대전지사 기간제(사무직, 육아휴직 대체) 채용 공고",
-    "startDate": "2026-12-23",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://www.pola.or.kr",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "기간제(사무직)_대전지사"
-    ],
-    "fields": [
-      "사무"
-    ]
-  },
-  {
-    "id": 308278,
-    "organization": "한국수자원공사",
-    "title": "[한국수자원공사] 청주권지사 사회형평적 인재 단기계약근로자(사무관리_서무보조) 채용 공고(장애인 제한채용)",
-    "startDate": "2026-12-22",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://k-water.recruiter.co.kr/",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "단기계약근로자(청주권지사)"
-    ],
-    "fields": [
-      "사무"
-    ]
-  },
-  {
     "id": 308276,
     "organization": "KDI국제정책대학원",
     "title": "[KDI국제정책대학원] 2027년 제2차 위촉직 채용 공고(교육행정)",
@@ -1649,30 +1700,6 @@
     ],
     "fields": [
       "사무"
-    ]
-  },
-  {
-    "id": 308232,
-    "organization": "한국수자원공사",
-    "title": "[한국수자원공사] 충남중부권지사 사회형평적 인재 단기계약근로자(기술관리_설비운영 보조) 채용 공고(장애인 제한채용)",
-    "startDate": "2026-12-21",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://k-water.recruiter.co.kr/",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "(사회형평)단기계약근로자(충남중부권지사)"
-    ],
-    "fields": [
-      "기계",
-      "전기·전자",
-      "건설",
-      "전산·IT",
-      "환경·안전"
     ]
   },
   {
@@ -2020,29 +2047,6 @@
     ]
   },
   {
-    "id": 308129,
-    "organization": "기초과학연구원",
-    "title": "2026-9회 광과학연구클러스터 연구직 채용 공고",
-    "startDate": "2026-12-14",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://ibs.re.kr/prog/recruit/kor/sub04_01/list.do",
-    "education": [
-      "박사"
-    ],
-    "positions": [
-      "1. 박사후연구원",
-      "2. 박사후연구원",
-      "3. 연구직/연구원",
-      "4. 연구기술직"
-    ],
-    "fields": [
-      "연구"
-    ]
-  },
-  {
     "id": 308127,
     "organization": "한국환경공단",
     "title": "한국환경공단 대기환경사업단 대기환경처 대기측정망부 기간제근로자(촉탁라급) 채용 공고",
@@ -2174,39 +2178,6 @@
     ]
   },
   {
-    "id": 308096,
-    "organization": "예술의전당",
-    "title": "2026년도 5차 예술의전당 직원 블라인드 채용",
-    "startDate": "2026-12-15",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://sac.hrdms.kr",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "재무회계",
-      "행정비서",
-      "오케스트라 운영",
-      "예술행정(공연·콘서트·교육 기획보조)",
-      "공연제작 PD",
-      "야외행사 기획",
-      "디자이너",
-      "영상편집감독",
-      "하우스매니저",
-      "전시장 공간관리자",
-      "안전관리자",
-      "홍보콘텐츠 촬영·관리",
-      "매표·고객서비스 운영 지원"
-    ],
-    "fields": [
-      "사무",
-      "환경·안전"
-    ]
-  },
-  {
     "id": 308085,
     "organization": "기초과학연구원",
     "title": "제2026-8회 기초과학연구원 별정직 채용",
@@ -2252,138 +2223,6 @@
     "fields": [
       "화학",
       "사무"
-    ]
-  },
-  {
-    "id": 308072,
-    "organization": "한국임업진흥원",
-    "title": "2027년도 한국임업진흥원 인재채용(기간제 1차) 공고",
-    "startDate": "2026-12-15",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://www.kofpi.or.kr/notice/notice_04view.do",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "전문계약직(다급)"
-    ],
-    "fields": [
-      "사무"
-    ]
-  },
-  {
-    "id": 308058,
-    "organization": "국립대구과학관",
-    "title": "2027년 제1차 국립대구과학관 직원 채용 공고",
-    "startDate": "2026-12-14",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "무기계약직",
-      "비정규직"
-    ],
-    "url": "https://www.dnsm.or.kr/dnsm/bbs/308/view/1917",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "(공개경쟁) 운영직(전시해설)",
-      "(공개경쟁) 운영직(행정사무)",
-      "(제한경쟁, 고령자) 운영직(미화)",
-      "(제한경쟁, 자격) 운영직(소방)",
-      "(제한경쟁, 자격) 운영직(기계)",
-      "(공개경쟁) 기간제근로자(전시해설)",
-      "(공개경쟁) 기간제근로자(과학문화행사)",
-      "(공개경쟁) 기간제근로자(교육운영)",
-      "(공개경쟁) 기간제근로자(행정사무)"
-    ],
-    "fields": [
-      "기계",
-      "사무"
-    ]
-  },
-  {
-    "id": 308045,
-    "organization": "한전KDN",
-    "title": "한전KDN(주) 경남사업처 분산에너지 구축공사분야 비정규직 모집공고",
-    "startDate": "2026-12-15",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "KDN 조공"
-    ],
-    "fields": [
-      "전기·전자",
-      "전산·IT"
-    ]
-  },
-  {
-    "id": 308044,
-    "organization": "한전KDN",
-    "title": "한전KDN(주) 경남사업처 배전자동화 성능관리분야 비정규직 모집공고",
-    "startDate": "2026-12-15",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "KDN 조공"
-    ],
-    "fields": [
-      "전기·전자",
-      "전산·IT"
-    ]
-  },
-  {
-    "id": 308039,
-    "organization": "한국보건의료인국가시험원",
-    "title": "2026년도 제6차 한국보건의료인국가시험원 대체인력(기간제직원) 채용 공고",
-    "startDate": "2026-12-15",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=4042&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&etc1=",
-    "education": [
-      "석사"
-    ],
-    "positions": [
-      "연구직"
-    ],
-    "fields": [
-      "연구"
-    ]
-  },
-  {
-    "id": 308025,
-    "organization": "한국환경공단",
-    "title": "한국환경공단 수도권서부환경본부 자원순환지원부 기간제근로자(촉탁라급) 채용 공고",
-    "startDate": "2026-12-14",
-    "deadline": "2026-12-29",
-    "hireTypes": [
-      "비정규직"
-    ],
-    "url": "https://www.keco.or.kr/web/lay1/bbs/S1T1205C1207/A/22/view.do?article_seq=101114&cpage=1&rows=10&condition=&keyword=",
-    "education": [
-      "학력무관"
-    ],
-    "positions": [
-      "수탁처리폐수 전자인계인수관리시스템 및 폐기물적정처리추진센터 운영 업무"
-    ],
-    "fields": [
-      "환경·안전"
     ]
   },
   {
