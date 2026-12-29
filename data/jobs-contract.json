@@ -1,5 +1,87 @@
 [
   {
+    "id": 308467,
+    "organization": "근로복지공단",
+    "title": "[순천지사] 기간제(근로자정보조사원) 채용 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.comwel.or.kr/recruit/hp/main.do",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "근로자정보조사원(기간제)"
+    ]
+  },
+  {
+    "id": 308466,
+    "organization": "주택관리공단(주)",
+    "title": "육아휴직 대체직 채용공고(주택관리공단 전북지사)",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-05",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "전권역(대체행정1)"
+    ]
+  },
+  {
+    "id": 308443,
+    "organization": "농림수산식품교육문화정보원",
+    "title": "2027년 중앙 계절근로 전문기관 운영 수탁 사업 계약직 채용",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-13",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://epis.or.kr/rcrit/pbanc/view.do?pbancSn=2612290001&key=2604210083&pageIndex=1&sc_pbancSeCd=&sc_pbancSttsCd=&sw=&_csrf=0cPtdAOxFfxns43TlyySXbaPSSFDwzH-b2jC8xQtl1M",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "사무"
+    ],
+    "positions": [
+      "중앙 계절근로(계약직)"
+    ]
+  },
+  {
+    "id": 308441,
+    "organization": "한전KPS(주)",
+    "title": "한전KPS(주)강원충북전력지사 단기노무원(신청주지점 현장안전관리보조)채용 공고(27년 1차)",
+    "startDate": "2026-12-29",
+    "deadline": "2026-12-31",
+    "hireTypes": [
+      "비정규직"
+    ],
+    "url": "https://www.kps.co.kr",
+    "education": [
+      "학력무관"
+    ],
+    "fields": [
+      "전기·전자",
+      "건설",
+      "환경·안전"
+    ],
+    "positions": [
+      "현장안전관리보조"
+    ]
+  },
+  {
     "id": 308438,
     "organization": "동남권원자력의학원",
     "title": "[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용",
@@ -12,11 +94,11 @@
     "education": [
       "박사"
     ],
-    "fields": [
-      "연구"
-    ],
     "positions": [
       "동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀)"
+    ],
+    "fields": [
+      "연구"
     ]
   },
   {
@@ -32,12 +114,12 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "전기·전자"
-    ],
     "positions": [
       "부지정비보조",
       "순시점검정비보조"
+    ],
+    "fields": [
+      "전기·전자"
     ]
   },
   {
@@ -53,12 +135,12 @@
     "education": [
       "학력무관"
     ],
-    "fields": [
-      "환경·안전"
-    ],
     "positions": [
       "매수토지 조성",
       "매수토지 운영관리"
+    ],
+    "fields": [
+      "환경·안전"
     ]
   },
   {

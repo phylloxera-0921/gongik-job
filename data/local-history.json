@@ -1,5 +1,224 @@
 [
   {
+    "id": 82930,
+    "organization": "남양주도시공사",
+    "title": "남양주도시공사 2027년도 제7회 기간제근로자（화도파크골프장 시설환경관리） 공개경쟁채용 공고",
+    "startDate": "2026-12-30",
+    "deadline": "2027-01-06",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82930",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 제근로자（화도파크골프장 시설환경관리） 공개경쟁채용 공고",
+    "fields": {
+      "환경·안전": "yes"
+    },
+    "recruit": "이용·숙박·여행·오락·스포츠",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82927,
+    "organization": "경기도의료원",
+    "title": "경기도의료원 파주병원 간호조무사(정규직) 채용 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82927",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "직급에 시설·설비 관련 말: 기술기능직",
+    "fields": {
+      "기계": "check"
+    },
+    "recruit": "보건·의료",
+    "position": "기술기능직",
+    "duty": "간호조무사",
+    "licenses": [
+      "간호조무사 자격증 소지자"
+    ]
+  },
+  {
+    "id": 82926,
+    "organization": "충남신용보증재단",
+    "title": "2026년 제1차 충남신용보증재단 직원 채용 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "정규직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82926",
+    "region": "충남",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 금융·보험)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "금융·보험",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82925,
+    "organization": "광명시청소년재단",
+    "title": "(재)광명시청소년재단 청소년진로진학지원센터 2027년도 제1회 직원 채용 계획 공고",
+    "startDate": "2026-12-31",
+    "deadline": "2027-01-14",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82925",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check"
+    },
+    "recruit": "기타",
+    "position": "팀원",
+    "duty": "진로진학지원센터 업무보조 등",
+    "licenses": []
+  },
+  {
+    "id": 82924,
+    "organization": "경북행복재단",
+    "title": "2026년 제2차 경상북도청년미래센터 직원 공개모집 공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "일반계약직"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82924",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 경영·회계·사무)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "yes",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "경영·회계·사무",
+    "position": "",
+    "duty": "",
+    "licenses": [
+      "공고문 참조"
+    ]
+  },
+  {
+    "id": 82923,
+    "organization": "재단법인 춘천인재육성장학재단",
+    "title": "2027년 (재)춘천인재육성장학재단 기간제근로자 채용 공고",
+    "startDate": "2027-01-06",
+    "deadline": "2027-01-12",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82923",
+    "region": "강원",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "업무 내용: 교육사업 및 장학사업 운영·관리",
+    "fields": {},
+    "recruit": "사업관리",
+    "position": "직원, 프로젝트매니저(8급상당)",
+    "duty": "교육사업 및 장학사업 운영·관리, 마을교육돌봄공동체 지원사업(우리봄내 동동) 발굴‧운영 및 관리 등",
+    "licenses": []
+  },
+  {
+    "id": 82922,
+    "organization": "영양군영양축제관광재단",
+    "title": "영양작은영화관 육아휴직대체 기간제 근로자 채용 재공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-08",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82922",
+    "region": "경북",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "no",
+    "reason": "제목: 영양작은영화관 육아휴직대체 기간",
+    "fields": {},
+    "recruit": "문화·예술·디자인·방송",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
+    "id": 82921,
+    "organization": "한국도자재단",
+    "title": "2027년 제1차 기간제근로자 채용공고",
+    "startDate": "2026-12-29",
+    "deadline": "2027-01-11",
+    "hireTypes": [
+      "기간제"
+    ],
+    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82921",
+    "region": "경기",
+    "residence": "",
+    "contractPeriod": "",
+    "career": "",
+    "mechanical": "check",
+    "reason": "제목과 업무 내용으로 분야를 알 수 없음 (직무 분야: 기타)",
+    "fields": {
+      "기계": "check",
+      "전기·전자": "check",
+      "화학": "check",
+      "건설": "check",
+      "전산·IT": "check",
+      "사무": "check",
+      "환경·안전": "check",
+      "연구": "check"
+    },
+    "recruit": "기타",
+    "position": "",
+    "duty": "",
+    "licenses": []
+  },
+  {
     "id": 82919,
     "organization": "창원문화재단",
     "title": "창원공예오픈스튜디오 기간제 근로자 추가 채용 공고",
