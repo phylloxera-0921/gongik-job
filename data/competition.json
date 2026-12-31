@@ -98240,5 +98240,3880 @@
       ],
       "rate": null
     }
+  ],
+  "294064": [
+    {
+      "name": "사무(경영)",
+      "stages": [
+        {
+          "selected": 71,
+          "applicants": 610,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 16,
+          "applicants": 61,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 16,
+          "applicants": 16,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 9,
+          "applicants": 14,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 3,
+          "applicants": 9,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 203.33
+    },
+    {
+      "name": "사무(행정)",
+      "stages": [
+        {
+          "selected": 69,
+          "applicants": 266,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 12,
+          "applicants": 55,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 12,
+          "applicants": 12,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 6,
+          "applicants": 12,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 6,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 133.0
+    },
+    {
+      "name": "사무(체육)",
+      "stages": [
+        {
+          "selected": 96,
+          "applicants": 176,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 21,
+          "applicants": 90,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 21,
+          "applicants": 21,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 12,
+          "applicants": 21,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 4,
+          "applicants": 12,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 44.0
+    },
+    {
+      "name": "사무(경영_지역인재)",
+      "stages": [
+        {
+          "selected": 69,
+          "applicants": 235,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 11,
+          "applicants": 59,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 11,
+          "applicants": 11,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 6,
+          "applicants": 11,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 6,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 117.5
+    },
+    {
+      "name": "사무(행정_지역인재)",
+      "stages": [
+        {
+          "selected": 46,
+          "applicants": 123,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 10,
+          "applicants": 36,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 10,
+          "applicants": 10,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 6,
+          "applicants": 8,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 5,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 61.5
+    },
+    {
+      "name": "사무(체육_지역인재)",
+      "stages": [
+        {
+          "selected": 60,
+          "applicants": 68,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 16,
+          "applicants": 55,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 16,
+          "applicants": 16,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 9,
+          "applicants": 16,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 3,
+          "applicants": 9,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 22.67
+    },
+    {
+      "name": "사무(장애인)",
+      "stages": [
+        {
+          "selected": 45,
+          "applicants": 51,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 10,
+          "applicants": 39,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 9,
+          "applicants": 9,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 6,
+          "applicants": 7,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 6,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 25.5
+    },
+    {
+      "name": "사무(보훈)",
+      "stages": [
+        {
+          "selected": 19,
+          "applicants": 39,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 16,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 39.0
+    },
+    {
+      "name": "사무(보훈_지역인재)",
+      "stages": [
+        {
+          "selected": 16,
+          "applicants": 18,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 13,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 18.0
+    },
+    {
+      "name": "기술(건축)",
+      "stages": [
+        {
+          "selected": 67,
+          "applicants": 137,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 16,
+          "applicants": 59,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 16,
+          "applicants": 16,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 9,
+          "applicants": 14,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 3,
+          "applicants": 9,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 45.67
+    },
+    {
+      "name": "기술(토목)",
+      "stages": [
+        {
+          "selected": 21,
+          "applicants": 148,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 18,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 148.0
+    },
+    {
+      "name": "기술(전기)",
+      "stages": [
+        {
+          "selected": 19,
+          "applicants": 175,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 6,
+          "applicants": 18,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 6,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 175.0
+    },
+    {
+      "name": "기술(기계)",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 122,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 22,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 122.0
+    },
+    {
+      "name": "기술(건축_지역인재)",
+      "stages": [
+        {
+          "selected": 63,
+          "applicants": 74,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 15,
+          "applicants": 54,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 14,
+          "applicants": 14,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 9,
+          "applicants": 12,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 3,
+          "applicants": 9,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 24.67
+    },
+    {
+      "name": "기술(전기_지역인재)",
+      "stages": [
+        {
+          "selected": 23,
+          "applicants": 73,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 19,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 73.0
+    },
+    {
+      "name": "IT(개발/기획)",
+      "stages": [
+        {
+          "selected": 43,
+          "applicants": 296,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 12,
+          "applicants": 37,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 11,
+          "applicants": 11,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 11,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 148.0
+    },
+    {
+      "name": "IT(개발/기획_지역인재)",
+      "stages": [
+        {
+          "selected": 35,
+          "applicants": 190,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 11,
+          "applicants": 26,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 8,
+          "applicants": 8,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 4,
+          "applicants": 7,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 4,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 95.0
+    },
+    {
+      "name": "학예(전시기획)",
+      "stages": [
+        {
+          "selected": 67,
+          "applicants": 73,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 10,
+          "applicants": 60,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 10,
+          "applicants": 10,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 6,
+          "applicants": 10,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 2,
+          "applicants": 6,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 36.5
+    },
+    {
+      "name": "학예(전시기획_지역인재)",
+      "stages": [
+        {
+          "selected": 17,
+          "applicants": 18,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 6,
+          "applicants": 15,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251127"
+        },
+        {
+          "selected": 3,
+          "applicants": 6,
+          "decidedOn": "20251205"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251216"
+        }
+      ],
+      "rate": 18.0
+    }
+  ],
+  "294056": [
+    {
+      "name": "정규직(정보화)",
+      "stages": [
+        {
+          "selected": 23,
+          "applicants": 219,
+          "decidedOn": "20251111"
+        },
+        {
+          "selected": 10,
+          "applicants": 12,
+          "decidedOn": "20251119"
+        },
+        {
+          "selected": 2,
+          "applicants": 8,
+          "decidedOn": "20251202"
+        }
+      ],
+      "rate": 109.5
+    },
+    {
+      "name": "계약직(회계)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 28,
+          "decidedOn": "20251111"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251202"
+        }
+      ],
+      "rate": 28.0
+    }
+  ],
+  "293842": [
+    {
+      "name": "장애(제주)",
+      "stages": [
+        {
+          "selected": 9,
+          "applicants": 9,
+          "decidedOn": "20251126"
+        },
+        {
+          "selected": 3,
+          "applicants": 8,
+          "decidedOn": "20251202"
+        }
+      ],
+      "rate": 3.0
+    },
+    {
+      "name": "장애(서울)",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251126"
+        },
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251202"
+        }
+      ],
+      "rate": 1.0
+    },
+    {
+      "name": "장애(부산)",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251126"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251202"
+        }
+      ],
+      "rate": 1.0
+    },
+    {
+      "name": "장애(세종대전)",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251126"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251202"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293758": [
+    {
+      "name": "청년인턴(채용형)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 53,
+          "decidedOn": "20251208"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "단장",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 6,
+          "decidedOn": "20251208"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "팀장",
+      "stages": [
+        {
+          "selected": 16,
+          "applicants": 17,
+          "decidedOn": "20251208"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "팀원",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 47,
+          "decidedOn": "20251208"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전문조사원",
+      "stages": [
+        {
+          "selected": 9,
+          "applicants": 10,
+          "decidedOn": "20251208"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293718": [
+    {
+      "name": "5급 디지털 전환(행정-전산)-전국",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 3,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 특수교 계측 운영관리(토목)-호남지역본부",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 정밀안전진단 및 성능평가(교량(토목))-영남지역본부",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 2,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 지하안전검토 및 지반침하점검(토목)-전국",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 건설안전품질감독(건축)-강원지역본부",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 10,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 건설안전품질감독(건축)-영남지역본부",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 13,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 건설안전품질감독(건축)-호남지역본부",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 16,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "5급 지반침하점검(공업-물리탐사)-전국",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 행정(법)-전국",
+      "stages": [
+        {
+          "selected": 38,
+          "applicants": 51,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 16,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 행정(회계)-전국",
+      "stages": [
+        {
+          "selected": 32,
+          "applicants": 125,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 10,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 행정(전산)-전국",
+      "stages": [
+        {
+          "selected": 65,
+          "applicants": 300,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 9,
+          "applicants": 23,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 행정(통계)-전국",
+      "stages": [
+        {
+          "selected": 33,
+          "applicants": 126,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 6,
+          "applicants": 15,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 토목-전국",
+      "stages": [
+        {
+          "selected": 170,
+          "applicants": 222,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 19,
+          "applicants": 95,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 토목-수도권지역본부",
+      "stages": [
+        {
+          "selected": 32,
+          "applicants": 53,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 7,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 토목-충청지역본부",
+      "stages": [
+        {
+          "selected": 58,
+          "applicants": 58,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 8,
+          "applicants": 19,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 토목-강원지역본부",
+      "stages": [
+        {
+          "selected": 11,
+          "applicants": 11,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 6,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 토목-영남지역본부",
+      "stages": [
+        {
+          "selected": 13,
+          "applicants": 13,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 6,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 토목-호남지역본부",
+      "stages": [
+        {
+          "selected": 129,
+          "applicants": 130,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 19,
+          "applicants": 65,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 건축-전국",
+      "stages": [
+        {
+          "selected": 51,
+          "applicants": 98,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 5,
+          "applicants": 30,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 건축-수도권지역본부",
+      "stages": [
+        {
+          "selected": 90,
+          "applicants": 148,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 8,
+          "applicants": 25,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 건축-충청지역본부",
+      "stages": [
+        {
+          "selected": 36,
+          "applicants": 67,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 10,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 건축-강원지역본부",
+      "stages": [
+        {
+          "selected": 22,
+          "applicants": 22,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 4,
+          "applicants": 8,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 건축-영남지역본부",
+      "stages": [
+        {
+          "selected": 41,
+          "applicants": 63,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 5,
+          "applicants": 21,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "채용형청년인턴 공업(물리탐사)-전국",
+      "stages": [
+        {
+          "selected": 42,
+          "applicants": 42,
+          "decidedOn": "20251031"
+        },
+        {
+          "selected": 9,
+          "applicants": 27,
+          "decidedOn": "20251114"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전문4급 장비운전-전국",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기능직 관리운영-전국",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20251031"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293466": [
+    {
+      "name": "사무",
+      "stages": [
+        {
+          "selected": 21,
+          "applicants": 337,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 18,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 74,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 6,
+          "applicants": 10,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "IT",
+      "stages": [
+        {
+          "selected": 13,
+          "applicants": 34,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 11,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사무(자립준비청년,북한이탈주민,다문화가족)",
+      "stages": [
+        {
+          "selected": 9,
+          "applicants": 19,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 8,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술(지역인재)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 36,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 16,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "IT(지역인재)",
+      "stages": [
+        {
+          "selected": 17,
+          "applicants": 20,
+          "decidedOn": "20251114"
+        },
+        {
+          "selected": 5,
+          "applicants": 14,
+          "decidedOn": "20251120"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251127"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293405": [
+    {
+      "name": "설악산",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 19,
+          "decidedOn": "20250910"
+        },
+        {
+          "selected": 5,
+          "applicants": 8,
+          "decidedOn": "20250918"
+        }
+      ],
+      "rate": 3.8
+    },
+    {
+      "name": "설악산_장애인 제한경쟁",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 1,
+          "decidedOn": "20250904"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20250904"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "치악산",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 21,
+          "decidedOn": "20250910"
+        },
+        {
+          "selected": 3,
+          "applicants": 7,
+          "decidedOn": "20250918"
+        }
+      ],
+      "rate": 7.0
+    },
+    {
+      "name": "치악산_장애인 제한경쟁",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 1,
+          "decidedOn": "20250904"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20250904"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "북한산",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 50,
+          "decidedOn": "20250910"
+        },
+        {
+          "selected": 4,
+          "applicants": 7,
+          "decidedOn": "20250918"
+        }
+      ],
+      "rate": 12.5
+    },
+    {
+      "name": "북한산_자립준비청년 제한경쟁",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20250904"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20250904"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "북한산도봉",
+      "stages": [
+        {
+          "selected": 13,
+          "applicants": 37,
+          "decidedOn": "20250910"
+        },
+        {
+          "selected": 4,
+          "applicants": 9,
+          "decidedOn": "20250918"
+        }
+      ],
+      "rate": 9.25
+    },
+    {
+      "name": "북한산도봉_자립준비청년 제한경쟁",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20250904"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20250904"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293309": [
+    {
+      "name": "인턴",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 11,
+          "decidedOn": "20251125"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293253": [
+    {
+      "name": "스포츠정책_스포츠사회학, 스포츠교육학, 경제학, 통계학",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 29,
+          "decidedOn": "20251024"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251107"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20251107"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251112"
+        }
+      ],
+      "rate": 29.0
+    },
+    {
+      "name": "스포츠과학_체육측정평가학",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 9,
+          "decidedOn": "20251024"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251107"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20251107"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251112"
+        }
+      ],
+      "rate": 9.0
+    },
+    {
+      "name": "스포츠과학_운동생리학",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 21,
+          "decidedOn": "20251024"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251107"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20251107"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251112"
+        }
+      ],
+      "rate": 21.0
+    }
+  ],
+  "293234": [
+    {
+      "name": "기술사업화(글로벌)_대전",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 37,
+          "decidedOn": "20251103"
+        },
+        {
+          "selected": 6,
+          "applicants": 23,
+          "decidedOn": "20251121"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술사업화(바이오)_대전",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 77,
+          "decidedOn": "20251103"
+        },
+        {
+          "selected": 6,
+          "applicants": 18,
+          "decidedOn": "20251121"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술사업화(기계?우주항공)_대전",
+      "stages": [
+        {
+          "selected": 22,
+          "applicants": 24,
+          "decidedOn": "20251103"
+        },
+        {
+          "selected": 6,
+          "applicants": 13,
+          "decidedOn": "20251121"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술사업화(IT)_대전",
+      "stages": [
+        {
+          "selected": 29,
+          "applicants": 30,
+          "decidedOn": "20251103"
+        },
+        {
+          "selected": 6,
+          "applicants": 20,
+          "decidedOn": "20251121"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술사업화(IT)_대구",
+      "stages": [
+        {
+          "selected": 9,
+          "applicants": 9,
+          "decidedOn": "20251103"
+        },
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251121"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "경영지원(전산)_대전",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 118,
+          "decidedOn": "20251103"
+        },
+        {
+          "selected": 6,
+          "applicants": 20,
+          "decidedOn": "20251121"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "경영지원(육아휴직대체)_부산",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 20,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "293204": [
+    {
+      "name": "연구직(정규직)",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 11,
+          "decidedOn": "20251029"
+        },
+        {
+          "selected": 7,
+          "applicants": 10,
+          "decidedOn": "20251120"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "행정직(정규직)",
+      "stages": [
+        {
+          "selected": 22,
+          "applicants": 365,
+          "decidedOn": "20251029"
+        },
+        {
+          "selected": 5,
+          "applicants": 19,
+          "decidedOn": "20251120"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "시설직(정규직)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 23,
+          "decidedOn": "20251029"
+        },
+        {
+          "selected": 5,
+          "applicants": 11,
+          "decidedOn": "20251120"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292998": [
+    {
+      "name": "일반직(신입,6급) - 경영",
+      "stages": [
+        {
+          "selected": 1841,
+          "applicants": 1894,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 7,
+          "applicants": 856,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 회계",
+      "stages": [
+        {
+          "selected": 431,
+          "applicants": 443,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 11,
+          "applicants": 210,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 법학",
+      "stages": [
+        {
+          "selected": 171,
+          "applicants": 175,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 90,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 기계",
+      "stages": [
+        {
+          "selected": 1144,
+          "applicants": 1182,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 46,
+          "applicants": 527,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 전기",
+      "stages": [
+        {
+          "selected": 1974,
+          "applicants": 2019,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 43,
+          "applicants": 991,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 화공",
+      "stages": [
+        {
+          "selected": 877,
+          "applicants": 895,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 17,
+          "applicants": 461,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 전산",
+      "stages": [
+        {
+          "selected": 696,
+          "applicants": 718,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 379,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 자원",
+      "stages": [
+        {
+          "selected": 30,
+          "applicants": 31,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 2,
+          "applicants": 18,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(신입,6급) - 지질",
+      "stages": [
+        {
+          "selected": 97,
+          "applicants": 98,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 7,
+          "applicants": 75,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(지역전문(삼척),6급) - 경영",
+      "stages": [
+        {
+          "selected": 72,
+          "applicants": 74,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 5,
+          "applicants": 41,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(지역전문(삼척),6급) - 기계",
+      "stages": [
+        {
+          "selected": 57,
+          "applicants": 58,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 36,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(지역전문(삼척),6급) - 전기",
+      "stages": [
+        {
+          "selected": 38,
+          "applicants": 38,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 24,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(지역전문(삼척),7급) - 기계",
+      "stages": [
+        {
+          "selected": 52,
+          "applicants": 55,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 33,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사회형평(보훈,6급) - 회계",
+      "stages": [
+        {
+          "selected": 41,
+          "applicants": 41,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 2,
+          "applicants": 29,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사회형평(보훈,6급) - 기계",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 20,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 2,
+          "applicants": 7,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사회형평(보훈,6급) - 전기",
+      "stages": [
+        {
+          "selected": 34,
+          "applicants": 35,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 19,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사회형평(보훈,6급) - 화공",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 15,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 4,
+          "applicants": 10,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "고졸인재(7급) - 기계",
+      "stages": [
+        {
+          "selected": 361,
+          "applicants": 364,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 11,
+          "applicants": 206,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "고졸인재(7급) - 전기",
+      "stages": [
+        {
+          "selected": 473,
+          "applicants": 480,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 11,
+          "applicants": 244,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 에너지 정책분석",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 28,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 10,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 배관검사 로봇 하드웨어 설계 및 소음진동 분석",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 12,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 6,
+          "applicants": 8,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 천연가스/수소 저장탱크 및 배관 설계/유지보수",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 31,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 9,
+          "applicants": 14,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 천연가스/수소 계량 및 품질관리",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 29,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 가스 유동해석 및 배관망 계통해석",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 20,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 천연가스설비 운영/보수 빅데이터 분석",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 15,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 2,
+          "applicants": 5,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 천연가스/수소/신에너지 제어시스템 설계",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구직 - 유가스전 해석 및 CCUS 분석/설계",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 8,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20251029"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292748": [
+    {
+      "name": "사무직(일반(가))",
+      "stages": [
+        {
+          "selected": 40,
+          "applicants": 430,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 10,
+          "applicants": 24,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 2,
+          "applicants": 9,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 215.0
+    },
+    {
+      "name": "사무직(일반(나)/장애)",
+      "stages": [
+        {
+          "selected": 28,
+          "applicants": 28,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 5,
+          "applicants": 9,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 28.0
+    },
+    {
+      "name": "기술직(전산)",
+      "stages": [
+        {
+          "selected": 41,
+          "applicants": 192,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 10,
+          "applicants": 27,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 2,
+          "applicants": 10,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 96.0
+    },
+    {
+      "name": "기술직(기계(가))",
+      "stages": [
+        {
+          "selected": 140,
+          "applicants": 209,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 37,
+          "applicants": 82,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 8,
+          "applicants": 31,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 26.13
+    },
+    {
+      "name": "기술직(기계(나)/장애)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 7,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 5,
+          "applicants": 6,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 0,
+          "applicants": 2,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술직(전기)",
+      "stages": [
+        {
+          "selected": 60,
+          "applicants": 322,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 15,
+          "applicants": 41,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 3,
+          "applicants": 14,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 107.33
+    },
+    {
+      "name": "기술직(원자력)",
+      "stages": [
+        {
+          "selected": 40,
+          "applicants": 69,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 10,
+          "applicants": 32,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 2,
+          "applicants": 9,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 34.5
+    },
+    {
+      "name": "기술직(안전)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 145,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 6,
+          "applicants": 11,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 6,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 145.0
+    },
+    {
+      "name": "연구직(전산/학사 이상)",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 16,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 16.0
+    },
+    {
+      "name": "연구직(원자로물리/학사 이상)",
+      "stages": [
+        {
+          "selected": 24,
+          "applicants": 25,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 18,
+          "applicants": 19,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 6,
+          "applicants": 16,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 4.17
+    },
+    {
+      "name": "연구직(기계설계(가)/박사)",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251030"
+        }
+      ],
+      "rate": 4.0
+    },
+    {
+      "name": "연구직(기계설계(나)/석사 이상)",
+      "stages": [
+        {
+          "selected": 17,
+          "applicants": 17,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 15,
+          "applicants": 17,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 3,
+          "applicants": 13,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 5.67
+    },
+    {
+      "name": "연구직(열수력/학사 이상)",
+      "stages": [
+        {
+          "selected": 27,
+          "applicants": 27,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 10,
+          "applicants": 22,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 9,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 27.0
+    },
+    {
+      "name": "연구직(원자력재료/석사 이상)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 24,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 6,
+          "applicants": 15,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 6,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 24.0
+    },
+    {
+      "name": "생산기술직(기계(가))",
+      "stages": [
+        {
+          "selected": 429,
+          "applicants": 590,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 63,
+          "applicants": 275,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 21,
+          "applicants": 59,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 28.1
+    },
+    {
+      "name": "생산기술직(기계(나))",
+      "stages": [
+        {
+          "selected": 23,
+          "applicants": 56,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 5,
+          "applicants": 11,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 56.0
+    },
+    {
+      "name": "생산기술직(기계(다)/취업지원대상)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 9,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 3,
+          "applicants": 5,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 3.0
+    },
+    {
+      "name": "별정직(청원경찰(가))",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 58,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 5,
+          "applicants": 17,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 5,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 58.0
+    },
+    {
+      "name": "별정직(청원경찰(나)/취업지원대상)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 6,
+          "decidedOn": "20250901"
+        },
+        {
+          "selected": 3,
+          "applicants": 4,
+          "decidedOn": "20250911"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 6.0
+    }
+  ],
+  "292618": [
+    {
+      "name": "일반직 경력 5급 재무회계/서울",
+      "stages": [
+        {
+          "selected": 19,
+          "applicants": 20,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 10,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 수산/서울",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 69,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 17,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 정보화/서울",
+      "stages": [
+        {
+          "selected": 21,
+          "applicants": 56,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 토목/전국",
+      "stages": [
+        {
+          "selected": 14,
+          "applicants": 14,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 일반행정(기록물관리)/서울",
+      "stages": [
+        {
+          "selected": 16,
+          "applicants": 16,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 4,
+          "applicants": 8,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 선박(기관)/동해(25.12.31임용)",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 선박(기관)/여수(25.12.31임용)",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 5,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 선박(기관)/제주(25.12.31임용)",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직 경력 5급 토목/전국",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "공무직 신입 5급 일반행정(사무지원)/서울",
+      "stages": [
+        {
+          "selected": 24,
+          "applicants": 58,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 9,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 경력 5급 토목(보훈)/전국",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 일반행정(보훈)/서울",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 7,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 재무회계(보훈)/서울",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 수산/전국(26.1.1임용)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 40,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 13,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 안전/전국(26.1.1임용)",
+      "stages": [
+        {
+          "selected": 20,
+          "applicants": 79,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 11,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직 신입 5급 토목/전국(26.1.1임용)",
+      "stages": [
+        {
+          "selected": 37,
+          "applicants": 38,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 15,
+          "applicants": 17,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 경력 4급 일반행정(어촌개발)/인천(장곳항:삼산면)",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 경력 4급 일반행정(ESG경영)/서울",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 경력 4급 일반행정/서울",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 경력 귀어귀촌정책상담/서울(26.1.1임용)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정/서울",
+      "stages": [
+        {
+          "selected": 15,
+          "applicants": 18,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 12,
+          "applicants": 13,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정/홍성",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정/인천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정/창원",
+      "stages": [
+        {
+          "selected": 11,
+          "applicants": 12,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 9,
+          "applicants": 11,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정/목포",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 10,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 7,
+          "applicants": 10,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정/강릉",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 11,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 10,
+          "applicants": 10,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 토목/서울",
+      "stages": [
+        {
+          "selected": 8,
+          "applicants": 8,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 7,
+          "applicants": 8,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 토목/홍성",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 토목/창원",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 토목/강릉",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 수산/홍성",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 5,
+          "applicants": 5,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제계약직 신입 5급 일반행정(사무지원)/서울",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251028"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292549": [
+    {
+      "name": "사무담당원(군산)",
+      "stages": [
+        {
+          "selected": 192,
+          "applicants": 203,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 8,
+          "applicants": 93,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술담당원(군산)",
+      "stages": [
+        {
+          "selected": 87,
+          "applicants": 89,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 5,
+          "applicants": 47,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기술담당원(서인천)",
+      "stages": [
+        {
+          "selected": 109,
+          "applicants": 114,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 6,
+          "applicants": 51,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292547": [
+    {
+      "name": "기계(일반)",
+      "stages": [
+        {
+          "selected": 152,
+          "applicants": 188,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 13,
+          "applicants": 76,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기계(보훈)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전기(일반)",
+      "stages": [
+        {
+          "selected": 124,
+          "applicants": 274,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 11,
+          "applicants": 62,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전기(보훈)",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "ICT(일반)",
+      "stages": [
+        {
+          "selected": 31,
+          "applicants": 48,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 3,
+          "applicants": 19,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292546": [
+    {
+      "name": "사무(장애)",
+      "stages": [
+        {
+          "selected": 117,
+          "applicants": 122,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 17,
+          "applicants": 59,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기계(보훈)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기계(장애)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 6,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 0,
+          "applicants": 3,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전기(보훈)",
+      "stages": [
+        {
+          "selected": 21,
+          "applicants": 21,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 12,
+          "applicants": 16,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "전기(장애)",
+      "stages": [
+        {
+          "selected": 12,
+          "applicants": 13,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 3,
+          "applicants": 8,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "화학(보훈)",
+      "stages": [
+        {
+          "selected": 13,
+          "applicants": 13,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 6,
+          "applicants": 9,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "화학(장애)",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 2,
+          "applicants": 2,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "토목(보훈)",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20251017"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20251103"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292536": [
+    {
+      "name": "청년인턴(일반)",
+      "stages": [
+        {
+          "selected": 2,
+          "applicants": 8,
+          "decidedOn": "20251023"
+        },
+        {
+          "selected": 2,
+          "applicants": 6,
+          "decidedOn": "20251027"
+        }
+      ],
+      "rate": 4.0
+    }
+  ],
+  "292438": [
+    {
+      "name": "영업직",
+      "stages": [
+        {
+          "selected": 407,
+          "applicants": 543,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 196,
+          "applicants": 276,
+          "decidedOn": "20251030"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "발전직",
+      "stages": [
+        {
+          "selected": 158,
+          "applicants": 212,
+          "decidedOn": "20251021"
+        },
+        {
+          "selected": 79,
+          "applicants": 81,
+          "decidedOn": "20251030"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292419": [
+    {
+      "name": "사업관리 및 일반행정",
+      "stages": [
+        {
+          "selected": 273,
+          "applicants": 1416,
+          "decidedOn": "20251027"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292383": [
+    {
+      "name": "조세연구본부",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251027"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292180": [
+    {
+      "name": "일반직(6급)_일반(대졸수준)_전국",
+      "stages": [
+        {
+          "selected": 86,
+          "applicants": 457,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(6급)_IT/정보보안(대졸수준)_전국",
+      "stages": [
+        {
+          "selected": 81,
+          "applicants": 180,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반직(7급)_일반(고졸수준)_부산",
+      "stages": [
+        {
+          "selected": 17,
+          "applicants": 17,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(전문직)_법무 전문가(변호사, 3급상당 또는 4급상당)_본회",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 6,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(사무지원직)_사무보조원(휴직대체)_본회(~’26.12.7.)",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 32,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(사무지원직)_사무보조원(휴직대체)_광주(~’26.6.30.)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 20,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_IT_본회",
+      "stages": [
+        {
+          "selected": 10,
+          "applicants": 69,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_서울",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 43,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_인천",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 22,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_부산",
+      "stages": [
+        {
+          "selected": 6,
+          "applicants": 21,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_대구",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 18,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_광주",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 12,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_대전",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 24,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_제주",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_장애_본회",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "기간제(체험형 청년인턴)_일반(사무지원)_사회형평인력_서울",
+      "stages": [
+        {
+          "selected": 3,
+          "applicants": 3,
+          "decidedOn": "20251020"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292161": [
+    {
+      "name": "일반행정(인사·총무)_일반직",
+      "stages": [
+        {
+          "selected": 305,
+          "applicants": 315,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "정보통신_일반직",
+      "stages": [
+        {
+          "selected": 89,
+          "applicants": 92,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "일반행정(정책개발)_무기계약직",
+      "stages": [
+        {
+          "selected": 64,
+          "applicants": 65,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "로봇개발_무기계약직",
+      "stages": [
+        {
+          "selected": 24,
+          "applicants": 26,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "연구개발(원전 해체 현장 방사능 측정시스템 개발 및 실증)_사업계약직",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 1,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사업관리(국가로봇테스트필드사업 실증 인프라 구축)_사업계약직",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 18,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "행정지원(인사·총무)_상근계약직(육아휴직대체)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 21,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사업관리 및 표준시험인증 실무_상근계약직(육아휴직대체)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "재무회계 지원_인턴계약직",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 14,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "사무행정_상근계약직(장애인)",
+      "stages": [
+        {
+          "selected": 4,
+          "applicants": 4,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    },
+    {
+      "name": "행정지원(단시간 근로자)_인턴계약직(장애인/단시간)",
+      "stages": [
+        {
+          "selected": 0,
+          "applicants": 0,
+          "decidedOn": "20251021"
+        }
+      ],
+      "rate": null
+    }
+  ],
+  "292160": [
+    {
+      "name": "[관리-01] 경영관리",
+      "stages": [
+        {
+          "selected": 122,
+          "applicants": 122,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 8,
+          "applicants": 77,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 2,
+          "applicants": 8,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 122.0
+    },
+    {
+      "name": "[연구-01] 전기·전자·컴퓨터",
+      "stages": [
+        {
+          "selected": 38,
+          "applicants": 45,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 29,
+          "applicants": 33,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 3,
+          "applicants": 27,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 22.5
+    },
+    {
+      "name": "[연구-02] 화공·신소재·재료",
+      "stages": [
+        {
+          "selected": 17,
+          "applicants": 21,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 5,
+          "applicants": 13,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 2,
+          "applicants": 5,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 2,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 21.0
+    },
+    {
+      "name": "[연구-03] 기계",
+      "stages": [
+        {
+          "selected": 22,
+          "applicants": 17,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 6,
+          "applicants": 15,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 5,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 17.0
+    },
+    {
+      "name": "[연구-04] 공학·자연과학",
+      "stages": [
+        {
+          "selected": 31,
+          "applicants": 34,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 17,
+          "applicants": 26,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 7,
+          "applicants": 17,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 6.8
+    },
+    {
+      "name": "[연구-05] 공학·자연과학",
+      "stages": [
+        {
+          "selected": 70,
+          "applicants": 88,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 7,
+          "applicants": 60,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 3,
+          "applicants": 7,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 2,
+          "applicants": 3,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 44.0
+    },
+    {
+      "name": "[연구-06] 경영·경제, 사회과학",
+      "stages": [
+        {
+          "selected": 7,
+          "applicants": 14,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 5,
+          "applicants": 7,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 14.0
+    },
+    {
+      "name": "[연구-07] 공학·자연과학",
+      "stages": [
+        {
+          "selected": 23,
+          "applicants": 32,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 5,
+          "applicants": 18,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 3,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 32.0
+    },
+    {
+      "name": "[연구-08] 공학·자연과학",
+      "stages": [
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        },
+        {
+          "selected": 1,
+          "applicants": 1,
+          "decidedOn": "20250617"
+        }
+      ],
+      "rate": 1.0
+    }
+  ],
+  "292055": [
+    {
+      "name": "일반직 대체근로자(체험형 청년인턴)",
+      "stages": [
+        {
+          "selected": 5,
+          "applicants": 25,
+          "decidedOn": "20251013"
+        },
+        {
+          "selected": 1,
+          "applicants": 4,
+          "decidedOn": "20251016"
+        }
+      ],
+      "rate": 25.0
+    }
   ]
 }
